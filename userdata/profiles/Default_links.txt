@@ -17,6 +17,3 @@
 "Работа с Composer";Документация;https://ospanel.io/docs/#rabota-s-composer
 "Работа с MySQL";Документация;https://ospanel.io/docs/#rabota-s-mysql
 "Решение проблем";Документация;https://ospanel.io/docs/#reshenie-problem
-"Manticore: статус";Manticore;cmd.exe#/k "%progdir%\modules\database\Manticore-29.9-Win64\manticore.cmd" status
-"Manticore: HTTP API";Manticore;http://127.0.0.1:9308/
-
