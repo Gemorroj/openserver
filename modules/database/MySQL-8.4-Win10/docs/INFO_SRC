@@ -1,8 +1,8 @@
-commit: fe442869f39a69d69f2cb4384d6c6b5763faa1d0
-date: 2026-06-30 18:04:10 +0200
-build-date: 2026-06-30 16:14:14 +0000
-short: fe442869f39a
-branch: mysql-8.4.11-release
+commit: ebedb33077aec5d1c8e0188423741ced0dfe383e
+date: 2026-09-30 11:32:40 +0530
+build-date: 2026-09-30 15:42:47 +0000
+short: ebedb33077ae
+branch: mysql-8.4.13-release
 
-MySQL source 8.4.11
+MySQL source 8.4.13
 MySQL release maturity LTS
