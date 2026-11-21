@@ -471,6 +471,11 @@
 </row>
 
 <row>
+<entry><literal>22P07</literal></entry>
+<entry><symbol>datum_version_mismatch</symbol></entry>
+</row>
+
+<row>
 <entry><literal>2200L</literal></entry>
 <entry><symbol>not_an_xml_document</symbol></entry>
 </row>

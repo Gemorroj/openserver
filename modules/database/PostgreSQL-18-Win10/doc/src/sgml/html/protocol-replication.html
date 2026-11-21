@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><title>54.4. Streaming Replication Protocol</title><link rel="stylesheet" type="text/css" href="stylesheet.css" /><link rev="made" href="pgsql-docs@lists.postgresql.org" /><meta name="generator" content="DocBook XSL Stylesheets Vsnapshot" /><link rel="prev" href="sasl-authentication.html" title="54.3. SASL Authentication" /><link rel="next" href="protocol-logical-replication.html" title="54.5. Logical Streaming Replication Protocol" /></head><body id="docContent" class="container-fluid col-10"><div class="navheader"><table width="100%" summary="Navigation header"><tr><th colspan="5" align="center">54.4. Streaming Replication Protocol</th></tr><tr><td width="10%" align="left"><a accesskey="p" href="sasl-authentication.html" title="54.3. SASL Authentication">Prev</a> </td><td width="10%" align="left"><a accesskey="u" href="protocol.html" title="Chapter 54. Frontend/Backend Protocol">Up</a></td><th width="60%" align="center">Chapter 54. Frontend/Backend Protocol</th><td width="10%" align="right"><a accesskey="h" href="index.html" title="PostgreSQL 18.6 Documentation">Home</a></td><td width="10%" align="right"> <a accesskey="n" href="protocol-logical-replication.html" title="54.5. Logical Streaming Replication Protocol">Next</a></td></tr></table><hr /></div><div class="sect1" id="PROTOCOL-REPLICATION"><div class="titlepage"><div><div><h2 class="title" style="clear: both">54.4. Streaming Replication Protocol <a href="#PROTOCOL-REPLICATION" class="id_link">#</a></h2></div></div></div><p>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><title>54.4. Streaming Replication Protocol</title><link rel="stylesheet" type="text/css" href="stylesheet.css" /><link rev="made" href="pgsql-docs@lists.postgresql.org" /><meta name="generator" content="DocBook XSL Stylesheets Vsnapshot" /><link rel="prev" href="sasl-authentication.html" title="54.3. SASL Authentication" /><link rel="next" href="protocol-logical-replication.html" title="54.5. Logical Streaming Replication Protocol" /></head><body id="docContent" class="container-fluid col-10"><div class="navheader"><table width="100%" summary="Navigation header"><tr><th colspan="5" align="center">54.4. Streaming Replication Protocol</th></tr><tr><td width="10%" align="left"><a accesskey="p" href="sasl-authentication.html" title="54.3. SASL Authentication">Prev</a> </td><td width="10%" align="left"><a accesskey="u" href="protocol.html" title="Chapter 54. Frontend/Backend Protocol">Up</a></td><th width="60%" align="center">Chapter 54. Frontend/Backend Protocol</th><td width="10%" align="right"><a accesskey="h" href="index.html" title="PostgreSQL 18.7 Documentation">Home</a></td><td width="10%" align="right"> <a accesskey="n" href="protocol-logical-replication.html" title="54.5. Logical Streaming Replication Protocol">Next</a></td></tr></table><hr /></div><div class="sect1" id="PROTOCOL-REPLICATION"><div class="titlepage"><div><div><h2 class="title" style="clear: both">54.4. Streaming Replication Protocol <a href="#PROTOCOL-REPLICATION" class="id_link">#</a></h2></div></div></div><p>
    To initiate streaming replication, the frontend sends the
    <code class="literal">replication</code> parameter in the startup message. A Boolean
    value of <code class="literal">true</code> (or <code class="literal">on</code>,
@@ -381,7 +381,9 @@ psql "dbname=postgres replication=database" -c "IDENTIFY_SYSTEM;"
            before the transfer is even started, and might as such have a
            negative impact on the performance.  In particular, it might take
            longer before the first data
-           is streamed. Since the database files can change during the backup,
+           is streamed. For an incremental backup, each file is counted at the
+           size it will occupy in the archive rather than its size on disk.
+           Since the database files can change during the backup,
            the size is only approximate and might both grow and shrink between
            the time of approximation and the sending of the actual files.
            The default is false.
@@ -496,8 +498,15 @@ psql "dbname=postgres replication=database" -c "IDENTIFY_SYSTEM;"
            The full path of the tablespace directory, or null
            if it's the base directory.
           </p></dd><dt><span class="term"><code class="literal">size</code> (<code class="type">int8</code>)</span></dt><dd><p>
-           The approximate size of the tablespace, in kilobytes (1024 bytes),
-           if progress report has been requested; otherwise it's null.
+           The approximate size of the archive that will be generated for the
+           tablespace, in kilobytes (1024 bytes), if progress report has been
+           requested; otherwise it's null. This size is measured before any
+           server-side compression.
+           For an incremental backup this can be much smaller than the
+           size of the tablespace, since a relation file that has not changed
+           since the prior backup, or has changed only in part, can be replaced
+           by a smaller incremental file containing just the blocks that have
+           changed.
           </p></dd></dl></div><p>
       </p><p>
        After the second regular result set, a CopyOutResponse will be sent.
@@ -525,8 +534,9 @@ psql "dbname=postgres replication=database" -c "IDENTIFY_SYSTEM;"
            </p></dd></dl></div></dd><dt><span class="term">progress report (B)</span></dt><dd><div class="variablelist"><dl class="variablelist"><dt><span class="term">Byte1('p')</span></dt><dd><p>
             Identifies the message as a progress report.
            </p></dd><dt><span class="term">Int64</span></dt><dd><p>
-            The number of bytes from the current tablespace for which
-            processing has been completed.
+            The cumulative number of bytes processed across all tablespaces
+            since the backup began. This counts archive data before any
+            server-side compression.
            </p></dd></dl></div></dd></dl></div><p>
        After the CopyOutResponse, or all such responses, have been sent, a
        final ordinary result set will be sent, containing the WAL end position
@@ -575,4 +585,4 @@ psql "dbname=postgres replication=database" -c "IDENTIFY_SYSTEM;"
    when specifying a parameter of type <code class="type">boolean</code> the
    <em class="replaceable"><code>value</code></em> part can be omitted,
    which is equivalent to specifying <code class="literal">TRUE</code>.
-  </p></div><div class="navfooter"><hr /><table width="100%" summary="Navigation footer"><tr><td width="40%" align="left"><a accesskey="p" href="sasl-authentication.html" title="54.3. SASL Authentication">Prev</a> </td><td width="20%" align="center"><a accesskey="u" href="protocol.html" title="Chapter 54. Frontend/Backend Protocol">Up</a></td><td width="40%" align="right"> <a accesskey="n" href="protocol-logical-replication.html" title="54.5. Logical Streaming Replication Protocol">Next</a></td></tr><tr><td width="40%" align="left" valign="top">54.3. SASL Authentication </td><td width="20%" align="center"><a accesskey="h" href="index.html" title="PostgreSQL 18.6 Documentation">Home</a></td><td width="40%" align="right" valign="top"> 54.5. Logical Streaming Replication Protocol</td></tr></table></div></body></html>
+  </p></div><div class="navfooter"><hr /><table width="100%" summary="Navigation footer"><tr><td width="40%" align="left"><a accesskey="p" href="sasl-authentication.html" title="54.3. SASL Authentication">Prev</a> </td><td width="20%" align="center"><a accesskey="u" href="protocol.html" title="Chapter 54. Frontend/Backend Protocol">Up</a></td><td width="40%" align="right"> <a accesskey="n" href="protocol-logical-replication.html" title="54.5. Logical Streaming Replication Protocol">Next</a></td></tr><tr><td width="40%" align="left" valign="top">54.3. SASL Authentication </td><td width="20%" align="center"><a accesskey="h" href="index.html" title="PostgreSQL 18.7 Documentation">Home</a></td><td width="40%" align="right" valign="top"> 54.5. Logical Streaming Replication Protocol</td></tr></table></div></body></html>
