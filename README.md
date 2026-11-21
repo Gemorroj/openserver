@@ -1,6 +1,5 @@
 # OpenServer 5 with updated modules
 
-- MariaDB 11.8
 - MongoDB 8.2
 - MySQL 8.4
 - PostgreSQL 18
