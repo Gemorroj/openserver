@@ -1,8 +1,8 @@
 {
     "@context": "https://openvex.dev/ns/v0.2.0",
-    "@id": "https://php.net/sbom/windows/php/8.2.35/vex/11be49b7-8113-41d7-a9b0-17ddb471434d",
+    "@id": "https://php.net/sbom/windows/php/8.2.36/vex/af6d978c-4b8c-4683-854c-db898aa4e7d7",
     "author": "PHP Group",
-    "timestamp": "2026-10-20T04:18:34Z",
+    "timestamp": "2026-11-18T01:06:08Z",
     "version": 1,
     "statements": [
         {
@@ -73,12 +73,12 @@
             "vulnerability": {
                 "name": "CVE-1999-0289"
             },
-            "timestamp": "2026-10-02T16:04:22Z",
+            "timestamp": "2026-11-13T09:03:09Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/apache@2.4.69",
+                    "@id": "pkg:php-windows-deps/apache@2.4.71",
                     "identifiers": {
-                        "purl": "pkg:generic/apache-httpd@2.4.69"
+                        "purl": "pkg:generic/apache-httpd@2.4.71"
                     }
                 }
             ],
@@ -90,12 +90,12 @@
             "vulnerability": {
                 "name": "CVE-1999-0678"
             },
-            "timestamp": "2026-10-02T16:04:22Z",
+            "timestamp": "2026-11-13T09:03:09Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/apache@2.4.69",
+                    "@id": "pkg:php-windows-deps/apache@2.4.71",
                     "identifiers": {
-                        "purl": "pkg:generic/apache-httpd@2.4.69"
+                        "purl": "pkg:generic/apache-httpd@2.4.71"
                     }
                 }
             ],
@@ -107,12 +107,12 @@
             "vulnerability": {
                 "name": "CVE-2025-3891"
             },
-            "timestamp": "2026-10-02T16:04:22Z",
+            "timestamp": "2026-11-13T09:03:09Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/apache@2.4.69",
+                    "@id": "pkg:php-windows-deps/apache@2.4.71",
                     "identifiers": {
-                        "purl": "pkg:generic/apache-httpd@2.4.69"
+                        "purl": "pkg:generic/apache-httpd@2.4.71"
                     }
                 }
             ],
@@ -141,7 +141,7 @@
             "vulnerability": {
                 "name": "CVE-2026-7598"
             },
-            "timestamp": "2026-10-02T13:42:24Z",
+            "timestamp": "2026-11-06T12:25:45Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
@@ -157,7 +157,7 @@
             "vulnerability": {
                 "name": "CVE-2025-15661"
             },
-            "timestamp": "2026-10-02T13:42:24Z",
+            "timestamp": "2026-11-06T12:25:45Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
@@ -173,7 +173,7 @@
             "vulnerability": {
                 "name": "CVE-2026-55199"
             },
-            "timestamp": "2026-10-02T13:42:24Z",
+            "timestamp": "2026-11-06T12:25:45Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
@@ -189,7 +189,7 @@
             "vulnerability": {
                 "name": "CVE-2026-55200"
             },
-            "timestamp": "2026-10-02T13:42:24Z",
+            "timestamp": "2026-11-06T12:25:45Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
@@ -205,7 +205,7 @@
             "vulnerability": {
                 "name": "CVE-2026-58050"
             },
-            "timestamp": "2026-10-02T13:42:24Z",
+            "timestamp": "2026-11-06T12:25:45Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
@@ -221,7 +221,7 @@
             "vulnerability": {
                 "name": "CVE-2026-58051"
             },
-            "timestamp": "2026-10-02T13:42:24Z",
+            "timestamp": "2026-11-06T12:25:45Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
@@ -237,7 +237,7 @@
             "vulnerability": {
                 "name": "CVE-2026-66032"
             },
-            "timestamp": "2026-10-02T13:42:24Z",
+            "timestamp": "2026-11-06T12:25:45Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
@@ -253,7 +253,7 @@
             "vulnerability": {
                 "name": "CVE-2026-66033"
             },
-            "timestamp": "2026-10-02T13:42:24Z",
+            "timestamp": "2026-11-06T12:25:45Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
@@ -269,7 +269,7 @@
             "vulnerability": {
                 "name": "CVE-2026-66034"
             },
-            "timestamp": "2026-10-02T13:42:24Z",
+            "timestamp": "2026-11-06T12:25:45Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
@@ -285,7 +285,7 @@
             "vulnerability": {
                 "name": "CVE-2026-66035"
             },
-            "timestamp": "2026-10-02T13:42:24Z",
+            "timestamp": "2026-11-06T12:25:45Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
@@ -1183,6 +1183,23 @@
             ],
             "status": "fixed",
             "action_statement": "Fixed in openssl-3.0.22.pl2: reset DTLS retransmit offsets and preserve suspended writes."
+        },
+        {
+            "vulnerability": {
+                "name": "CVE-2026-119586"
+            },
+            "timestamp": "2026-11-06T12:12:50Z",
+            "products": [
+                {
+                    "@id": "pkg:php-windows-deps/sqlite3@3.54.1-1",
+                    "identifiers": {
+                        "purl": "pkg:generic/sqlite@3.54.1"
+                    }
+                }
+            ],
+            "status": "not_affected",
+            "justification": "vulnerable_code_not_present",
+            "impact_statement": "The Winlibs build does not define SQLITE_ENABLE_DBPAGE_VTAB, so shell.c sets SQLITE_SHELL_HAVE_RECOVER to 0 and excludes the recovery implementation and .recover command from sqlite3.exe. The SQLite DLL and static library also exclude the shell. Published x86, x64 and ARM64 executables were verified to reject .recover and omit ENABLE_DBPAGE_VTAB from PRAGMA compile_options."
         }
     ]
 }

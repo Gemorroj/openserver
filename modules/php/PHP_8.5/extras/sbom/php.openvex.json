@@ -1,20 +1,20 @@
 {
     "@context": "https://openvex.dev/ns/v0.2.0",
-    "@id": "https://php.net/sbom/windows/php/8.5.12/vex/be57a265-1fb0-4bc5-9fc9-992ae2bab8f5",
+    "@id": "https://php.net/sbom/windows/php/8.5.13/vex/57cefac5-8f3d-470b-a8e6-faf6ed2de440",
     "author": "PHP Group",
-    "timestamp": "2026-10-20T04:24:48Z",
+    "timestamp": "2026-11-18T01:10:47Z",
     "version": 1,
     "statements": [
         {
             "vulnerability": {
                 "name": "CVE-1999-0289"
             },
-            "timestamp": "2026-10-02T16:07:10Z",
+            "timestamp": "2026-11-13T09:05:26Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/apache@2.4.69",
+                    "@id": "pkg:php-windows-deps/apache@2.4.71",
                     "identifiers": {
-                        "purl": "pkg:generic/apache-httpd@2.4.69"
+                        "purl": "pkg:generic/apache-httpd@2.4.71"
                     }
                 }
             ],
@@ -26,12 +26,12 @@
             "vulnerability": {
                 "name": "CVE-1999-0678"
             },
-            "timestamp": "2026-10-02T16:07:10Z",
+            "timestamp": "2026-11-13T09:05:26Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/apache@2.4.69",
+                    "@id": "pkg:php-windows-deps/apache@2.4.71",
                     "identifiers": {
-                        "purl": "pkg:generic/apache-httpd@2.4.69"
+                        "purl": "pkg:generic/apache-httpd@2.4.71"
                     }
                 }
             ],
@@ -43,12 +43,12 @@
             "vulnerability": {
                 "name": "CVE-2025-3891"
             },
-            "timestamp": "2026-10-02T16:07:10Z",
+            "timestamp": "2026-11-13T09:05:26Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/apache@2.4.69",
+                    "@id": "pkg:php-windows-deps/apache@2.4.71",
                     "identifiers": {
-                        "purl": "pkg:generic/apache-httpd@2.4.69"
+                        "purl": "pkg:generic/apache-httpd@2.4.71"
                     }
                 }
             ],
@@ -77,7 +77,7 @@
             "vulnerability": {
                 "name": "CVE-2026-7598"
             },
-            "timestamp": "2026-10-02T11:34:54Z",
+            "timestamp": "2026-11-06T12:27:00Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-10",
@@ -93,7 +93,7 @@
             "vulnerability": {
                 "name": "CVE-2025-15661"
             },
-            "timestamp": "2026-10-02T11:34:54Z",
+            "timestamp": "2026-11-06T12:27:00Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-10",
@@ -109,7 +109,7 @@
             "vulnerability": {
                 "name": "CVE-2026-55199"
             },
-            "timestamp": "2026-10-02T11:34:54Z",
+            "timestamp": "2026-11-06T12:27:00Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-10",
@@ -125,7 +125,7 @@
             "vulnerability": {
                 "name": "CVE-2026-55200"
             },
-            "timestamp": "2026-10-02T11:34:54Z",
+            "timestamp": "2026-11-06T12:27:00Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-10",
@@ -141,7 +141,7 @@
             "vulnerability": {
                 "name": "CVE-2026-58050"
             },
-            "timestamp": "2026-10-02T11:34:54Z",
+            "timestamp": "2026-11-06T12:27:00Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-10",
@@ -157,7 +157,7 @@
             "vulnerability": {
                 "name": "CVE-2026-58051"
             },
-            "timestamp": "2026-10-02T11:34:54Z",
+            "timestamp": "2026-11-06T12:27:00Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-10",
@@ -173,7 +173,7 @@
             "vulnerability": {
                 "name": "CVE-2026-66032"
             },
-            "timestamp": "2026-10-02T11:34:54Z",
+            "timestamp": "2026-11-06T12:27:00Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-10",
@@ -189,7 +189,7 @@
             "vulnerability": {
                 "name": "CVE-2026-66033"
             },
-            "timestamp": "2026-10-02T11:34:54Z",
+            "timestamp": "2026-11-06T12:27:00Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-10",
@@ -205,7 +205,7 @@
             "vulnerability": {
                 "name": "CVE-2026-66034"
             },
-            "timestamp": "2026-10-02T11:34:54Z",
+            "timestamp": "2026-11-06T12:27:00Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-10",
@@ -221,7 +221,7 @@
             "vulnerability": {
                 "name": "CVE-2026-66035"
             },
-            "timestamp": "2026-10-02T11:34:54Z",
+            "timestamp": "2026-11-06T12:27:00Z",
             "products": [
                 {
                     "@id": "pkg:php-windows-deps/libssh2@1.11.1-10",
@@ -815,6 +815,23 @@
             "status": "not_affected",
             "justification": "vulnerable_code_not_present",
             "impact_statement": "CVE-2025-68615 affects snmptrapd trap handling in apps/snmptrapd_handlers.c. The Winlibs Windows package builds and ships snmpd.exe and netsnmp.lib; it does not build or ship snmptrapd, and the vulnerable snmp_input handler is absent from the library used by PHP."
+        },
+        {
+            "vulnerability": {
+                "name": "CVE-2026-119586"
+            },
+            "timestamp": "2026-11-06T12:12:53Z",
+            "products": [
+                {
+                    "@id": "pkg:php-windows-deps/sqlite3@3.54.1-1",
+                    "identifiers": {
+                        "purl": "pkg:generic/sqlite@3.54.1"
+                    }
+                }
+            ],
+            "status": "not_affected",
+            "justification": "vulnerable_code_not_present",
+            "impact_statement": "The Winlibs build does not define SQLITE_ENABLE_DBPAGE_VTAB, so shell.c sets SQLITE_SHELL_HAVE_RECOVER to 0 and excludes the recovery implementation and .recover command from sqlite3.exe. The SQLite DLL and static library also exclude the shell. Published x86, x64 and ARM64 executables were verified to reject .recover and omit ENABLE_DBPAGE_VTAB from PRAGMA compile_options."
         }
     ]
 }

@@ -1,9 +1,9 @@
 This snapshot was automatically generated on
-Tue, 20 Oct 2026 04:25:33 +0000
+Wed, 18 Nov 2026 01:03:33 +0000
 
-Version: 8.4.27
+Version: 8.4.28
 Branch: HEAD
-Build: D:\a\_temp\temporary-runner-ccepchq4\_work\_temp\private-php-source\obj\Release_TS
+Build: D:\a\php-windows-builder-security\obj\Release_TS
 
 Built-in Extensions
 ===========================

@@ -1,9 +1,9 @@
 This snapshot was automatically generated on
-Tue, 20 Oct 2026 04:24:31 +0000
+Wed, 18 Nov 2026 01:10:16 +0000
 
-Version: 8.5.12
+Version: 8.5.13
 Branch: HEAD
-Build: D:\a\_temp\temporary-runner-7aavhyom\_work\_temp\private-php-source\obj\Release_TS
+Build: D:\a\php-windows-builder-security\obj\Release_TS
 
 Built-in Extensions
 ===========================
