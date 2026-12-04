@@ -5,5 +5,5 @@
 - PostgreSQL 18
 - Apache 2.4
 - PHP 8.2-8.6
-- Redis 7.4, 8.6, 8.10
+- Redis 8.12
 - ospanel_sys_prep_tool.exe
