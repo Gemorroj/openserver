@@ -1,18 +1,18 @@
 {
     "@context": "https://openvex.dev/ns/v0.2.0",
-    "@id": "https://php.net/sbom/windows/php/8.3.37/vex/c068da7b-fb80-4b87-953a-a8eb9b98e5c3",
+    "@id": "https://php.net/sbom/windows/php/8.3.38/vex/083939a7-cc2f-4ad0-affa-04ae7ffe2ec8",
     "author": "PHP Group",
-    "timestamp": "2026-11-18T00:57:41Z",
+    "timestamp": "2026-12-16T00:28:37Z",
     "version": 1,
     "statements": [
         {
             "vulnerability": {
                 "name": "CVE-1999-0289"
             },
-            "timestamp": "2026-11-13T09:03:09Z",
+            "timestamp": "2026-12-01T19:32:25Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/apache@2.4.71",
+                    "@id": "pkg:php-windows-deps/apache@2.4.71-1",
                     "identifiers": {
                         "purl": "pkg:generic/apache-httpd@2.4.71"
                     }
@@ -26,10 +26,10 @@
             "vulnerability": {
                 "name": "CVE-1999-0678"
             },
-            "timestamp": "2026-11-13T09:03:09Z",
+            "timestamp": "2026-12-01T19:32:25Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/apache@2.4.71",
+                    "@id": "pkg:php-windows-deps/apache@2.4.71-1",
                     "identifiers": {
                         "purl": "pkg:generic/apache-httpd@2.4.71"
                     }
@@ -43,10 +43,10 @@
             "vulnerability": {
                 "name": "CVE-2025-3891"
             },
-            "timestamp": "2026-11-13T09:03:09Z",
+            "timestamp": "2026-12-01T19:32:25Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/apache@2.4.71",
+                    "@id": "pkg:php-windows-deps/apache@2.4.71-1",
                     "identifiers": {
                         "purl": "pkg:generic/apache-httpd@2.4.71"
                     }
@@ -60,12 +60,12 @@
             "vulnerability": {
                 "name": "CVE-2017-8806"
             },
-            "timestamp": "2026-10-13T14:55:50Z",
+            "timestamp": "2026-12-11T04:52:32Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libpq@14.24-2",
+                    "@id": "pkg:php-windows-deps/libpq@14.25",
                     "identifiers": {
-                        "purl": "pkg:generic/postgresql@14.24"
+                        "purl": "pkg:generic/postgresql@14.25"
                     }
                 }
             ],
@@ -77,10 +77,10 @@
             "vulnerability": {
                 "name": "CVE-2026-7598"
             },
-            "timestamp": "2026-11-06T12:25:45Z",
+            "timestamp": "2026-12-02T12:20:41Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
+                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-12",
                     "identifiers": {
                         "purl": "pkg:generic/libssh2@1.11.1"
                     }
@@ -93,10 +93,10 @@
             "vulnerability": {
                 "name": "CVE-2025-15661"
             },
-            "timestamp": "2026-11-06T12:25:45Z",
+            "timestamp": "2026-12-02T12:20:41Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
+                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-12",
                     "identifiers": {
                         "purl": "pkg:generic/libssh2@1.11.1"
                     }
@@ -109,10 +109,10 @@
             "vulnerability": {
                 "name": "CVE-2026-55199"
             },
-            "timestamp": "2026-11-06T12:25:45Z",
+            "timestamp": "2026-12-02T12:20:41Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
+                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-12",
                     "identifiers": {
                         "purl": "pkg:generic/libssh2@1.11.1"
                     }
@@ -125,10 +125,10 @@
             "vulnerability": {
                 "name": "CVE-2026-55200"
             },
-            "timestamp": "2026-11-06T12:25:45Z",
+            "timestamp": "2026-12-02T12:20:41Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
+                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-12",
                     "identifiers": {
                         "purl": "pkg:generic/libssh2@1.11.1"
                     }
@@ -141,10 +141,10 @@
             "vulnerability": {
                 "name": "CVE-2026-58050"
             },
-            "timestamp": "2026-11-06T12:25:45Z",
+            "timestamp": "2026-12-02T12:20:41Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
+                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-12",
                     "identifiers": {
                         "purl": "pkg:generic/libssh2@1.11.1"
                     }
@@ -157,10 +157,10 @@
             "vulnerability": {
                 "name": "CVE-2026-58051"
             },
-            "timestamp": "2026-11-06T12:25:45Z",
+            "timestamp": "2026-12-02T12:20:41Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
+                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-12",
                     "identifiers": {
                         "purl": "pkg:generic/libssh2@1.11.1"
                     }
@@ -173,10 +173,10 @@
             "vulnerability": {
                 "name": "CVE-2026-66032"
             },
-            "timestamp": "2026-11-06T12:25:45Z",
+            "timestamp": "2026-12-02T12:20:41Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
+                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-12",
                     "identifiers": {
                         "purl": "pkg:generic/libssh2@1.11.1"
                     }
@@ -189,10 +189,10 @@
             "vulnerability": {
                 "name": "CVE-2026-66033"
             },
-            "timestamp": "2026-11-06T12:25:45Z",
+            "timestamp": "2026-12-02T12:20:41Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
+                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-12",
                     "identifiers": {
                         "purl": "pkg:generic/libssh2@1.11.1"
                     }
@@ -205,10 +205,10 @@
             "vulnerability": {
                 "name": "CVE-2026-66034"
             },
-            "timestamp": "2026-11-06T12:25:45Z",
+            "timestamp": "2026-12-02T12:20:41Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
+                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-12",
                     "identifiers": {
                         "purl": "pkg:generic/libssh2@1.11.1"
                     }
@@ -221,10 +221,10 @@
             "vulnerability": {
                 "name": "CVE-2026-66035"
             },
-            "timestamp": "2026-11-06T12:25:45Z",
+            "timestamp": "2026-12-02T12:20:41Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-9",
+                    "@id": "pkg:php-windows-deps/libssh2@1.11.1-12",
                     "identifiers": {
                         "purl": "pkg:generic/libssh2@1.11.1"
                     }
@@ -237,10 +237,10 @@
             "vulnerability": {
                 "name": "CVE-2024-25062"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -253,10 +253,10 @@
             "vulnerability": {
                 "name": "CVE-2024-34459"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -269,10 +269,10 @@
             "vulnerability": {
                 "name": "CVE-2024-56171"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -285,10 +285,10 @@
             "vulnerability": {
                 "name": "CVE-2025-24928"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -301,10 +301,10 @@
             "vulnerability": {
                 "name": "CVE-2025-27113"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -317,10 +317,10 @@
             "vulnerability": {
                 "name": "CVE-2025-32414"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -333,10 +333,10 @@
             "vulnerability": {
                 "name": "CVE-2025-32415"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -349,10 +349,10 @@
             "vulnerability": {
                 "name": "CVE-2025-49794"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -365,10 +365,10 @@
             "vulnerability": {
                 "name": "CVE-2025-49795"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -381,10 +381,10 @@
             "vulnerability": {
                 "name": "CVE-2025-49796"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -397,10 +397,10 @@
             "vulnerability": {
                 "name": "CVE-2025-6021"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -413,10 +413,10 @@
             "vulnerability": {
                 "name": "CVE-2025-6170"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -429,10 +429,10 @@
             "vulnerability": {
                 "name": "CVE-2025-7425"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -445,10 +445,10 @@
             "vulnerability": {
                 "name": "CVE-2025-8732"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -461,10 +461,10 @@
             "vulnerability": {
                 "name": "CVE-2026-0989"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -477,10 +477,10 @@
             "vulnerability": {
                 "name": "CVE-2026-0990"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -493,10 +493,10 @@
             "vulnerability": {
                 "name": "CVE-2026-0992"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -509,10 +509,10 @@
             "vulnerability": {
                 "name": "CVE-2026-1757"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -525,10 +525,10 @@
             "vulnerability": {
                 "name": "CVE-2022-49043"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -541,10 +541,10 @@
             "vulnerability": {
                 "name": "CVE-2023-45322"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -557,10 +557,10 @@
             "vulnerability": {
                 "name": "CVE-2026-11979"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -573,10 +573,10 @@
             "vulnerability": {
                 "name": "CVE-2026-6653"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -589,10 +589,10 @@
             "vulnerability": {
                 "name": "CVE-2026-86137"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -605,10 +605,10 @@
             "vulnerability": {
                 "name": "CVE-2026-86138"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -621,10 +621,10 @@
             "vulnerability": {
                 "name": "CVE-2026-86140"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -637,10 +637,10 @@
             "vulnerability": {
                 "name": "CVE-2026-86141"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -653,10 +653,10 @@
             "vulnerability": {
                 "name": "CVE-2026-86142"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -669,10 +669,10 @@
             "vulnerability": {
                 "name": "CVE-2026-86143"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -685,10 +685,10 @@
             "vulnerability": {
                 "name": "CVE-2026-86144"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -701,10 +701,10 @@
             "vulnerability": {
                 "name": "CVE-2026-86139"
             },
-            "timestamp": "2026-09-18T08:27:34Z",
+            "timestamp": "2026-12-01T17:41:03Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-9",
+                    "@id": "pkg:php-windows-deps/libxml2@2.10.4-10",
                     "identifiers": {
                         "purl": "pkg:generic/libxml2@2.10.4"
                     }
@@ -718,10 +718,10 @@
             "vulnerability": {
                 "name": "CVE-2025-10911"
             },
-            "timestamp": "2026-09-18T08:32:34Z",
+            "timestamp": "2026-12-01T17:45:19Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxslt@1.1.43-2",
+                    "@id": "pkg:php-windows-deps/libxslt@1.1.43-3",
                     "identifiers": {
                         "purl": "pkg:generic/libxslt@1.1.43"
                     }
@@ -734,10 +734,10 @@
             "vulnerability": {
                 "name": "CVE-2025-11731"
             },
-            "timestamp": "2026-09-18T08:32:34Z",
+            "timestamp": "2026-12-01T17:45:19Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxslt@1.1.43-2",
+                    "@id": "pkg:php-windows-deps/libxslt@1.1.43-3",
                     "identifiers": {
                         "purl": "pkg:generic/libxslt@1.1.43"
                     }
@@ -750,10 +750,10 @@
             "vulnerability": {
                 "name": "CVE-2025-7424"
             },
-            "timestamp": "2026-09-18T08:32:34Z",
+            "timestamp": "2026-12-01T17:45:19Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxslt@1.1.43-2",
+                    "@id": "pkg:php-windows-deps/libxslt@1.1.43-3",
                     "identifiers": {
                         "purl": "pkg:generic/libxslt@1.1.43"
                     }
@@ -766,10 +766,10 @@
             "vulnerability": {
                 "name": "CVE-2025-7425"
             },
-            "timestamp": "2026-09-18T08:32:34Z",
+            "timestamp": "2026-12-01T17:45:19Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/libxslt@1.1.43-2",
+                    "@id": "pkg:php-windows-deps/libxslt@1.1.43-3",
                     "identifiers": {
                         "purl": "pkg:generic/libxslt@1.1.43"
                     }
@@ -783,10 +783,10 @@
             "vulnerability": {
                 "name": "CVE-2018-18065"
             },
-            "timestamp": "2026-10-02T15:46:07Z",
+            "timestamp": "2026-12-02T12:21:42Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-6",
+                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-7",
                     "identifiers": {
                         "purl": "pkg:generic/net-snmp@5.7.3"
                     }
@@ -799,10 +799,10 @@
             "vulnerability": {
                 "name": "CVE-2018-18066"
             },
-            "timestamp": "2026-10-02T15:46:07Z",
+            "timestamp": "2026-12-02T12:21:42Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-6",
+                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-7",
                     "identifiers": {
                         "purl": "pkg:generic/net-snmp@5.7.3"
                     }
@@ -815,10 +815,10 @@
             "vulnerability": {
                 "name": "CVE-2020-15861"
             },
-            "timestamp": "2026-10-02T15:46:07Z",
+            "timestamp": "2026-12-02T12:21:42Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-6",
+                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-7",
                     "identifiers": {
                         "purl": "pkg:generic/net-snmp@5.7.3"
                     }
@@ -831,10 +831,10 @@
             "vulnerability": {
                 "name": "CVE-2020-15862"
             },
-            "timestamp": "2026-10-02T15:46:07Z",
+            "timestamp": "2026-12-02T12:21:42Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-6",
+                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-7",
                     "identifiers": {
                         "purl": "pkg:generic/net-snmp@5.7.3"
                     }
@@ -847,10 +847,10 @@
             "vulnerability": {
                 "name": "CVE-2022-24805"
             },
-            "timestamp": "2026-10-02T15:46:07Z",
+            "timestamp": "2026-12-02T12:21:42Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-6",
+                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-7",
                     "identifiers": {
                         "purl": "pkg:generic/net-snmp@5.7.3"
                     }
@@ -863,10 +863,10 @@
             "vulnerability": {
                 "name": "CVE-2022-24806"
             },
-            "timestamp": "2026-10-02T15:46:07Z",
+            "timestamp": "2026-12-02T12:21:42Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-6",
+                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-7",
                     "identifiers": {
                         "purl": "pkg:generic/net-snmp@5.7.3"
                     }
@@ -879,10 +879,10 @@
             "vulnerability": {
                 "name": "CVE-2022-24807"
             },
-            "timestamp": "2026-10-02T15:46:07Z",
+            "timestamp": "2026-12-02T12:21:42Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-6",
+                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-7",
                     "identifiers": {
                         "purl": "pkg:generic/net-snmp@5.7.3"
                     }
@@ -895,10 +895,10 @@
             "vulnerability": {
                 "name": "CVE-2022-24808"
             },
-            "timestamp": "2026-10-02T15:46:07Z",
+            "timestamp": "2026-12-02T12:21:42Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-6",
+                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-7",
                     "identifiers": {
                         "purl": "pkg:generic/net-snmp@5.7.3"
                     }
@@ -911,10 +911,10 @@
             "vulnerability": {
                 "name": "CVE-2022-24809"
             },
-            "timestamp": "2026-10-02T15:46:07Z",
+            "timestamp": "2026-12-02T12:21:42Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-6",
+                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-7",
                     "identifiers": {
                         "purl": "pkg:generic/net-snmp@5.7.3"
                     }
@@ -927,10 +927,10 @@
             "vulnerability": {
                 "name": "CVE-2022-24810"
             },
-            "timestamp": "2026-10-02T15:46:07Z",
+            "timestamp": "2026-12-02T12:21:42Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-6",
+                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-7",
                     "identifiers": {
                         "purl": "pkg:generic/net-snmp@5.7.3"
                     }
@@ -943,10 +943,10 @@
             "vulnerability": {
                 "name": "CVE-2014-2285"
             },
-            "timestamp": "2026-10-02T15:46:07Z",
+            "timestamp": "2026-12-02T12:21:42Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-6",
+                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-7",
                     "identifiers": {
                         "purl": "pkg:generic/net-snmp@5.7.3"
                     }
@@ -960,10 +960,10 @@
             "vulnerability": {
                 "name": "CVE-2015-8100"
             },
-            "timestamp": "2026-10-02T15:46:07Z",
+            "timestamp": "2026-12-02T12:21:42Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-6",
+                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-7",
                     "identifiers": {
                         "purl": "pkg:generic/net-snmp@5.7.3"
                     }
@@ -977,10 +977,10 @@
             "vulnerability": {
                 "name": "CVE-2019-20892"
             },
-            "timestamp": "2026-10-02T15:46:07Z",
+            "timestamp": "2026-12-02T12:21:42Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-6",
+                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-7",
                     "identifiers": {
                         "purl": "pkg:generic/net-snmp@5.7.3"
                     }
@@ -994,10 +994,10 @@
             "vulnerability": {
                 "name": "CVE-2022-44793"
             },
-            "timestamp": "2026-10-02T15:46:07Z",
+            "timestamp": "2026-12-02T12:21:42Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-6",
+                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-7",
                     "identifiers": {
                         "purl": "pkg:generic/net-snmp@5.7.3"
                     }
@@ -1011,10 +1011,10 @@
             "vulnerability": {
                 "name": "CVE-2025-68615"
             },
-            "timestamp": "2026-10-02T15:46:07Z",
+            "timestamp": "2026-12-02T12:21:42Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-6",
+                    "@id": "pkg:php-windows-deps/net-snmp@5.7.3-7",
                     "identifiers": {
                         "purl": "pkg:generic/net-snmp@5.7.3"
                     }
@@ -1028,10 +1028,10 @@
             "vulnerability": {
                 "name": "CVE-2026-54872"
             },
-            "timestamp": "2026-10-02T13:34:22Z",
+            "timestamp": "2026-12-02T11:56:34Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl2",
+                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl3",
                     "identifiers": {
                         "purl": "pkg:generic/openssl@3.0.22"
                     }
@@ -1044,10 +1044,10 @@
             "vulnerability": {
                 "name": "CVE-2026-35189"
             },
-            "timestamp": "2026-10-02T13:34:22Z",
+            "timestamp": "2026-12-02T11:56:34Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl2",
+                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl3",
                     "identifiers": {
                         "purl": "pkg:generic/openssl@3.0.22"
                     }
@@ -1060,10 +1060,10 @@
             "vulnerability": {
                 "name": "CVE-2026-75805"
             },
-            "timestamp": "2026-10-02T13:34:22Z",
+            "timestamp": "2026-12-02T11:56:34Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl2",
+                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl3",
                     "identifiers": {
                         "purl": "pkg:generic/openssl@3.0.22"
                     }
@@ -1076,10 +1076,10 @@
             "vulnerability": {
                 "name": "CVE-2026-75806"
             },
-            "timestamp": "2026-10-02T13:34:22Z",
+            "timestamp": "2026-12-02T11:56:34Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl2",
+                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl3",
                     "identifiers": {
                         "purl": "pkg:generic/openssl@3.0.22"
                     }
@@ -1092,10 +1092,10 @@
             "vulnerability": {
                 "name": "CVE-2026-77696"
             },
-            "timestamp": "2026-10-02T13:34:22Z",
+            "timestamp": "2026-12-02T11:56:34Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl2",
+                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl3",
                     "identifiers": {
                         "purl": "pkg:generic/openssl@3.0.22"
                     }
@@ -1108,10 +1108,10 @@
             "vulnerability": {
                 "name": "CVE-2026-84782"
             },
-            "timestamp": "2026-10-02T13:34:22Z",
+            "timestamp": "2026-12-02T11:56:34Z",
             "products": [
                 {
-                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl2",
+                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl3",
                     "identifiers": {
                         "purl": "pkg:generic/openssl@3.0.22"
                     }
@@ -1119,6 +1119,86 @@
             ],
             "status": "fixed",
             "action_statement": "Fixed in openssl-3.0.22.pl2: reset DTLS retransmit offsets and preserve suspended writes."
+        },
+        {
+            "vulnerability": {
+                "name": "CVE-2026-107496"
+            },
+            "timestamp": "2026-12-02T11:56:34Z",
+            "products": [
+                {
+                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl3",
+                    "identifiers": {
+                        "purl": "pkg:generic/openssl@3.0.22"
+                    }
+                }
+            ],
+            "status": "fixed",
+            "action_statement": "Fixed in openssl-3.0.22.pl3: Reject invalid elliptic curve group orders before generating an ephemeral key. Include the Noble 3.0 regression test."
+        },
+        {
+            "vulnerability": {
+                "name": "CVE-2026-107493"
+            },
+            "timestamp": "2026-12-02T11:56:34Z",
+            "products": [
+                {
+                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl3",
+                    "identifiers": {
+                        "purl": "pkg:generic/openssl@3.0.22"
+                    }
+                }
+            ],
+            "status": "fixed",
+            "action_statement": "Fixed in openssl-3.0.22.pl3: Preserve caller-owned PEM stack entries on read failure. Port Noble\u2019s append and rollback tests to the 3.0.22 test registration."
+        },
+        {
+            "vulnerability": {
+                "name": "CVE-2026-84786"
+            },
+            "timestamp": "2026-12-02T11:56:34Z",
+            "products": [
+                {
+                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl3",
+                    "identifiers": {
+                        "purl": "pkg:generic/openssl@3.0.22"
+                    }
+                }
+            ],
+            "status": "fixed",
+            "action_statement": "Fixed in openssl-3.0.22.pl3: Handle an empty untrusted certificate chain during DANE issuer checks. Include the Noble 3.0 regression test."
+        },
+        {
+            "vulnerability": {
+                "name": "CVE-2026-121482"
+            },
+            "timestamp": "2026-12-02T11:56:34Z",
+            "products": [
+                {
+                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl3",
+                    "identifiers": {
+                        "purl": "pkg:generic/openssl@3.0.22"
+                    }
+                }
+            ],
+            "status": "fixed",
+            "action_statement": "Fixed in openssl-3.0.22.pl3: Cache relative distribution point names during CRL verification. The Winlibs backport of CVE-2026-35189 introduced the affected lookup. Exercise the accepted and rejected boundary with a single test CRL."
+        },
+        {
+            "vulnerability": {
+                "name": "CVE-2026-120666"
+            },
+            "timestamp": "2026-12-02T11:56:34Z",
+            "products": [
+                {
+                    "@id": "pkg:php-windows-deps/openssl@3.0.22.pl3",
+                    "identifiers": {
+                        "purl": "pkg:generic/openssl@3.0.22"
+                    }
+                }
+            ],
+            "status": "fixed",
+            "action_statement": "Fixed in openssl-3.0.22.pl3: Reject AES-SIV additional authenticated data after the payload. Preserve upstream provider error reason 240 and exercise the rejection in the 3.0 EVP tests."
         },
         {
             "vulnerability": {

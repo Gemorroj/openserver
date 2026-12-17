@@ -2,13 +2,13 @@
     "spdxVersion": "SPDX-2.3",
     "dataLicense": "CC0-1.0",
     "SPDXID": "SPDXRef-DOCUMENT",
-    "name": "php-8.6.0",
-    "documentNamespace": "https://php.net/sbom/windows/php/8.6.0/9f5edc1b-ccc3-4a7b-b40c-75ea239c56da",
+    "name": "php-8.6.1",
+    "documentNamespace": "https://php.net/sbom/windows/php/8.6.1/808a5755-5864-41f5-bca4-1104238dd262",
     "creationInfo": {
-        "created": "2026-11-18T01:07:30Z",
+        "created": "2026-12-15T21:39:55Z",
         "creators": [
             "Organization: PHP Group",
-            "Tool: php-8.6.0"
+            "Tool: php-8.6.1"
         ],
         "licenseListVersion": "3.29"
     },
@@ -19,7 +19,7 @@
         {
             "name": "php",
             "SPDXID": "SPDXRef-PHP",
-            "versionInfo": "8.6.0",
+            "versionInfo": "8.6.1",
             "downloadLocation": "NOASSERTION",
             "filesAnalyzed": false,
             "licenseConcluded": "BSD-3-Clause",
@@ -32,19 +32,19 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:generic/php@8.6.0"
+                    "referenceLocator": "pkg:generic/php@8.6.1"
                 },
                 {
                     "referenceCategory": "SECURITY",
                     "referenceType": "cpe23Type",
-                    "referenceLocator": "cpe:2.3:a:php:php:8.6.0:*:*:*:*:*:*:*"
+                    "referenceLocator": "cpe:2.3:a:php:php:8.6.1:*:*:*:*:*:*:*"
                 }
             ],
             "annotations": [
                 {
-                    "annotationDate": "2026-11-18T01:07:30Z",
+                    "annotationDate": "2026-12-15T21:39:55Z",
                     "annotationType": "OTHER",
-                    "annotator": "Tool: php-8.6.0",
+                    "annotator": "Tool: php-8.6.1",
                     "comment": "php:dependency-sbom-status=present"
                 }
             ]
@@ -53,7 +53,7 @@
             "name": "Berkeley uuencode",
             "SPDXID": "SPDXRef-Source-Berkeley-uuencode-snapshot-3ef4109dc22c-1",
             "versionInfo": "snapshot-3ef4109dc22c",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/standard/uuencode.c",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/standard/uuencode.c",
             "filesAnalyzed": false,
             "licenseConcluded": "BSD-4-Clause-UC",
             "licenseDeclared": "BSD-4-Clause-UC",
@@ -61,7 +61,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/standard/uuencode.c; source digest SHA-256 (file-content-v1): 3ef4109dc22ce5671fb0f968672717c389d6c073a2e5d7d134348939e2dc25c1",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/standard/uuencode.c; source digest SHA-256 (file-content-v1): 3ef4109dc22ce5671fb0f968672717c389d6c073a2e5d7d134348939e2dc25c1",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -80,7 +80,7 @@
             "name": "Boost.Context assembly",
             "SPDXID": "SPDXRef-Source-Boost.Context-assembly-snapshot-7f36cd662cc6-2",
             "versionInfo": "snapshot-7f36cd662cc6",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/Zend/asm",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/Zend/asm",
             "filesAnalyzed": false,
             "licenseConcluded": "BSL-1.0",
             "licenseDeclared": "BSL-1.0",
@@ -88,7 +88,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at Zend/asm; source digest SHA-256 (relative-path-and-file-sha256-v1): 7f36cd662cc6ce6bd8fe6ae0e53391dc94483f602a098152f117b5e157016398",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at Zend/asm; source digest SHA-256 (relative-path-and-file-sha256-v1): 7f36cd662cc6ce6bd8fe6ae0e53391dc94483f602a098152f117b5e157016398",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -107,7 +107,7 @@
             "name": "crypt_blowfish",
             "SPDXID": "SPDXRef-Source-crypt-blowfish-1.3-3",
             "versionInfo": "1.3",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/standard/crypt_blowfish.c",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/standard/crypt_blowfish.c",
             "filesAnalyzed": false,
             "licenseConcluded": "bcrypt-Solar-Designer",
             "licenseDeclared": "bcrypt-Solar-Designer",
@@ -115,7 +115,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/standard/crypt_blowfish.c; source digest SHA-256 (file-content-v1): f3f115c759bf08bdb7f41a47fd8afdd7985ee51227298caa72530ffb14c10e94",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/standard/crypt_blowfish.c; source digest SHA-256 (file-content-v1): f3f115c759bf08bdb7f41a47fd8afdd7985ee51227298caa72530ffb14c10e94",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -134,7 +134,7 @@
             "name": "DynASM",
             "SPDXID": "SPDXRef-Source-DynASM-1.5.0-4",
             "versionInfo": "1.5.0",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/opcache/jit/ir/dynasm",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/opcache/jit/ir/dynasm",
             "filesAnalyzed": false,
             "licenseConcluded": "MIT",
             "licenseDeclared": "MIT",
@@ -142,7 +142,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/opcache/jit/ir/dynasm; source digest SHA-256 (relative-path-and-file-sha256-v1): 7f9a0875c7b2933d7a3ebfb9b695ee3c4475f0c7dd50b2b4485d30009154df95",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/opcache/jit/ir/dynasm; source digest SHA-256 (relative-path-and-file-sha256-v1): 7f9a0875c7b2933d7a3ebfb9b695ee3c4475f0c7dd50b2b4485d30009154df95",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -161,7 +161,7 @@
             "name": "FreeSec libcrypt",
             "SPDXID": "SPDXRef-Source-FreeSec-libcrypt-snapshot-6b1d1d57b0af-5",
             "versionInfo": "snapshot-6b1d1d57b0af",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/standard/crypt_freesec.c",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/standard/crypt_freesec.c",
             "filesAnalyzed": false,
             "licenseConcluded": "BSD-3-Clause",
             "licenseDeclared": "BSD-3-Clause",
@@ -169,7 +169,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/standard/crypt_freesec.c; source digest SHA-256 (file-content-v1): 6b1d1d57b0af0da0fcdb3a72c5a2137a7c489303b8d55558db7359f10337aa2f",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/standard/crypt_freesec.c; source digest SHA-256 (file-content-v1): 6b1d1d57b0af0da0fcdb3a72c5a2137a7c489303b8d55558db7359f10337aa2f",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -186,9 +186,9 @@
         },
         {
             "name": "libarchive tar format_octal",
-            "SPDXID": "SPDXRef-Source-libarchive-tar-format-octal-snapshot-36661614212e-6",
-            "versionInfo": "snapshot-36661614212e",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/phar/tar.c",
+            "SPDXID": "SPDXRef-Source-libarchive-tar-format-octal-snapshot-812c19cbae6f-6",
+            "versionInfo": "snapshot-812c19cbae6f",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/phar/tar.c",
             "filesAnalyzed": false,
             "licenseConcluded": "BSD-2-Clause",
             "licenseDeclared": "BSD-2-Clause",
@@ -196,11 +196,11 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/phar/tar.c; source digest SHA-256 (file-content-v1): 36661614212eb53ff9ea1aa91d41f724d5ca89bef9774803240fd666e505662a",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/phar/tar.c; source digest SHA-256 (file-content-v1): 812c19cbae6ff982431c2d0f6bb7c360fd9a49795f8d1672d7bf7a686253350d",
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "36661614212eb53ff9ea1aa91d41f724d5ca89bef9774803240fd666e505662a"
+                    "checksumValue": "812c19cbae6ff982431c2d0f6bb7c360fd9a49795f8d1672d7bf7a686253350d"
                 }
             ],
             "externalRefs": [
@@ -215,7 +215,7 @@
             "name": "libavifinfo",
             "SPDXID": "SPDXRef-Source-libavifinfo-2b924defa4c2cd227540efe164067a8cc913eeba-7",
             "versionInfo": "2b924defa4c2cd227540efe164067a8cc913eeba",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/standard/libavifinfo",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/standard/libavifinfo",
             "filesAnalyzed": false,
             "licenseConcluded": "BSD-2-Clause",
             "licenseDeclared": "BSD-2-Clause",
@@ -223,7 +223,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/standard/libavifinfo; source digest SHA-256 (relative-path-and-file-sha256-v1): eebfce3dfe05d5173f6c95afcfb780eb4eda76cbff22d7149dffc6fd4590a8a1",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/standard/libavifinfo; source digest SHA-256 (relative-path-and-file-sha256-v1): eebfce3dfe05d5173f6c95afcfb780eb4eda76cbff22d7149dffc6fd4590a8a1",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -242,7 +242,7 @@
             "name": "libbcmath",
             "SPDXID": "SPDXRef-Source-libbcmath-0.2-8",
             "versionInfo": "0.2",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/bcmath/libbcmath",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/bcmath/libbcmath",
             "filesAnalyzed": false,
             "licenseConcluded": "LGPL-2.1-only",
             "licenseDeclared": "LGPL-2.1-only",
@@ -250,7 +250,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/bcmath/libbcmath; source digest SHA-256 (relative-path-and-file-sha256-v1): 0756eb08d496130e45c340d3f4d11749578e0b13c03ac5af6e55e1aae3f00481",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/bcmath/libbcmath; source digest SHA-256 (relative-path-and-file-sha256-v1): 0756eb08d496130e45c340d3f4d11749578e0b13c03ac5af6e55e1aae3f00481",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -269,7 +269,7 @@
             "name": "libgd",
             "SPDXID": "SPDXRef-Source-libgd-2.4.0-9",
             "versionInfo": "2.4.0",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/gd/libgd",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/gd/libgd",
             "filesAnalyzed": false,
             "licenseConcluded": "GD",
             "licenseDeclared": "GD",
@@ -277,7 +277,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/gd/libgd; source digest SHA-256 (relative-path-and-file-sha256-v1): 0199d727c31f75b83d36ce0f9473b9c6e2ae428805bde4742fec057f93ef9210",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/gd/libgd; source digest SHA-256 (relative-path-and-file-sha256-v1): 0199d727c31f75b83d36ce0f9473b9c6e2ae428805bde4742fec057f93ef9210",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -296,7 +296,7 @@
             "name": "libmagic",
             "SPDXID": "SPDXRef-Source-libmagic-5.48-10",
             "versionInfo": "5.48",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/fileinfo/libmagic",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/fileinfo/libmagic",
             "filesAnalyzed": false,
             "licenseConcluded": "BSD-2-Clause",
             "licenseDeclared": "BSD-2-Clause",
@@ -304,7 +304,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/fileinfo/libmagic; source digest SHA-256 (relative-path-and-file-sha256-v1): 5e5f7c20411f9c2cab4d947a509ed074552d91a6033b9d09134f5db061274bd6",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/fileinfo/libmagic; source digest SHA-256 (relative-path-and-file-sha256-v1): 5e5f7c20411f9c2cab4d947a509ed074552d91a6033b9d09134f5db061274bd6",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -323,7 +323,7 @@
             "name": "libmbfl",
             "SPDXID": "SPDXRef-Source-libmbfl-1.3.2-11",
             "versionInfo": "1.3.2",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/mbstring/libmbfl",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/mbstring/libmbfl",
             "filesAnalyzed": false,
             "licenseConcluded": "LGPL-2.1-only",
             "licenseDeclared": "LGPL-2.1-only",
@@ -331,11 +331,11 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/mbstring/libmbfl; source digest SHA-256 (relative-path-and-file-sha256-v1): 1b43ac9bc3ccf40b57789b71052dc27e8c3ff5c2ef240824b310f7e3c3b7d5ef",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/mbstring/libmbfl; source digest SHA-256 (relative-path-and-file-sha256-v1): 8c38e6919adde3fa67ca4187759b87a0bbd1420aed3aa9546acfe0331b4211af",
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "1b43ac9bc3ccf40b57789b71052dc27e8c3ff5c2ef240824b310f7e3c3b7d5ef"
+                    "checksumValue": "8c38e6919adde3fa67ca4187759b87a0bbd1420aed3aa9546acfe0331b4211af"
                 }
             ],
             "externalRefs": [
@@ -348,9 +348,9 @@
         },
         {
             "name": "libzip zip_dirent",
-            "SPDXID": "SPDXRef-Source-libzip-zip-dirent-snapshot-c5cf6e81a88c-12",
-            "versionInfo": "snapshot-c5cf6e81a88c",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/phar/zip.c",
+            "SPDXID": "SPDXRef-Source-libzip-zip-dirent-snapshot-0af2a74b7d97-12",
+            "versionInfo": "snapshot-0af2a74b7d97",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/phar/zip.c",
             "filesAnalyzed": false,
             "licenseConcluded": "BSD-3-Clause",
             "licenseDeclared": "BSD-3-Clause",
@@ -358,11 +358,11 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/phar/zip.c; source digest SHA-256 (file-content-v1): c5cf6e81a88c446df1c5ce6a917d0c8d6112d35b65ed43208e718ce6b4cb9ee6",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/phar/zip.c; source digest SHA-256 (file-content-v1): 0af2a74b7d97dc7a25011e12e2731fce3aae36301a6bdfdf5d9b544c2239a363",
             "checksums": [
                 {
                     "algorithm": "SHA256",
-                    "checksumValue": "c5cf6e81a88c446df1c5ce6a917d0c8d6112d35b65ed43208e718ce6b4cb9ee6"
+                    "checksumValue": "0af2a74b7d97dc7a25011e12e2731fce3aae36301a6bdfdf5d9b544c2239a363"
                 }
             ],
             "externalRefs": [
@@ -377,7 +377,7 @@
             "name": "MTRand",
             "SPDXID": "SPDXRef-Source-MTRand-1.0-13",
             "versionInfo": "1.0",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/random/engine_mt19937.c",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/random/engine_mt19937.c",
             "filesAnalyzed": false,
             "licenseConcluded": "BSD-3-Clause",
             "licenseDeclared": "BSD-3-Clause",
@@ -385,7 +385,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/random/engine_mt19937.c; source digest SHA-256 (file-content-v1): f338dc65bd938caf209c7212da5784726047237cc86141f1f6f3cd149e3f031f",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/random/engine_mt19937.c; source digest SHA-256 (file-content-v1): f338dc65bd938caf209c7212da5784726047237cc86141f1f6f3cd149e3f031f",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -404,7 +404,7 @@
             "name": "OpenLDAP ucgendat",
             "SPDXID": "SPDXRef-Source-OpenLDAP-ucgendat-snapshot-572651bf88b0-14",
             "versionInfo": "snapshot-572651bf88b0",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/mbstring/ucgendat/ucgendat.php",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/mbstring/ucgendat/ucgendat.php",
             "filesAnalyzed": false,
             "licenseConcluded": "OLDAP-2.8 AND MIT",
             "licenseDeclared": "OLDAP-2.8 AND MIT",
@@ -412,7 +412,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/mbstring/ucgendat/ucgendat.php; source digest SHA-256 (file-content-v1): 572651bf88b0d2a10f16ff41191ecb385a37e6102a12117597bc7523e0bad968",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/mbstring/ucgendat/ucgendat.php; source digest SHA-256 (file-content-v1): 572651bf88b0d2a10f16ff41191ecb385a37e6102a12117597bc7523e0bad968",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -431,7 +431,7 @@
             "name": "pcre2lib",
             "SPDXID": "SPDXRef-Source-pcre2lib-10.44-15",
             "versionInfo": "10.44",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/pcre/pcre2lib",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/pcre/pcre2lib",
             "filesAnalyzed": false,
             "licenseConcluded": "BSD-3-Clause WITH PCRE2-exception",
             "licenseDeclared": "BSD-3-Clause WITH PCRE2-exception",
@@ -439,7 +439,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/pcre/pcre2lib; source digest SHA-256 (relative-path-and-file-sha256-v1): 3d70bac571d2d919c9acaff5f356293262afed68a24e684e21c79ff1bc3f7902",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/pcre/pcre2lib; source digest SHA-256 (relative-path-and-file-sha256-v1): 3d70bac571d2d919c9acaff5f356293262afed68a24e684e21c79ff1bc3f7902",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -458,7 +458,7 @@
             "name": "snprintf",
             "SPDXID": "SPDXRef-Source-snprintf-snapshot-cce546abd3ad-16",
             "versionInfo": "snapshot-cce546abd3ad",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/main/snprintf.c",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/main/snprintf.c",
             "filesAnalyzed": false,
             "licenseConcluded": "ISC AND Apache-1.0",
             "licenseDeclared": "ISC AND Apache-1.0",
@@ -466,7 +466,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at main/snprintf.c; source digest SHA-256 (file-content-v1): cce546abd3ad8734a52b3610fecaa4e56e0c1f2f9eda1e849a1aad9f137092be",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at main/snprintf.c; source digest SHA-256 (file-content-v1): cce546abd3ad8734a52b3610fecaa4e56e0c1f2f9eda1e849a1aad9f137092be",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -485,7 +485,7 @@
             "name": "strlcat",
             "SPDXID": "SPDXRef-Source-strlcat-snapshot-70a14238b706-17",
             "versionInfo": "snapshot-70a14238b706",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/main/strlcat.c",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/main/strlcat.c",
             "filesAnalyzed": false,
             "licenseConcluded": "BSD-3-Clause",
             "licenseDeclared": "BSD-3-Clause",
@@ -493,7 +493,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at main/strlcat.c; source digest SHA-256 (file-content-v1): 70a14238b70655800169c0d5e86fa7f2ab54135cc6f19e1fa083d9c6cd9003ed",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at main/strlcat.c; source digest SHA-256 (file-content-v1): 70a14238b70655800169c0d5e86fa7f2ab54135cc6f19e1fa083d9c6cd9003ed",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -512,7 +512,7 @@
             "name": "strlcpy",
             "SPDXID": "SPDXRef-Source-strlcpy-snapshot-b832da3d29dd-18",
             "versionInfo": "snapshot-b832da3d29dd",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/main/strlcpy.c",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/main/strlcpy.c",
             "filesAnalyzed": false,
             "licenseConcluded": "BSD-3-Clause",
             "licenseDeclared": "BSD-3-Clause",
@@ -520,7 +520,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at main/strlcpy.c; source digest SHA-256 (file-content-v1): b832da3d29ddc958499fb07f3af35e2b3154ff9aa1aab53b661f4fc1748d7967",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at main/strlcpy.c; source digest SHA-256 (file-content-v1): b832da3d29ddc958499fb07f3af35e2b3154ff9aa1aab53b661f4fc1748d7967",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -539,7 +539,7 @@
             "name": "strnatcmp",
             "SPDXID": "SPDXRef-Source-strnatcmp-snapshot-e14f21965b39-19",
             "versionInfo": "snapshot-e14f21965b39",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/standard/strnatcmp.c",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/standard/strnatcmp.c",
             "filesAnalyzed": false,
             "licenseConcluded": "Zlib",
             "licenseDeclared": "Zlib",
@@ -547,7 +547,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/standard/strnatcmp.c; source digest SHA-256 (file-content-v1): e14f21965b3924bc2231a1f638f990e1b2497b0e4fd51ec50f822837bed9bf68",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/standard/strnatcmp.c; source digest SHA-256 (file-content-v1): e14f21965b3924bc2231a1f638f990e1b2497b0e4fd51ec50f822837bed9bf68",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -566,7 +566,7 @@
             "name": "Tcl scanf implementation",
             "SPDXID": "SPDXRef-Source-Tcl-scanf-implementation-8.3.0-20",
             "versionInfo": "8.3.0",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/standard/scanf.c",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/standard/scanf.c",
             "filesAnalyzed": false,
             "licenseConcluded": "TCL",
             "licenseDeclared": "TCL",
@@ -574,7 +574,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/standard/scanf.c; source digest SHA-256 (file-content-v1): 877c848062e19f5bbe5f8c4aca8b8b89c011c60b4ef5c009c4637eb230635255",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/standard/scanf.c; source digest SHA-256 (file-content-v1): 877c848062e19f5bbe5f8c4aca8b8b89c011c60b4ef5c009c4637eb230635255",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -593,7 +593,7 @@
             "name": "timelib",
             "SPDXID": "SPDXRef-Source-timelib-2026.03-21",
             "versionInfo": "2026.03",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/date/lib",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/date/lib",
             "filesAnalyzed": false,
             "licenseConcluded": "MIT",
             "licenseDeclared": "MIT",
@@ -601,7 +601,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/date/lib; source digest SHA-256 (relative-path-and-file-sha256-v1): 6cab1e4470195ef10b429df4cfc9d8d261feb6b6413dc312fb41c84420f6014c",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/date/lib; source digest SHA-256 (relative-path-and-file-sha256-v1): 6cab1e4470195ef10b429df4cfc9d8d261feb6b6413dc312fb41c84420f6014c",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -620,7 +620,7 @@
             "name": "XKCP SHA-3",
             "SPDXID": "SPDXRef-Source-XKCP-SHA-3-snapshot-aba3170bb6e1-22",
             "versionInfo": "snapshot-aba3170bb6e1",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/hash/sha3",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/hash/sha3",
             "filesAnalyzed": false,
             "licenseConcluded": "CC0-1.0 AND Brian-Gladman-3-Clause",
             "licenseDeclared": "CC0-1.0 AND Brian-Gladman-3-Clause",
@@ -628,7 +628,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/hash/sha3; source digest SHA-256 (relative-path-and-file-sha256-v1): aba3170bb6e15ba1bddf0d346e580d3f96c954ac252fe05f888c038cdcda735a",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/hash/sha3; source digest SHA-256 (relative-path-and-file-sha256-v1): aba3170bb6e15ba1bddf0d346e580d3f96c954ac252fe05f888c038cdcda735a",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -647,7 +647,7 @@
             "name": "xxHash",
             "SPDXID": "SPDXRef-Source-xxHash-0.8.2-23",
             "versionInfo": "0.8.2",
-            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.0/ext/hash/xxhash",
+            "downloadLocation": "https://github.com/php/php-src/tree/php-8.6.1/ext/hash/xxhash",
             "filesAnalyzed": false,
             "licenseConcluded": "BSD-2-Clause",
             "licenseDeclared": "BSD-2-Clause",
@@ -655,7 +655,7 @@
             "supplier": "Organization: PHP Group",
             "originator": "NOASSERTION",
             "primaryPackagePurpose": "LIBRARY",
-            "sourceInfo": "Bundled in php-8.6.0 source tree at ext/hash/xxhash; source digest SHA-256 (relative-path-and-file-sha256-v1): 4936a65fac03f41aed5a28eff95e5904b40a73821d02f3b6a408e408b035ea16",
+            "sourceInfo": "Bundled in php-8.6.1 source tree at ext/hash/xxhash; source digest SHA-256 (relative-path-and-file-sha256-v1): 4936a65fac03f41aed5a28eff95e5904b40a73821d02f3b6a408e408b035ea16",
             "checksums": [
                 {
                     "algorithm": "SHA256",
@@ -716,10 +716,10 @@
         },
         {
             "name": "apache",
-            "SPDXID": "SPDXRef-Dependency-apache-2.4.71-25",
-            "versionInfo": "2.4.71",
-            "packageFileName": "apache-2.4.71-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/apache-2.4.71-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-apache-2.4.71-1-25",
+            "versionInfo": "2.4.71-1",
+            "packageFileName": "apache-2.4.71-1-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/apache-2.4.71-1-vs18-x64.zip",
             "filesAnalyzed": false,
             "licenseConcluded": "Apache-2.0",
             "licenseDeclared": "Apache-2.0",
@@ -758,7 +758,7 @@
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-11-13T09:04:44Z",
+                    "annotationDate": "2026-12-01T19:35:07Z",
                     "comment": "source-origin=upstream; upstream=apache/httpd@2.4.71; source=apache/httpd@2.4.71; source-commit=4554c7436049b6a68bfee7fbae32fc5ced666355; not-affected-cves=CVE-1999-0289,CVE-1999-0678,CVE-2025-3891"
                 }
             ]
@@ -788,7 +788,7 @@
             "name": "zlib",
             "SPDXID": "SPDXRef-Dependency-zlib-1.4-27",
             "versionInfo": "1.4",
-            "downloadLocation": "NOASSERTION",
+            "downloadLocation": "git+https://github.com/Microsoft/vcpkg#ports/zlib",
             "homepage": "https://www.zlib.net/",
             "licenseConcluded": "Zlib",
             "licenseDeclared": "NOASSERTION",
@@ -798,7 +798,7 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:vcpkg/zlib@1.4?triplet=x64-windows-static-md"
+                    "referenceLocator": "pkg:vcpkg/zlib@1.4?triplet=x64-windows-static-md&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fzlib"
                 }
             ],
             "primaryPackagePurpose": "SOURCE",
@@ -808,8 +808,8 @@
         },
         {
             "name": "zlib:x64-windows-static-md",
-            "SPDXID": "SPDXRef-Dependency-zlib-x64-windows-static-md-01c77d9b06f3f43d6ab4cb6136af76195553e79ce55cd0700fb91991a7e9b099-28",
-            "versionInfo": "01c77d9b06f3f43d6ab4cb6136af76195553e79ce55cd0700fb91991a7e9b099",
+            "SPDXID": "SPDXRef-Dependency-zlib-x64-windows-static-md-dfca6fb38e5b9f0815bf96216d69a145d8f135308ade13097f7f6e38c0929dc6-28",
+            "versionInfo": "dfca6fb38e5b9f0815bf96216d69a145d8f135308ade13097f7f6e38c0929dc6",
             "downloadLocation": "NONE",
             "licenseConcluded": "Zlib",
             "licenseDeclared": "NOASSERTION",
@@ -820,19 +820,19 @@
             "filesAnalyzed": false
         },
         {
-            "SPDXID": "SPDXRef-Dependency-winlibs-zlib-cf7eb981cf4fce56a88608c68fd3f255a2c452c9-29",
+            "SPDXID": "SPDXRef-Dependency-madler-zlib-1.4-29",
             "checksums": [
                 {
                     "algorithm": "SHA512",
-                    "checksumValue": "7d44dcae97cbc5581b021346837aa58cef57902ea2382cb2289d187afa2402be6a09c8775de422c2262216d15164dc3c1e3a1e462da68700ce722ec7882181da"
+                    "checksumValue": "67f3ce120210a69aa05cece6f76d5f45b50d947c095169f0d699732d0182d7d04aec1af56a3fc6bbcc2af91a57e099cd73980b17f7d96ad90aeabbeaafbf1cbc"
                 }
             ],
-            "downloadLocation": "git+https://github.com/winlibs/zlib@cf7eb981cf4fce56a88608c68fd3f255a2c452c9",
+            "downloadLocation": "git+https://github.com/madler/zlib@v1.4",
             "licenseDeclared": "NOASSERTION",
-            "name": "winlibs/zlib",
+            "name": "madler/zlib",
             "primaryPackagePurpose": "SOURCE",
-            "versionInfo": "cf7eb981cf4fce56a88608c68fd3f255a2c452c9",
-            "supplier": "Organization: winlibs",
+            "versionInfo": "1.4",
+            "supplier": "Organization: madler",
             "licenseConcluded": "Zlib",
             "copyrightText": "See accompanying license and notice files.",
             "filesAnalyzed": false
@@ -861,8 +861,8 @@
         },
         {
             "name": "apr-util:x64-windows",
-            "SPDXID": "SPDXRef-Dependency-apr-util-x64-windows-27bd300ada13908a6e8614ef395aaf4630919092c7a23c7d27b6cf48f78be019-31",
-            "versionInfo": "27bd300ada13908a6e8614ef395aaf4630919092c7a23c7d27b6cf48f78be019",
+            "SPDXID": "SPDXRef-Dependency-apr-util-x64-windows-c5ce4f87e65f4854f799d76218788f31bfbc1e568dd546c10c353fcf7b53cc4b-31",
+            "versionInfo": "c5ce4f87e65f4854f799d76218788f31bfbc1e568dd546c10c353fcf7b53cc4b",
             "downloadLocation": "NONE",
             "licenseConcluded": "Apache-2.0",
             "licenseDeclared": "NOASSERTION",
@@ -915,8 +915,8 @@
         },
         {
             "name": "apr:x64-windows",
-            "SPDXID": "SPDXRef-Dependency-apr-x64-windows-c302e0187d625221cc8a5992de88668950033fbeea55ca2fcfbe3ce805169b8f-34",
-            "versionInfo": "c302e0187d625221cc8a5992de88668950033fbeea55ca2fcfbe3ce805169b8f",
+            "SPDXID": "SPDXRef-Dependency-apr-x64-windows-46f592d411e0aa5cd83ba8d950149d27ec75b1d45c2971630e4522ab4fa939e6-34",
+            "versionInfo": "46f592d411e0aa5cd83ba8d950149d27ec75b1d45c2971630e4522ab4fa939e6",
             "downloadLocation": "NONE",
             "licenseConcluded": "Apache-2.0",
             "licenseDeclared": "NOASSERTION",
@@ -949,7 +949,7 @@
             "name": "brotli",
             "SPDXID": "SPDXRef-Dependency-brotli-1.2.1-36",
             "versionInfo": "1.2.1",
-            "downloadLocation": "NOASSERTION",
+            "downloadLocation": "git+https://github.com/Microsoft/vcpkg#ports/brotli",
             "homepage": "https://github.com/google/brotli",
             "licenseConcluded": "MIT",
             "licenseDeclared": "NOASSERTION",
@@ -959,7 +959,7 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:vcpkg/brotli@1.2.1?triplet=x64-windows"
+                    "referenceLocator": "pkg:vcpkg/brotli@1.2.1?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fbrotli"
                 }
             ],
             "primaryPackagePurpose": "SOURCE",
@@ -969,8 +969,8 @@
         },
         {
             "name": "brotli:x64-windows",
-            "SPDXID": "SPDXRef-Dependency-brotli-x64-windows-d343860b75fc6f2859127c8727ecdf12427642fc76331f5c3d5bfedca1a5c720-37",
-            "versionInfo": "d343860b75fc6f2859127c8727ecdf12427642fc76331f5c3d5bfedca1a5c720",
+            "SPDXID": "SPDXRef-Dependency-brotli-x64-windows-759af68f84e73a693c473442b900708efad10be127c4412679740b1c6e5be12e-37",
+            "versionInfo": "759af68f84e73a693c473442b900708efad10be127c4412679740b1c6e5be12e",
             "downloadLocation": "NONE",
             "licenseConcluded": "MIT",
             "licenseDeclared": "NOASSERTION",
@@ -1000,8 +1000,8 @@
         },
         {
             "name": "curl",
-            "SPDXID": "SPDXRef-Dependency-curl-8.22.0-1-39",
-            "versionInfo": "8.22.0#1",
+            "SPDXID": "SPDXRef-Dependency-curl-8.23.0-39",
+            "versionInfo": "8.23.0",
             "downloadLocation": "git+https://github.com/Microsoft/vcpkg#ports/curl",
             "homepage": "https://curl.se/",
             "licenseConcluded": "BSD-3-Clause AND ISC AND curl",
@@ -1012,7 +1012,7 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:vcpkg/curl@8.22.0?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fcurl"
+                    "referenceLocator": "pkg:vcpkg/curl@8.23.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fcurl"
                 }
             ],
             "primaryPackagePurpose": "SOURCE",
@@ -1022,8 +1022,8 @@
         },
         {
             "name": "curl:x64-windows",
-            "SPDXID": "SPDXRef-Dependency-curl-x64-windows-48e8c970086175398852619d8dbefb959d27c60f839ca390208c903c4f4df6da-40",
-            "versionInfo": "48e8c970086175398852619d8dbefb959d27c60f839ca390208c903c4f4df6da",
+            "SPDXID": "SPDXRef-Dependency-curl-x64-windows-451a68bcad9f7a4c63d4b0a584fd6b86fa61699d20763ccbb14f457c7936a315-40",
+            "versionInfo": "451a68bcad9f7a4c63d4b0a584fd6b86fa61699d20763ccbb14f457c7936a315",
             "downloadLocation": "NONE",
             "licenseConcluded": "BSD-3-Clause AND ISC AND curl",
             "licenseDeclared": "NOASSERTION",
@@ -1034,18 +1034,18 @@
             "filesAnalyzed": false
         },
         {
-            "SPDXID": "SPDXRef-Dependency-curl-curl-curl-8-22-0-41",
+            "SPDXID": "SPDXRef-Dependency-curl-curl-curl-8-23-0-41",
             "checksums": [
                 {
                     "algorithm": "SHA512",
-                    "checksumValue": "6284a82c908329fda4b5a8c2efe409bf477a1fd79a0b71c04ae62ee407a4f00751722e98c1b73c728b0b79ee032eed1d1903876783c48cc6be71166619c025a7"
+                    "checksumValue": "e1003f374675a6ae50463995a6c705208c4247120093f1fcccf030847161235b3dfc0e40927114ccbc5b4530893990ccb96ec15400ffe4bcb275d26a0499f10e"
                 }
             ],
-            "downloadLocation": "git+https://github.com/curl/curl@curl-8_22_0",
+            "downloadLocation": "git+https://github.com/curl/curl@curl-8_23_0",
             "licenseDeclared": "NOASSERTION",
             "name": "curl/curl",
             "primaryPackagePurpose": "SOURCE",
-            "versionInfo": "curl-8_22_0",
+            "versionInfo": "curl-8_23_0",
             "supplier": "Organization: curl",
             "licenseConcluded": "BSD-3-Clause AND ISC AND curl",
             "copyrightText": "See accompanying license and notice files.",
@@ -1053,8 +1053,8 @@
         },
         {
             "name": "expat",
-            "SPDXID": "SPDXRef-Dependency-expat-2.8.5-42",
-            "versionInfo": "2.8.5",
+            "SPDXID": "SPDXRef-Dependency-expat-2.10.0-42",
+            "versionInfo": "2.10.0",
             "downloadLocation": "git+https://github.com/Microsoft/vcpkg#ports/expat",
             "homepage": "https://github.com/libexpat/libexpat",
             "licenseConcluded": "CC0-1.0 AND MIT",
@@ -1065,7 +1065,7 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:vcpkg/expat@2.8.5?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fexpat"
+                    "referenceLocator": "pkg:vcpkg/expat@2.10.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fexpat"
                 }
             ],
             "primaryPackagePurpose": "SOURCE",
@@ -1075,8 +1075,8 @@
         },
         {
             "name": "expat:x64-windows",
-            "SPDXID": "SPDXRef-Dependency-expat-x64-windows-8be17fe04ec5e9cd8ab111637a0ffd0b4b63c9ee689510908896b6e158fe0d72-43",
-            "versionInfo": "8be17fe04ec5e9cd8ab111637a0ffd0b4b63c9ee689510908896b6e158fe0d72",
+            "SPDXID": "SPDXRef-Dependency-expat-x64-windows-8de95fb6fc6cdb9c17f70434942a68b7b7350c26309c2c499f228f1aaca7d3f6-43",
+            "versionInfo": "8de95fb6fc6cdb9c17f70434942a68b7b7350c26309c2c499f228f1aaca7d3f6",
             "downloadLocation": "NONE",
             "licenseConcluded": "CC0-1.0 AND MIT",
             "licenseDeclared": "NOASSERTION",
@@ -1087,18 +1087,18 @@
             "filesAnalyzed": false
         },
         {
-            "SPDXID": "SPDXRef-Dependency-libexpat-libexpat-R-2-8-5-44",
+            "SPDXID": "SPDXRef-Dependency-libexpat-libexpat-R-2-10-0-44",
             "checksums": [
                 {
                     "algorithm": "SHA512",
-                    "checksumValue": "cae78e44039f3712465e5b976f7f6809d211a61cdfd2d3090c1fd1eca83ed2b0a4cd6e4a06122dd981b546b20a88ec59d25418843ea23db9aae553ea29e873c4"
+                    "checksumValue": "c525248bad66c41355620f0f6e7ed9035e958dca0008edfa5c2d4b49bad443eea0482c1c8cad72e12925c0da481ade3e88d6f59b638f60c77380a6fd613c10c8"
                 }
             ],
-            "downloadLocation": "git+https://github.com/libexpat/libexpat@R_2_8_5",
+            "downloadLocation": "git+https://github.com/libexpat/libexpat@R_2_10_0",
             "licenseDeclared": "NOASSERTION",
             "name": "libexpat/libexpat",
             "primaryPackagePurpose": "SOURCE",
-            "versionInfo": "R_2_8_5",
+            "versionInfo": "R_2_10_0",
             "supplier": "Organization: libexpat",
             "licenseConcluded": "CC0-1.0 AND MIT",
             "copyrightText": "See accompanying license and notice files.",
@@ -1128,8 +1128,8 @@
         },
         {
             "name": "jansson:x64-windows",
-            "SPDXID": "SPDXRef-Dependency-jansson-x64-windows-feeb432bcd35d8f8b868522ba47610e82f409914ad91d45772e2f5cfe7940a8e-46",
-            "versionInfo": "feeb432bcd35d8f8b868522ba47610e82f409914ad91d45772e2f5cfe7940a8e",
+            "SPDXID": "SPDXRef-Dependency-jansson-x64-windows-f1560256f5d23a59ac71528a32d4b20d280e4acaa7010ec629916c989c7a02b1-46",
+            "versionInfo": "f1560256f5d23a59ac71528a32d4b20d280e4acaa7010ec629916c989c7a02b1",
             "downloadLocation": "NONE",
             "licenseConcluded": "MIT AND dtoa",
             "licenseDeclared": "NOASSERTION",
@@ -1181,8 +1181,8 @@
         },
         {
             "name": "lua:x64-windows",
-            "SPDXID": "SPDXRef-Dependency-lua-x64-windows-201820b9aa999ca304e0faf7a62715bdce11410a13c8a6c90a5f9ef5258d8b71-49",
-            "versionInfo": "201820b9aa999ca304e0faf7a62715bdce11410a13c8a6c90a5f9ef5258d8b71",
+            "SPDXID": "SPDXRef-Dependency-lua-x64-windows-8404b323c6f2d600be034e985ad5ea600b942fbd5775b802de82a178731c1b39-49",
+            "versionInfo": "8404b323c6f2d600be034e985ad5ea600b942fbd5775b802de82a178731c1b39",
             "downloadLocation": "NONE",
             "licenseConcluded": "MIT",
             "licenseDeclared": "NOASSERTION",
@@ -1213,8 +1213,8 @@
         },
         {
             "name": "nghttp2",
-            "SPDXID": "SPDXRef-Dependency-nghttp2-1.70.0-51",
-            "versionInfo": "1.70.0",
+            "SPDXID": "SPDXRef-Dependency-nghttp2-1.71.0-51",
+            "versionInfo": "1.71.0",
             "downloadLocation": "git+https://github.com/Microsoft/vcpkg#ports/nghttp2",
             "homepage": "https://github.com/nghttp2/nghttp2",
             "licenseConcluded": "MIT",
@@ -1225,7 +1225,7 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:vcpkg/nghttp2@1.70.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fnghttp2"
+                    "referenceLocator": "pkg:vcpkg/nghttp2@1.71.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fnghttp2"
                 }
             ],
             "primaryPackagePurpose": "SOURCE",
@@ -1235,8 +1235,8 @@
         },
         {
             "name": "nghttp2:x64-windows",
-            "SPDXID": "SPDXRef-Dependency-nghttp2-x64-windows-a8b11b45715da773fbc25cfdd71d60b67424a2e43bc8757c3471adc8bf526779-52",
-            "versionInfo": "a8b11b45715da773fbc25cfdd71d60b67424a2e43bc8757c3471adc8bf526779",
+            "SPDXID": "SPDXRef-Dependency-nghttp2-x64-windows-c0f282714c619b125722a0ddb997fbbac1babab4466349e449003fd0dafc2b80-52",
+            "versionInfo": "c0f282714c619b125722a0ddb997fbbac1babab4466349e449003fd0dafc2b80",
             "downloadLocation": "NONE",
             "licenseConcluded": "MIT",
             "licenseDeclared": "NOASSERTION",
@@ -1247,18 +1247,18 @@
             "filesAnalyzed": false
         },
         {
-            "SPDXID": "SPDXRef-Dependency-nghttp2-nghttp2-1.70.0-53",
+            "SPDXID": "SPDXRef-Dependency-nghttp2-nghttp2-1.71.0-53",
             "checksums": [
                 {
                     "algorithm": "SHA512",
-                    "checksumValue": "f5f35fdbbf289bb810ce2cc6260cd1d5fb0f72d886d6f0939924fd098715d2aec9ca8c05d3c4fdaf107fc675897af2033785a0c41a04220d2e9fb335807c770a"
+                    "checksumValue": "bb838c3c111d6be59b2a2d73643278a19da52057dbdbf663992b54742fe006c6f760ff4ae36d98745d1aa1a5047666383d96eb8569109724ed2a867b9aae9a68"
                 }
             ],
-            "downloadLocation": "git+https://github.com/nghttp2/nghttp2@v1.70.0",
+            "downloadLocation": "git+https://github.com/nghttp2/nghttp2@v1.71.0",
             "licenseDeclared": "NOASSERTION",
             "name": "nghttp2/nghttp2",
             "primaryPackagePurpose": "SOURCE",
-            "versionInfo": "1.70.0",
+            "versionInfo": "1.71.0",
             "supplier": "Organization: nghttp2",
             "licenseConcluded": "MIT",
             "copyrightText": "See accompanying license and notice files.",
@@ -1266,8 +1266,8 @@
         },
         {
             "name": "openssl",
-            "SPDXID": "SPDXRef-Dependency-openssl-3.6.4-1-54",
-            "versionInfo": "3.6.4#1",
+            "SPDXID": "SPDXRef-Dependency-openssl-3.6.5-2-54",
+            "versionInfo": "3.6.5#2",
             "downloadLocation": "git+https://github.com/Microsoft/vcpkg#ports/openssl",
             "homepage": "https://www.openssl.org",
             "licenseConcluded": "Apache-2.0",
@@ -1278,7 +1278,7 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:vcpkg/openssl@3.6.4?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fopenssl"
+                    "referenceLocator": "pkg:vcpkg/openssl@3.6.5?port_version=2&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fopenssl"
                 }
             ],
             "primaryPackagePurpose": "SOURCE",
@@ -1288,8 +1288,8 @@
         },
         {
             "name": "openssl:x64-windows",
-            "SPDXID": "SPDXRef-Dependency-openssl-x64-windows-1e74d8e64e0a3e32f31c5ab4737c1201888967c860b718a3f6655278961437b3-55",
-            "versionInfo": "1e74d8e64e0a3e32f31c5ab4737c1201888967c860b718a3f6655278961437b3",
+            "SPDXID": "SPDXRef-Dependency-openssl-x64-windows-fd42e453c275814e53bbde182a6ef16a98a2f0833aec9ffa3df24f0371e0c552-55",
+            "versionInfo": "fd42e453c275814e53bbde182a6ef16a98a2f0833aec9ffa3df24f0371e0c552",
             "downloadLocation": "NONE",
             "licenseConcluded": "Apache-2.0",
             "licenseDeclared": "NOASSERTION",
@@ -1300,18 +1300,18 @@
             "filesAnalyzed": false
         },
         {
-            "SPDXID": "SPDXRef-Dependency-openssl-openssl-3.6.4-56",
+            "SPDXID": "SPDXRef-Dependency-openssl-openssl-3.6.5-56",
             "checksums": [
                 {
                     "algorithm": "SHA512",
-                    "checksumValue": "f67b9cbf0b47d25904f912e22d90e920eabd3f346c136c38b21dab8a0a1d61eaff593b75ceb519c95d464116487ea4e4db83535db5a666ea2c6612e8310e5d0a"
+                    "checksumValue": "40f0b346a9a5cf4cb37f1ecebdc74750c39a95783710061bfac58964883b0831543ecee0aee9f747ea093781b13c58a543b0b935d222519e3cb19648d77a0276"
                 }
             ],
-            "downloadLocation": "git+https://github.com/openssl/openssl@openssl-3.6.4",
+            "downloadLocation": "git+https://github.com/openssl/openssl@openssl-3.6.5",
             "licenseDeclared": "NOASSERTION",
             "name": "openssl/openssl",
             "primaryPackagePurpose": "SOURCE",
-            "versionInfo": "3.6.4",
+            "versionInfo": "3.6.5",
             "supplier": "Organization: openssl",
             "licenseConcluded": "Apache-2.0",
             "copyrightText": "See accompanying license and notice files.",
@@ -1319,11 +1319,11 @@
         },
         {
             "name": "pcre2",
-            "SPDXID": "SPDXRef-Dependency-pcre2-10.47-1-57",
-            "versionInfo": "10.47#1",
+            "SPDXID": "SPDXRef-Dependency-pcre2-10.49-2-57",
+            "versionInfo": "10.49#2",
             "downloadLocation": "git+https://github.com/Microsoft/vcpkg#ports/pcre2",
             "homepage": "https://github.com/PCRE2Project/pcre2",
-            "licenseConcluded": "BSD-3-Clause",
+            "licenseConcluded": "BSD-2-Clause AND BSD-3-Clause WITH PCRE2-exception",
             "licenseDeclared": "NOASSERTION",
             "description": "Regular Expression pattern matching using the same syntax and semantics as Perl 5.",
             "comment": "This is the port (recipe) consumed by vcpkg.",
@@ -1331,7 +1331,7 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:vcpkg/pcre2@10.47?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fpcre2"
+                    "referenceLocator": "pkg:vcpkg/pcre2@10.49?port_version=2&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fpcre2"
                 }
             ],
             "primaryPackagePurpose": "SOURCE",
@@ -1341,10 +1341,10 @@
         },
         {
             "name": "pcre2:x64-windows",
-            "SPDXID": "SPDXRef-Dependency-pcre2-x64-windows-c85aef5ab7ab7d469ceb08dfcba24eed854172bd1bb2dd3c2eea6f9612b588b2-58",
-            "versionInfo": "c85aef5ab7ab7d469ceb08dfcba24eed854172bd1bb2dd3c2eea6f9612b588b2",
+            "SPDXID": "SPDXRef-Dependency-pcre2-x64-windows-eb955e3d2f0a45d2b47d1cd4fedd249419f0a059cf952f084c4052601e663447-58",
+            "versionInfo": "eb955e3d2f0a45d2b47d1cd4fedd249419f0a059cf952f084c4052601e663447",
             "downloadLocation": "NONE",
-            "licenseConcluded": "BSD-3-Clause",
+            "licenseConcluded": "BSD-2-Clause AND BSD-3-Clause WITH PCRE2-exception",
             "licenseDeclared": "NOASSERTION",
             "comment": "This is a binary package built by vcpkg.",
             "primaryPackagePurpose": "LIBRARY",
@@ -1353,36 +1353,55 @@
             "filesAnalyzed": false
         },
         {
-            "SPDXID": "SPDXRef-Dependency-PCRE2Project-pcre2-10.47-59",
+            "SPDXID": "SPDXRef-Dependency-PCRE2Project-pcre2-10.49-59",
             "checksums": [
                 {
                     "algorithm": "SHA512",
-                    "checksumValue": "4deef8ce95711e65fe07624e6b2aace794594adb15e8363a0279a7b947bf5c75a5858fbdc5251d0a28a7ca97ae8bba561aa5f85805d5c07d417d3e7b3b3486a4"
+                    "checksumValue": "8257285809a9a4afb441869936740ae5ff04cc4bd95f86c8e4b9fd41f3b6a194e88d0aaa1c2cfc01b8845984993736fa5e77201c82021842acc87451d8f62f8b"
                 }
             ],
-            "downloadLocation": "git+https://github.com/PCRE2Project/pcre2@pcre2-10.47",
+            "downloadLocation": "git+https://github.com/PCRE2Project/pcre2@pcre2-10.49",
             "licenseDeclared": "NOASSERTION",
             "name": "PCRE2Project/pcre2",
             "primaryPackagePurpose": "SOURCE",
-            "versionInfo": "10.47",
+            "versionInfo": "10.49",
             "supplier": "Organization: PCRE2Project",
-            "licenseConcluded": "BSD-3-Clause",
+            "licenseConcluded": "BSD-2-Clause AND BSD-3-Clause WITH PCRE2-exception",
             "copyrightText": "See accompanying license and notice files.",
             "filesAnalyzed": false
         },
         {
-            "SPDXID": "SPDXRef-Dependency-zherczeg-sljit-45f910b78c6605ebf5b53d3ec7cb00f2312fe417-60",
+            "SPDXID": "SPDXRef-Dependency-pcre2-pcre2-10.49-sljit-gitlink.json-10.49-60",
             "checksums": [
                 {
                     "algorithm": "SHA512",
-                    "checksumValue": "c05c83cc762f430c01e2aaf876aaac41a70b67ed8b91bc81102ad527c8921c5e75b41bab35bb8237dd5f53fecd7b8f31206865efffce2ea0a1aa9c87079fc643"
+                    "checksumValue": "719fa1d8d8e1e749ce6f7370db32818268f84b1376ed9367fd5290ab440d8bea7a6a25a68e55045a45da68b0ce7a55daa0d7acd2f1b11774319b50268c02441c"
                 }
             ],
-            "downloadLocation": "git+https://github.com/zherczeg/sljit@45f910b78c6605ebf5b53d3ec7cb00f2312fe417",
+            "downloadLocation": "https://api.github.com/repos/PCRE2Project/pcre2/contents/deps/sljit?ref=pcre2-10.49",
+            "licenseDeclared": "NOASSERTION",
+            "name": "pcre2-pcre2-10.49-sljit-gitlink.json",
+            "packageFileName": "pcre2-pcre2-10.49-sljit-gitlink.json",
+            "primaryPackagePurpose": "SOURCE",
+            "versionInfo": "10.49",
+            "supplier": "Organization: api.github.com",
+            "licenseConcluded": "BSD-2-Clause AND BSD-3-Clause WITH PCRE2-exception",
+            "copyrightText": "See accompanying license and notice files.",
+            "filesAnalyzed": false
+        },
+        {
+            "SPDXID": "SPDXRef-Dependency-zherczeg-sljit-de0259c7aaf36aa40cba8014f3fad3edde9307f9-61",
+            "checksums": [
+                {
+                    "algorithm": "SHA512",
+                    "checksumValue": "e5cc01f941877558f19859aedc9079c155f752a92e6d94fc5fb716e483b8fcb3a8495a5974bbb545d6d9a947ca97ebb36bfe278c4dc083afeb48b8ccab36895b"
+                }
+            ],
+            "downloadLocation": "git+https://github.com/zherczeg/sljit@de0259c7aaf36aa40cba8014f3fad3edde9307f9",
             "licenseDeclared": "NOASSERTION",
             "name": "zherczeg/sljit",
             "primaryPackagePurpose": "SOURCE",
-            "versionInfo": "45f910b78c6605ebf5b53d3ec7cb00f2312fe417",
+            "versionInfo": "de0259c7aaf36aa40cba8014f3fad3edde9307f9",
             "supplier": "Person: Zoltan Herczeg",
             "licenseConcluded": "BSD-2-Clause",
             "copyrightText": "See accompanying license and notice files.",
@@ -1390,9 +1409,9 @@
         },
         {
             "name": "zlib",
-            "SPDXID": "SPDXRef-Dependency-zlib-1.4-61",
+            "SPDXID": "SPDXRef-Dependency-zlib-1.4-62",
             "versionInfo": "1.4",
-            "downloadLocation": "NOASSERTION",
+            "downloadLocation": "git+https://github.com/Microsoft/vcpkg#ports/zlib",
             "homepage": "https://www.zlib.net/",
             "licenseConcluded": "Zlib",
             "licenseDeclared": "NOASSERTION",
@@ -1402,7 +1421,7 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:vcpkg/zlib@1.4?triplet=x64-windows"
+                    "referenceLocator": "pkg:vcpkg/zlib@1.4?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fzlib"
                 }
             ],
             "primaryPackagePurpose": "SOURCE",
@@ -1412,8 +1431,8 @@
         },
         {
             "name": "zlib:x64-windows",
-            "SPDXID": "SPDXRef-Dependency-zlib-x64-windows-59bb28228a0cd62e622c4980d1b1777da34d736effb1d675d456ae02bcc5f5b1-62",
-            "versionInfo": "59bb28228a0cd62e622c4980d1b1777da34d736effb1d675d456ae02bcc5f5b1",
+            "SPDXID": "SPDXRef-Dependency-zlib-x64-windows-2883cd7a55eef3ebca5fbf0149b86cd08556ece92a837c079d56cfc22fb691ee-63",
+            "versionInfo": "2883cd7a55eef3ebca5fbf0149b86cd08556ece92a837c079d56cfc22fb691ee",
             "downloadLocation": "NONE",
             "licenseConcluded": "Zlib",
             "licenseDeclared": "NOASSERTION",
@@ -1425,7 +1444,7 @@
         },
         {
             "name": "brotli",
-            "SPDXID": "SPDXRef-Dependency-brotli-1.2.1-63",
+            "SPDXID": "SPDXRef-Dependency-brotli-1.2.1-64",
             "versionInfo": "1.2.1",
             "packageFileName": "brotli-1.2.1-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/brotli-1.2.1-vs18-x64.zip",
@@ -1474,7 +1493,7 @@
         },
         {
             "name": "fbclient",
-            "SPDXID": "SPDXRef-Dependency-fbclient-4.0.7-64",
+            "SPDXID": "SPDXRef-Dependency-fbclient-4.0.7-65",
             "versionInfo": "4.0.7",
             "packageFileName": "fbclient-4.0.7-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/fbclient-4.0.7-vs18-x64.zip",
@@ -1513,7 +1532,7 @@
         },
         {
             "name": "freetype",
-            "SPDXID": "SPDXRef-Dependency-freetype-2.15.0-65",
+            "SPDXID": "SPDXRef-Dependency-freetype-2.15.0-66",
             "versionInfo": "2.15.0",
             "packageFileName": "freetype-2.15.0-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/freetype-2.15.0-vs18-x64.zip",
@@ -1562,10 +1581,10 @@
         },
         {
             "name": "glib",
-            "SPDXID": "SPDXRef-Dependency-glib-2.90.1-66",
-            "versionInfo": "2.90.1",
-            "packageFileName": "glib-2.90.1-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/glib-2.90.1-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-glib-2.90.2-1-67",
+            "versionInfo": "2.90.2-1",
+            "packageFileName": "glib-2.90.2-1-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/glib-2.90.2-1-vs18-x64.zip",
             "filesAnalyzed": false,
             "licenseConcluded": "LGPL-2.1-or-later",
             "licenseDeclared": "LGPL-2.1-or-later",
@@ -1577,12 +1596,12 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:generic/glib@2.90.1"
+                    "referenceLocator": "pkg:generic/glib@2.90.2"
                 },
                 {
                     "referenceCategory": "SECURITY",
                     "referenceType": "cpe23Type",
-                    "referenceLocator": "cpe:2.3:a:gnome:glib:2.90.1:*:*:*:*:*:*:*"
+                    "referenceLocator": "cpe:2.3:a:gnome:glib:2.90.2:*:*:*:*:*:*:*"
                 },
                 {
                     "referenceCategory": "OTHER",
@@ -1592,29 +1611,29 @@
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "https://github.com/GNOME/glib/tree/2.90.1"
+                    "referenceLocator": "https://github.com/GNOME/glib/tree/2.90.2"
                 },
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "git+https://github.com/winlibs/glib.git@3d33aa2203f1686cb7ff8ff63c707855c019b5b1"
+                    "referenceLocator": "git+https://github.com/winlibs/glib.git@a7fcdb195694b7dd881430059945f790fdce7dc8"
                 }
             ],
             "annotations": [
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-11-06T12:27:04Z",
-                    "comment": "source-origin=winlibs-fork; upstream=GNOME/glib@2.90.1; source=winlibs/glib@glib-2.90.1; source-commit=3d33aa2203f1686cb7ff8ff63c707855c019b5b1"
+                    "annotationDate": "2026-12-06T21:28:43Z",
+                    "comment": "source-origin=winlibs-fork; upstream=GNOME/glib@2.90.2; source=winlibs/glib@glib-2.90.2-1; source-commit=a7fcdb195694b7dd881430059945f790fdce7dc8"
                 }
             ]
         },
         {
             "name": "libffi",
-            "SPDXID": "SPDXRef-Dependency-libffi-3.8.0-1-67",
-            "versionInfo": "3.8.0-1",
-            "packageFileName": "libffi-3.8.0-1-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libffi-3.8.0-1-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-libffi-3.8.3-68",
+            "versionInfo": "3.8.3",
+            "packageFileName": "libffi-3.8.3-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libffi-3.8.3-vs18-x64.zip",
             "licenseConcluded": "MIT",
             "licenseDeclared": "MIT",
             "copyrightText": "See accompanying license and notice files.",
@@ -1625,7 +1644,7 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:generic/libffi@3.8.0"
+                    "referenceLocator": "pkg:generic/libffi@3.8.3"
                 },
                 {
                     "referenceCategory": "OTHER",
@@ -1635,27 +1654,27 @@
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "https://github.com/libffi/libffi/tree/v3.8.0"
+                    "referenceLocator": "https://github.com/libffi/libffi/tree/v3.8.3"
                 },
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "git+https://github.com/winlibs/libffi.git@7361cc377275eb1c2d2e7ae0112d05fdb5ce6918"
+                    "referenceLocator": "git+https://github.com/winlibs/libffi.git@34f0a85978a8c7b2da404b8e7201d442f944ce23"
                 }
             ],
             "annotations": [
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-10-13T13:46:26Z",
-                    "comment": "source-origin=winlibs-fork; upstream=libffi/libffi@v3.8.0; source=winlibs/libffi@libffi-3.8.0-1; source-commit=7361cc377275eb1c2d2e7ae0112d05fdb5ce6918"
+                    "annotationDate": "2026-12-06T21:23:57Z",
+                    "comment": "source-origin=winlibs-fork; upstream=libffi/libffi@v3.8.3; source=winlibs/libffi@libffi-3.8.3; source-commit=34f0a85978a8c7b2da404b8e7201d442f944ce23"
                 }
             ],
             "filesAnalyzed": false
         },
         {
             "name": "libintl",
-            "SPDXID": "SPDXRef-Dependency-libintl-1.0-68",
+            "SPDXID": "SPDXRef-Dependency-libintl-1.0-69",
             "versionInfo": "1.0",
             "packageFileName": "libintl-1.0-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libintl-1.0-vs18-x64.zip",
@@ -1699,7 +1718,7 @@
         },
         {
             "name": "zlib",
-            "SPDXID": "SPDXRef-Dependency-zlib-1.4-69",
+            "SPDXID": "SPDXRef-Dependency-zlib-1.4-70",
             "versionInfo": "1.4",
             "packageFileName": "zlib-1.4-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/zlib-1.4-vs18-x64.zip",
@@ -1748,7 +1767,7 @@
         },
         {
             "name": "libargon2",
-            "SPDXID": "SPDXRef-Dependency-libargon2-20190702-70",
+            "SPDXID": "SPDXRef-Dependency-libargon2-20190702-71",
             "versionInfo": "20190702",
             "packageFileName": "libargon2-20190702-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libargon2-20190702-vs18-x64.zip",
@@ -1792,7 +1811,7 @@
         },
         {
             "name": "libavif",
-            "SPDXID": "SPDXRef-Dependency-libavif-1.4.2-71",
+            "SPDXID": "SPDXRef-Dependency-libavif-1.4.2-72",
             "versionInfo": "1.4.2",
             "packageFileName": "libavif-1.4.2-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libavif-1.4.2-vs18-x64.zip",
@@ -1836,7 +1855,7 @@
         },
         {
             "name": "aom",
-            "SPDXID": "SPDXRef-Dependency-aom-3.14.1-72",
+            "SPDXID": "SPDXRef-Dependency-aom-3.14.1-73",
             "versionInfo": "3.14.1",
             "downloadLocation": "https://aomedia.googlesource.com/aom/+/refs/tags/v3.14.1",
             "filesAnalyzed": false,
@@ -1857,7 +1876,7 @@
         },
         {
             "name": "libbzip2",
-            "SPDXID": "SPDXRef-Dependency-libbzip2-1.0.8-1-73",
+            "SPDXID": "SPDXRef-Dependency-libbzip2-1.0.8-1-74",
             "versionInfo": "1.0.8-1",
             "packageFileName": "libbzip2-1.0.8-1-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libbzip2-1.0.8-1-vs18-x64.zip",
@@ -1901,10 +1920,10 @@
         },
         {
             "name": "libcurl",
-            "SPDXID": "SPDXRef-Dependency-libcurl-8.23.0-2-74",
-            "versionInfo": "8.23.0-2",
-            "packageFileName": "libcurl-8.23.0-2-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libcurl-8.23.0-2-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-libcurl-8.24.0-2-75",
+            "versionInfo": "8.24.0-2",
+            "packageFileName": "libcurl-8.24.0-2-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libcurl-8.24.0-2-vs18-x64.zip",
             "filesAnalyzed": false,
             "licenseConcluded": "curl",
             "licenseDeclared": "curl",
@@ -1916,12 +1935,12 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:generic/curl@8.23.0"
+                    "referenceLocator": "pkg:generic/curl@8.24.0"
                 },
                 {
                     "referenceCategory": "SECURITY",
                     "referenceType": "cpe23Type",
-                    "referenceLocator": "cpe:2.3:a:haxx:curl:8.23.0:*:*:*:*:*:*:*"
+                    "referenceLocator": "cpe:2.3:a:haxx:curl:8.24.0:*:*:*:*:*:*:*"
                 },
                 {
                     "referenceCategory": "OTHER",
@@ -1931,29 +1950,29 @@
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "https://github.com/curl/curl/tree/curl-8_23_0"
+                    "referenceLocator": "https://github.com/curl/curl/tree/curl-8_24_0"
                 },
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "git+https://github.com/winlibs/curl.git@43598272579250d20c3587d018bda5a2d5222f92"
+                    "referenceLocator": "git+https://github.com/winlibs/curl.git@71b613fb0d19ae8f71c4bb1915cf48aadb2ad470"
                 }
             ],
             "annotations": [
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-11-06T12:31:15Z",
-                    "comment": "source-origin=winlibs-fork; upstream=curl/curl@curl-8_23_0; source=winlibs/curl@libcurl-8.23.0-2; source-commit=43598272579250d20c3587d018bda5a2d5222f92"
+                    "annotationDate": "2026-12-11T01:14:58Z",
+                    "comment": "source-origin=winlibs-fork; upstream=curl/curl@curl-8_24_0; source=winlibs/curl@libcurl-8.24.0-2; source-commit=71b613fb0d19ae8f71c4bb1915cf48aadb2ad470"
                 }
             ]
         },
         {
             "name": "libssh2",
-            "SPDXID": "SPDXRef-Dependency-libssh2-1.11.1-11-75",
-            "versionInfo": "1.11.1-11",
-            "packageFileName": "libssh2-1.11.1-11-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libssh2-1.11.1-11-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-libssh2-1.11.1-14-76",
+            "versionInfo": "1.11.1-14",
+            "packageFileName": "libssh2-1.11.1-14-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libssh2-1.11.1-14-vs18-x64.zip",
             "licenseConcluded": "BSD-3-Clause",
             "licenseDeclared": "BSD-3-Clause",
             "copyrightText": "See accompanying license and notice files.",
@@ -1991,18 +2010,18 @@
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-11-06T12:27:16Z",
-                    "comment": "source-origin=winlibs-fork; upstream=libssh2/libssh2@libssh2-1.11.1; source=winlibs/libssh2@libssh2-1.11.1-11; source-commit=7817741ff29d52165b0e8c157acbe4c0ec582117; fixed-vulnerabilities=CVE-2026-7598,CVE-2025-15661,CVE-2026-55199,CVE-2026-55200,CVE-2026-58050,CVE-2026-58051,CVE-2026-66032,CVE-2026-66033,CVE-2026-66034,CVE-2026-66035; fixed-cves=CVE-2026-7598,CVE-2025-15661,CVE-2026-55199,CVE-2026-55200,CVE-2026-58050,CVE-2026-58051,CVE-2026-66032,CVE-2026-66033,CVE-2026-66034,CVE-2026-66035"
+                    "annotationDate": "2026-12-02T11:46:22Z",
+                    "comment": "source-origin=winlibs-fork; upstream=libssh2/libssh2@libssh2-1.11.1; source=winlibs/libssh2@libssh2-1.11.1-14; source-commit=7817741ff29d52165b0e8c157acbe4c0ec582117; fixed-vulnerabilities=CVE-2026-7598,CVE-2025-15661,CVE-2026-55199,CVE-2026-55200,CVE-2026-58050,CVE-2026-58051,CVE-2026-66032,CVE-2026-66033,CVE-2026-66034,CVE-2026-66035; fixed-cves=CVE-2026-7598,CVE-2025-15661,CVE-2026-55199,CVE-2026-55200,CVE-2026-58050,CVE-2026-58051,CVE-2026-66032,CVE-2026-66033,CVE-2026-66034,CVE-2026-66035"
                 }
             ],
             "filesAnalyzed": false
         },
         {
             "name": "openssl",
-            "SPDXID": "SPDXRef-Dependency-openssl-4.0.3-76",
-            "versionInfo": "4.0.3",
-            "packageFileName": "openssl-4.0.3-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/openssl-4.0.3-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-openssl-4.0.4-77",
+            "versionInfo": "4.0.4",
+            "packageFileName": "openssl-4.0.4-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/openssl-4.0.4-vs18-x64.zip",
             "licenseConcluded": "Apache-2.0",
             "licenseDeclared": "Apache-2.0",
             "copyrightText": "See accompanying license and notice files.",
@@ -2013,12 +2032,12 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:generic/openssl@4.0.3"
+                    "referenceLocator": "pkg:generic/openssl@4.0.4"
                 },
                 {
                     "referenceCategory": "SECURITY",
                     "referenceType": "cpe23Type",
-                    "referenceLocator": "cpe:2.3:a:openssl:openssl:4.0.3:*:*:*:*:*:*:*"
+                    "referenceLocator": "cpe:2.3:a:openssl:openssl:4.0.4:*:*:*:*:*:*:*"
                 },
                 {
                     "referenceCategory": "OTHER",
@@ -2028,30 +2047,30 @@
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "https://github.com/openssl/openssl/tree/openssl-4.0.3"
+                    "referenceLocator": "https://github.com/openssl/openssl/tree/openssl-4.0.4"
                 },
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "git+https://github.com/winlibs/openssl.git@2eff43ade5de21986e9f5f343bcd0367f2bf3120"
+                    "referenceLocator": "git+https://github.com/winlibs/openssl.git@aff942f18186e3a230a399cf6f9db0aedc06d734"
                 }
             ],
             "annotations": [
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-10-02T11:27:15Z",
-                    "comment": "source-origin=winlibs-fork; upstream=openssl/openssl@openssl-4.0.3; source=winlibs/openssl@openssl-4.0.3; source-commit=2eff43ade5de21986e9f5f343bcd0367f2bf3120"
+                    "annotationDate": "2026-12-02T08:03:00Z",
+                    "comment": "source-origin=winlibs-fork; upstream=openssl/openssl@openssl-4.0.4; source=winlibs/openssl@openssl-4.0.4; source-commit=aff942f18186e3a230a399cf6f9db0aedc06d734"
                 }
             ],
             "filesAnalyzed": false
         },
         {
             "name": "libzstd",
-            "SPDXID": "SPDXRef-Dependency-libzstd-1.5.7-77",
-            "versionInfo": "1.5.7",
-            "packageFileName": "libzstd-1.5.7-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libzstd-1.5.7-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-libzstd-1.6.0-78",
+            "versionInfo": "1.6.0",
+            "packageFileName": "libzstd-1.6.0-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libzstd-1.6.0-vs18-x64.zip",
             "licenseConcluded": "BSD-3-Clause OR GPL-2.0-only",
             "licenseDeclared": "BSD-3-Clause OR GPL-2.0-only",
             "copyrightText": "See accompanying license and notice files.",
@@ -2062,7 +2081,7 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:generic/zstd@1.5.7"
+                    "referenceLocator": "pkg:generic/zstd@1.6.0"
                 },
                 {
                     "referenceCategory": "OTHER",
@@ -2072,30 +2091,30 @@
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "https://github.com/facebook/zstd/tree/v1.5.7"
+                    "referenceLocator": "https://github.com/facebook/zstd/tree/v1.6.0"
                 },
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "git+https://github.com/facebook/zstd.git@f8745da6ff1ad1e7bab384bd1f9d742439278e99"
+                    "referenceLocator": "git+https://github.com/facebook/zstd.git@916e8e70b33317d469a41ee837e47317807815c8"
                 }
             ],
             "annotations": [
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-07-16T13:24:24Z",
-                    "comment": "source-origin=upstream; upstream=facebook/zstd@v1.5.7; source=facebook/zstd@v1.5.7; source-commit=f8745da6ff1ad1e7bab384bd1f9d742439278e99"
+                    "annotationDate": "2026-12-01T17:24:06Z",
+                    "comment": "source-origin=upstream; upstream=facebook/zstd@v1.6.0; source=facebook/zstd@v1.6.0; source-commit=916e8e70b33317d469a41ee837e47317807815c8"
                 }
             ],
             "filesAnalyzed": false
         },
         {
             "name": "nghttp2",
-            "SPDXID": "SPDXRef-Dependency-nghttp2-1.70.0-78",
-            "versionInfo": "1.70.0",
-            "packageFileName": "nghttp2-1.70.0-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/nghttp2-1.70.0-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-nghttp2-1.71.0-79",
+            "versionInfo": "1.71.0",
+            "packageFileName": "nghttp2-1.71.0-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/nghttp2-1.71.0-vs18-x64.zip",
             "licenseConcluded": "MIT",
             "licenseDeclared": "MIT",
             "copyrightText": "See accompanying license and notice files.",
@@ -2106,12 +2125,12 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:generic/nghttp2@1.70.0"
+                    "referenceLocator": "pkg:generic/nghttp2@1.71.0"
                 },
                 {
                     "referenceCategory": "SECURITY",
                     "referenceType": "cpe23Type",
-                    "referenceLocator": "cpe:2.3:a:nghttp2:nghttp2:1.70.0:*:*:*:*:*:*:*"
+                    "referenceLocator": "cpe:2.3:a:nghttp2:nghttp2:1.71.0:*:*:*:*:*:*:*"
                 },
                 {
                     "referenceCategory": "OTHER",
@@ -2121,30 +2140,30 @@
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "https://github.com/nghttp2/nghttp2/tree/v1.70.0"
+                    "referenceLocator": "https://github.com/nghttp2/nghttp2/tree/v1.71.0"
                 },
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "git+https://github.com/winlibs/nghttp2.git@50895b5f3cebeb2553a4e40a62561707a1a129e0"
+                    "referenceLocator": "git+https://github.com/winlibs/nghttp2.git@eb764d2477037b11e7cc48806bcaabc0f0933be5"
                 }
             ],
             "annotations": [
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-08-17T13:25:38Z",
-                    "comment": "source-origin=winlibs-fork; upstream=nghttp2/nghttp2@v1.70.0; source=winlibs/nghttp2@nghttp2-1.70.0; source-commit=50895b5f3cebeb2553a4e40a62561707a1a129e0"
+                    "annotationDate": "2026-12-01T17:26:35Z",
+                    "comment": "source-origin=winlibs-fork; upstream=nghttp2/nghttp2@v1.71.0; source=winlibs/nghttp2@nghttp2-1.71.0; source-commit=eb764d2477037b11e7cc48806bcaabc0f0933be5"
                 }
             ],
             "filesAnalyzed": false
         },
         {
             "name": "libenchant2",
-            "SPDXID": "SPDXRef-Dependency-libenchant2-2.8.21-1-79",
-            "versionInfo": "2.8.21-1",
-            "packageFileName": "libenchant2-2.8.21-1-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libenchant2-2.8.21-1-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-libenchant2-2.8.21-3-80",
+            "versionInfo": "2.8.21-3",
+            "packageFileName": "libenchant2-2.8.21-3-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libenchant2-2.8.21-3-vs18-x64.zip",
             "filesAnalyzed": false,
             "licenseConcluded": "LGPL-2.1-or-later",
             "licenseDeclared": "LGPL-2.1-or-later",
@@ -2178,14 +2197,14 @@
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-11-06T12:34:47Z",
-                    "comment": "source-origin=winlibs-fork; upstream=AbiWord/enchant@v2.8.21; source=winlibs/enchant@libenchant2-2.8.21-1; source-commit=247f2c2ce53cdd5f7f6bf9b31552f3890229ac4b"
+                    "annotationDate": "2026-12-06T21:33:33Z",
+                    "comment": "source-origin=winlibs-fork; upstream=AbiWord/enchant@v2.8.21; source=winlibs/enchant@libenchant2-2.8.21-3; source-commit=247f2c2ce53cdd5f7f6bf9b31552f3890229ac4b"
                 }
             ]
         },
         {
             "name": "libheif",
-            "SPDXID": "SPDXRef-Dependency-libheif-1.23.7-80",
+            "SPDXID": "SPDXRef-Dependency-libheif-1.23.7-81",
             "versionInfo": "1.23.7",
             "packageFileName": "libheif-1.23.7-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libheif-1.23.7-vs18-x64.zip",
@@ -2234,7 +2253,7 @@
         },
         {
             "name": "aom",
-            "SPDXID": "SPDXRef-Dependency-aom-3.15.2-81",
+            "SPDXID": "SPDXRef-Dependency-aom-3.15.2-82",
             "versionInfo": "3.15.2",
             "downloadLocation": "https://aomedia.googlesource.com/aom/+/refs/tags/v3.15.2",
             "filesAnalyzed": false,
@@ -2255,7 +2274,7 @@
         },
         {
             "name": "dav1d",
-            "SPDXID": "SPDXRef-Dependency-dav1d-1.5.4-82",
+            "SPDXID": "SPDXRef-Dependency-dav1d-1.5.4-83",
             "versionInfo": "1.5.4",
             "downloadLocation": "https://code.videolan.org/videolan/dav1d/-/tree/1.5.4",
             "filesAnalyzed": false,
@@ -2276,7 +2295,7 @@
         },
         {
             "name": "libjpeg-turbo",
-            "SPDXID": "SPDXRef-Dependency-libjpeg-turbo-3.2.1-83",
+            "SPDXID": "SPDXRef-Dependency-libjpeg-turbo-3.2.1-84",
             "versionInfo": "3.2.1",
             "downloadLocation": "https://github.com/libjpeg-turbo/libjpeg-turbo/tree/3.2.1",
             "filesAnalyzed": false,
@@ -2297,10 +2316,10 @@
         },
         {
             "name": "libiconv",
-            "SPDXID": "SPDXRef-Dependency-libiconv-1.19-1-84",
-            "versionInfo": "1.19-1",
-            "packageFileName": "libiconv-1.19-1-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libiconv-1.19-1-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-libiconv-1.19.1-85",
+            "versionInfo": "1.19.1",
+            "packageFileName": "libiconv-1.19.1-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libiconv-1.19.1-vs18-x64.zip",
             "filesAnalyzed": false,
             "licenseConcluded": "LGPL-2.1-or-later",
             "licenseDeclared": "LGPL-2.1-or-later",
@@ -2312,7 +2331,7 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:generic/libiconv@1.19"
+                    "referenceLocator": "pkg:generic/libiconv@1.19.1"
                 },
                 {
                     "referenceCategory": "OTHER",
@@ -2327,21 +2346,21 @@
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "git+https://github.com/winlibs/libiconv.git@accac417318a3eef7402685a268cab8037e62ba1"
+                    "referenceLocator": "git+https://github.com/winlibs/libiconv.git@b2633f4be429132608522c2d958eb47fef7b60ad"
                 }
             ],
             "annotations": [
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-07-16T13:21:26Z",
-                    "comment": "source-origin=winlibs-fork; upstream=https://git.savannah.gnu.org/git/libiconv.git@v1.19; source=winlibs/libiconv@libiconv-1.19-1; source-commit=accac417318a3eef7402685a268cab8037e62ba1"
+                    "annotationDate": "2026-12-01T17:26:11Z",
+                    "comment": "source-origin=winlibs-fork; upstream=https://git.savannah.gnu.org/git/libiconv.git@v1.19.1; source=winlibs/libiconv@libiconv-1.19.1; source-commit=b2633f4be429132608522c2d958eb47fef7b60ad"
                 }
             ]
         },
         {
             "name": "libjpeg-turbo",
-            "SPDXID": "SPDXRef-Dependency-libjpeg-turbo-3.2.1-85",
+            "SPDXID": "SPDXRef-Dependency-libjpeg-turbo-3.2.1-86",
             "versionInfo": "3.2.1",
             "packageFileName": "libjpeg-turbo-3.2.1-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libjpeg-turbo-3.2.1-vs18-x64.zip",
@@ -2390,7 +2409,7 @@
         },
         {
             "name": "libjxl",
-            "SPDXID": "SPDXRef-Dependency-libjxl-0.13.0-86",
+            "SPDXID": "SPDXRef-Dependency-libjxl-0.13.0-87",
             "versionInfo": "0.13.0",
             "packageFileName": "libjxl-0.13.0-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libjxl-0.13.0-vs18-x64.zip",
@@ -2434,7 +2453,7 @@
         },
         {
             "name": "highway",
-            "SPDXID": "SPDXRef-Dependency-highway-457c891775a7397bdb0376bb1031e6e027af1c48-87",
+            "SPDXID": "SPDXRef-Dependency-highway-457c891775a7397bdb0376bb1031e6e027af1c48-88",
             "versionInfo": "457c891775a7397bdb0376bb1031e6e027af1c48",
             "downloadLocation": "https://github.com/google/highway/tree/457c891775a7397bdb0376bb1031e6e027af1c48",
             "filesAnalyzed": false,
@@ -2455,7 +2474,7 @@
         },
         {
             "name": "liblmdb",
-            "SPDXID": "SPDXRef-Dependency-liblmdb-0.9.35-88",
+            "SPDXID": "SPDXRef-Dependency-liblmdb-0.9.35-89",
             "versionInfo": "0.9.35",
             "packageFileName": "liblmdb-0.9.35-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/liblmdb-0.9.35-vs18-x64.zip",
@@ -2499,10 +2518,10 @@
         },
         {
             "name": "liblzma",
-            "SPDXID": "SPDXRef-Dependency-liblzma-5.8.4-89",
-            "versionInfo": "5.8.4",
-            "packageFileName": "liblzma-5.8.4-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/liblzma-5.8.4-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-liblzma-5.8.5-90",
+            "versionInfo": "5.8.5",
+            "packageFileName": "liblzma-5.8.5-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/liblzma-5.8.5-vs18-x64.zip",
             "filesAnalyzed": false,
             "licenseConcluded": "0BSD",
             "licenseDeclared": "0BSD",
@@ -2514,7 +2533,7 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:generic/xz@5.8.4"
+                    "referenceLocator": "pkg:generic/xz@5.8.5"
                 },
                 {
                     "referenceCategory": "OTHER",
@@ -2524,26 +2543,26 @@
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "https://github.com/tukaani-project/xz/tree/v5.8.4"
+                    "referenceLocator": "https://github.com/tukaani-project/xz/tree/v5.8.5"
                 },
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "git+https://github.com/winlibs/liblzma.git@4b9d0346008efc136ea6c407d9c23da47727fe3b"
+                    "referenceLocator": "git+https://github.com/winlibs/liblzma.git@b4ef0fdc6470582a1d1b063d536d80a4189fcc90"
                 }
             ],
             "annotations": [
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-09-11T15:33:24Z",
-                    "comment": "source-origin=winlibs-fork; upstream=tukaani-project/xz@v5.8.4; source=winlibs/liblzma@liblzma-5.8.4; source-commit=4b9d0346008efc136ea6c407d9c23da47727fe3b"
+                    "annotationDate": "2026-12-06T21:13:04Z",
+                    "comment": "source-origin=winlibs-fork; upstream=tukaani-project/xz@v5.8.5; source=winlibs/liblzma@liblzma-5.8.5; source-commit=b4ef0fdc6470582a1d1b063d536d80a4189fcc90"
                 }
             ]
         },
         {
             "name": "libonig",
-            "SPDXID": "SPDXRef-Dependency-libonig-6.9.10-90",
+            "SPDXID": "SPDXRef-Dependency-libonig-6.9.10-91",
             "versionInfo": "6.9.10",
             "packageFileName": "libonig-6.9.10-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libonig-6.9.10-vs18-x64.zip",
@@ -2587,7 +2606,7 @@
         },
         {
             "name": "libpng",
-            "SPDXID": "SPDXRef-Dependency-libpng-1.6.59-91",
+            "SPDXID": "SPDXRef-Dependency-libpng-1.6.59-92",
             "versionInfo": "1.6.59",
             "packageFileName": "libpng-1.6.59-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libpng-1.6.59-vs18-x64.zip",
@@ -2636,10 +2655,10 @@
         },
         {
             "name": "libpq",
-            "SPDXID": "SPDXRef-Dependency-libpq-16.15-4-92",
-            "versionInfo": "16.15-4",
-            "packageFileName": "libpq-16.15-4-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libpq-16.15-4-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-libpq-16.16-1-93",
+            "versionInfo": "16.16-1",
+            "packageFileName": "libpq-16.16-1-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libpq-16.16-1-vs18-x64.zip",
             "filesAnalyzed": false,
             "licenseConcluded": "PostgreSQL",
             "licenseDeclared": "PostgreSQL",
@@ -2651,12 +2670,12 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:generic/postgresql@16.15"
+                    "referenceLocator": "pkg:generic/postgresql@16.16"
                 },
                 {
                     "referenceCategory": "SECURITY",
                     "referenceType": "cpe23Type",
-                    "referenceLocator": "cpe:2.3:a:postgresql:postgresql:16.15:*:*:*:*:*:*:*"
+                    "referenceLocator": "cpe:2.3:a:postgresql:postgresql:16.16:*:*:*:*:*:*:*"
                 },
                 {
                     "referenceCategory": "OTHER",
@@ -2666,26 +2685,26 @@
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "https://github.com/postgres/postgres/tree/REL_16_15"
+                    "referenceLocator": "https://github.com/postgres/postgres/tree/REL_16_16"
                 },
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "git+https://github.com/winlibs/postgresql.git@391bd98ac39a3f4dbd7d8a3621ebaf82cd94280a"
+                    "referenceLocator": "git+https://github.com/winlibs/postgresql.git@2789e51fad9d974b6eca23d62e1bdd2c01dbe3e5"
                 }
             ],
             "annotations": [
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-10-13T15:24:15Z",
-                    "comment": "source-origin=winlibs-fork; upstream=postgres/postgres@REL_16_15; source=winlibs/postgresql@libpq-16.15-4; source-commit=391bd98ac39a3f4dbd7d8a3621ebaf82cd94280a; not-affected-cves=CVE-2017-8806"
+                    "annotationDate": "2026-12-11T04:17:06Z",
+                    "comment": "source-origin=winlibs-fork; upstream=postgres/postgres@REL_16_16; source=winlibs/postgresql@libpq-16.16-1; source-commit=2789e51fad9d974b6eca23d62e1bdd2c01dbe3e5; not-affected-cves=CVE-2017-8806"
                 }
             ]
         },
         {
             "name": "libqdbm",
-            "SPDXID": "SPDXRef-Dependency-libqdbm-1.8.78-93",
+            "SPDXID": "SPDXRef-Dependency-libqdbm-1.8.78-94",
             "versionInfo": "1.8.78",
             "packageFileName": "libqdbm-1.8.78-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libqdbm-1.8.78-vs18-x64.zip",
@@ -2729,10 +2748,10 @@
         },
         {
             "name": "libsasl",
-            "SPDXID": "SPDXRef-Dependency-libsasl-2.1.28-5-94",
-            "versionInfo": "2.1.28-5",
-            "packageFileName": "libsasl-2.1.28-5-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libsasl-2.1.28-5-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-libsasl-2.1.28-7-95",
+            "versionInfo": "2.1.28-7",
+            "packageFileName": "libsasl-2.1.28-7-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libsasl-2.1.28-7-vs18-x64.zip",
             "filesAnalyzed": false,
             "licenseConcluded": "BSD-4-Clause",
             "licenseDeclared": "BSD-4-Clause",
@@ -2766,17 +2785,17 @@
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-10-26T21:25:34Z",
-                    "comment": "source-origin=winlibs-fork; upstream=cyrusimap/cyrus-sasl@cyrus-sasl-2.1.28; source=winlibs/cyrus-sasl@libsasl-2.1.28-5; source-commit=ac2695a6049f7079983a92ec7e21a81c35997d14"
+                    "annotationDate": "2026-12-02T11:50:45Z",
+                    "comment": "source-origin=winlibs-fork; upstream=cyrusimap/cyrus-sasl@cyrus-sasl-2.1.28; source=winlibs/cyrus-sasl@libsasl-2.1.28-7; source-commit=ac2695a6049f7079983a92ec7e21a81c35997d14"
                 }
             ]
         },
         {
             "name": "sqlite3",
-            "SPDXID": "SPDXRef-Dependency-sqlite3-3.54.1-95",
-            "versionInfo": "3.54.1",
-            "packageFileName": "sqlite3-3.54.1-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/sqlite3-3.54.1-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-sqlite3-3.54.1-1-96",
+            "versionInfo": "3.54.1-1",
+            "packageFileName": "sqlite3-3.54.1-1-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/sqlite3-3.54.1-1-vs18-x64.zip",
             "licenseConcluded": "blessing",
             "licenseDeclared": "blessing",
             "copyrightText": "NONE",
@@ -2814,15 +2833,15 @@
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-10-26T21:23:06Z",
-                    "comment": "source-origin=winlibs-fork; upstream=sqlite/sqlite@version-3.54.1; source=winlibs/sqlite3@sqlite3-3.54.1; source-commit=9652784a43e2719e1ab71f3276b87e5be8a66696"
+                    "annotationDate": "2026-11-06T12:13:00Z",
+                    "comment": "source-origin=winlibs-fork; upstream=sqlite/sqlite@version-3.54.1; source=winlibs/sqlite3@sqlite3-3.54.1-1; source-commit=9652784a43e2719e1ab71f3276b87e5be8a66696; not-affected-cves=CVE-2026-119586"
                 }
             ],
             "filesAnalyzed": false
         },
         {
             "name": "libsodium",
-            "SPDXID": "SPDXRef-Dependency-libsodium-1.0.22-96",
+            "SPDXID": "SPDXRef-Dependency-libsodium-1.0.22-97",
             "versionInfo": "1.0.22",
             "packageFileName": "libsodium-1.0.22-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libsodium-1.0.22-vs18-x64.zip",
@@ -2866,7 +2885,7 @@
         },
         {
             "name": "libtidy",
-            "SPDXID": "SPDXRef-Dependency-libtidy-5.8.0-97",
+            "SPDXID": "SPDXRef-Dependency-libtidy-5.8.0-98",
             "versionInfo": "5.8.0",
             "packageFileName": "libtidy-5.8.0-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libtidy-5.8.0-vs18-x64.zip",
@@ -2910,10 +2929,10 @@
         },
         {
             "name": "libtiff",
-            "SPDXID": "SPDXRef-Dependency-libtiff-4.7.2-98",
-            "versionInfo": "4.7.2",
-            "packageFileName": "libtiff-4.7.2-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libtiff-4.7.2-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-libtiff-4.7.2-2-99",
+            "versionInfo": "4.7.2-2",
+            "packageFileName": "libtiff-4.7.2-2-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libtiff-4.7.2-2-vs18-x64.zip",
             "filesAnalyzed": false,
             "licenseConcluded": "libtiff",
             "licenseDeclared": "libtiff",
@@ -2952,14 +2971,14 @@
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-11-06T12:27:37Z",
-                    "comment": "source-origin=winlibs-fork; upstream=https://gitlab.com/libtiff/libtiff@v4.7.2; source=winlibs/libtiff@libtiff-4.7.2; source-commit=d01a94be176f5f6a87f7ee1c0b32e65416aa2b4d; not-affected-cves=CVE-2023-52356,CVE-2023-6277,CVE-2026-4775,CVE-2023-6228"
+                    "annotationDate": "2026-12-06T21:16:52Z",
+                    "comment": "source-origin=winlibs-fork; upstream=https://gitlab.com/libtiff/libtiff@v4.7.2; source=winlibs/libtiff@libtiff-4.7.2-2; source-commit=d01a94be176f5f6a87f7ee1c0b32e65416aa2b4d; not-affected-cves=CVE-2023-52356,CVE-2023-6277,CVE-2026-4775,CVE-2023-6228"
                 }
             ]
         },
         {
             "name": "libwebp",
-            "SPDXID": "SPDXRef-Dependency-libwebp-1.6.0-99",
+            "SPDXID": "SPDXRef-Dependency-libwebp-1.6.0-100",
             "versionInfo": "1.6.0",
             "packageFileName": "libwebp-1.6.0-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libwebp-1.6.0-vs18-x64.zip",
@@ -3003,7 +3022,7 @@
         },
         {
             "name": "libultrahdr",
-            "SPDXID": "SPDXRef-Dependency-libultrahdr-1.5.1-100",
+            "SPDXID": "SPDXRef-Dependency-libultrahdr-1.5.1-101",
             "versionInfo": "1.5.1",
             "packageFileName": "libultrahdr-1.5.1-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libultrahdr-1.5.1-vs18-x64.zip",
@@ -3047,10 +3066,10 @@
         },
         {
             "name": "libxml2",
-            "SPDXID": "SPDXRef-Dependency-libxml2-2.15.4-101",
-            "versionInfo": "2.15.4",
-            "packageFileName": "libxml2-2.15.4-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxml2-2.15.4-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-libxml2-2.15.4-1-102",
+            "versionInfo": "2.15.4-1",
+            "packageFileName": "libxml2-2.15.4-1-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxml2-2.15.4-1-vs18-x64.zip",
             "filesAnalyzed": false,
             "licenseConcluded": "MIT",
             "licenseDeclared": "MIT",
@@ -3089,17 +3108,17 @@
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-09-13T05:45:40Z",
-                    "comment": "source-origin=winlibs-fork; upstream=GNOME/libxml2@v2.15.4; source=winlibs/libxml2@libxml2-2.15.4; source-commit=2d78b376e52f3f14418f1df53b7fc3e3240e46e8"
+                    "annotationDate": "2026-12-01T17:43:10Z",
+                    "comment": "source-origin=winlibs-fork; upstream=GNOME/libxml2@v2.15.4; source=winlibs/libxml2@libxml2-2.15.4-1; source-commit=2d78b376e52f3f14418f1df53b7fc3e3240e46e8"
                 }
             ]
         },
         {
             "name": "libxpm",
-            "SPDXID": "SPDXRef-Dependency-libxpm-3.5.19-1-102",
-            "versionInfo": "3.5.19-1",
-            "packageFileName": "libxpm-3.5.19-1-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxpm-3.5.19-1-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-libxpm-3.5.20-103",
+            "versionInfo": "3.5.20",
+            "packageFileName": "libxpm-3.5.20-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxpm-3.5.20-vs18-x64.zip",
             "filesAnalyzed": false,
             "licenseConcluded": "MIT",
             "licenseDeclared": "MIT",
@@ -3111,7 +3130,7 @@
                 {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
-                    "referenceLocator": "pkg:generic/libxpm@3.5.19"
+                    "referenceLocator": "pkg:generic/libxpm@3.5.20"
                 },
                 {
                     "referenceCategory": "OTHER",
@@ -3121,29 +3140,29 @@
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "https://gitlab.freedesktop.org/xorg/lib/libxpm/-/tree/libXpm-3.5.19"
+                    "referenceLocator": "https://gitlab.freedesktop.org/xorg/lib/libxpm/-/tree/libXpm-3.5.20"
                 },
                 {
                     "referenceCategory": "OTHER",
                     "referenceType": "website",
-                    "referenceLocator": "git+https://github.com/winlibs/libxpm.git@51d6d2b642bfa4ff6e6e169eb488e4da542790b7"
+                    "referenceLocator": "git+https://github.com/winlibs/libxpm.git@b761c5ab0d7fd55460845ba13d4240272d4b5c29"
                 }
             ],
             "annotations": [
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-10-13T14:08:49Z",
-                    "comment": "source-origin=winlibs-fork; upstream=https://gitlab.freedesktop.org/xorg/lib/libxpm@libXpm-3.5.19; source=winlibs/libxpm@libxpm-3.5.19-1; source-commit=51d6d2b642bfa4ff6e6e169eb488e4da542790b7"
+                    "annotationDate": "2026-12-01T18:00:10Z",
+                    "comment": "source-origin=winlibs-fork; upstream=https://gitlab.freedesktop.org/xorg/lib/libxpm@libXpm-3.5.20; source=winlibs/libxpm@libxpm-3.5.20; source-commit=b761c5ab0d7fd55460845ba13d4240272d4b5c29"
                 }
             ]
         },
         {
             "name": "libxslt",
-            "SPDXID": "SPDXRef-Dependency-libxslt-1.1.45-103",
-            "versionInfo": "1.1.45",
-            "packageFileName": "libxslt-1.1.45-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxslt-1.1.45-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-libxslt-1.1.45-1-104",
+            "versionInfo": "1.1.45-1",
+            "packageFileName": "libxslt-1.1.45-1-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxslt-1.1.45-1-vs18-x64.zip",
             "filesAnalyzed": false,
             "licenseConcluded": "MIT",
             "licenseDeclared": "MIT",
@@ -3182,17 +3201,17 @@
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-09-13T05:48:37Z",
-                    "comment": "source-origin=winlibs-fork; upstream=GNOME/libxslt@v1.1.45; source=winlibs/libxslt@libxslt-1.1.45; source-commit=c0076eaa6e0d1f99e01107e8db225a308eb1e543"
+                    "annotationDate": "2026-12-01T17:46:05Z",
+                    "comment": "source-origin=winlibs-fork; upstream=GNOME/libxslt@v1.1.45; source=winlibs/libxslt@libxslt-1.1.45-1; source-commit=c0076eaa6e0d1f99e01107e8db225a308eb1e543"
                 }
             ]
         },
         {
             "name": "libzip",
-            "SPDXID": "SPDXRef-Dependency-libzip-1.12.1-104",
-            "versionInfo": "1.12.1",
-            "packageFileName": "libzip-1.12.1-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libzip-1.12.1-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-libzip-1.12.1-2-105",
+            "versionInfo": "1.12.1-2",
+            "packageFileName": "libzip-1.12.1-2-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libzip-1.12.1-2-vs18-x64.zip",
             "filesAnalyzed": false,
             "licenseConcluded": "BSD-3-Clause",
             "licenseDeclared": "BSD-3-Clause",
@@ -3226,14 +3245,14 @@
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-11-06T12:26:34Z",
-                    "comment": "source-origin=winlibs-fork; upstream=nih-at/libzip@v1.12.1; source=winlibs/libzip@libzip-1.12.1; source-commit=5cccb1bd6a8dc1349e2bddceab771acc4ae635dd"
+                    "annotationDate": "2026-12-06T21:16:45Z",
+                    "comment": "source-origin=winlibs-fork; upstream=nih-at/libzip@v1.12.1; source=winlibs/libzip@libzip-1.12.1-2; source-commit=5cccb1bd6a8dc1349e2bddceab771acc4ae635dd"
                 }
             ]
         },
         {
             "name": "mpir",
-            "SPDXID": "SPDXRef-Dependency-mpir-3.0.0-3-105",
+            "SPDXID": "SPDXRef-Dependency-mpir-3.0.0-3-106",
             "versionInfo": "3.0.0-3",
             "packageFileName": "mpir-3.0.0-3-vs18-x64.zip",
             "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/mpir-3.0.0-3-vs18-x64.zip",
@@ -3277,10 +3296,10 @@
         },
         {
             "name": "net-snmp",
-            "SPDXID": "SPDXRef-Dependency-net-snmp-5.9.5.2-2-106",
-            "versionInfo": "5.9.5.2-2",
-            "packageFileName": "net-snmp-5.9.5.2-2-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/net-snmp-5.9.5.2-2-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-net-snmp-5.9.5.2-3-107",
+            "versionInfo": "5.9.5.2-3",
+            "packageFileName": "net-snmp-5.9.5.2-3-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/net-snmp-5.9.5.2-3-vs18-x64.zip",
             "filesAnalyzed": false,
             "licenseConcluded": "BSD-3-Clause",
             "licenseDeclared": "BSD-3-Clause",
@@ -3319,17 +3338,17 @@
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-10-02T15:45:49Z",
-                    "comment": "source-origin=winlibs-fork; upstream=net-snmp/net-snmp@v5.9.5.2; source=winlibs/net-snmp@net-snmp-5.9.5.2-2; source-commit=b11c4fc82d71bff9f03466c5a5a622b408ea6b04; not-affected-cves=CVE-2014-2285,CVE-2015-8100,CVE-2019-20892,CVE-2022-44793,CVE-2025-68615"
+                    "annotationDate": "2026-12-02T11:50:18Z",
+                    "comment": "source-origin=winlibs-fork; upstream=net-snmp/net-snmp@v5.9.5.2; source=winlibs/net-snmp@net-snmp-5.9.5.2-3; source-commit=b11c4fc82d71bff9f03466c5a5a622b408ea6b04; not-affected-cves=CVE-2014-2285,CVE-2015-8100,CVE-2019-20892,CVE-2022-44793,CVE-2025-68615"
                 }
             ]
         },
         {
             "name": "openldap",
-            "SPDXID": "SPDXRef-Dependency-openldap-2.7.2-1-107",
-            "versionInfo": "2.7.2-1",
-            "packageFileName": "openldap-2.7.2-1-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/openldap-2.7.2-1-vs18-x64.zip",
+            "SPDXID": "SPDXRef-Dependency-openldap-2.7.2-3-108",
+            "versionInfo": "2.7.2-3",
+            "packageFileName": "openldap-2.7.2-3-vs18-x64.zip",
+            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/openldap-2.7.2-3-vs18-x64.zip",
             "filesAnalyzed": false,
             "licenseConcluded": "OLDAP-2.8",
             "licenseDeclared": "OLDAP-2.8",
@@ -3368,14 +3387,14 @@
                 {
                     "annotationType": "OTHER",
                     "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-10-27T03:09:31Z",
-                    "comment": "source-origin=winlibs-fork; upstream=openldap/openldap@OPENLDAP_REL_ENG_2_7_2; source=winlibs/openldap@openldap-2.7.2-1; source-commit=8aedbc7d067fa0096395d540f396ac75cc032846"
+                    "annotationDate": "2026-12-02T12:00:41Z",
+                    "comment": "source-origin=winlibs-fork; upstream=openldap/openldap@OPENLDAP_REL_ENG_2_7_2; source=winlibs/openldap@openldap-2.7.2-3; source-commit=8aedbc7d067fa0096395d540f396ac75cc032846"
                 }
             ]
         },
         {
             "name": "rxspencer",
-            "SPDXID": "SPDXRef-Dependency-rxspencer-3.9.0-108",
+            "SPDXID": "SPDXRef-Dependency-rxspencer-3.9.0-109",
             "versionInfo": "3.9.0",
             "downloadLocation": "https://github.com/garyhouston/rxspencer/tree/v3.9.0",
             "filesAnalyzed": false,
@@ -3391,55 +3410,6 @@
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceType": "purl",
                     "referenceLocator": "pkg:generic/rxspencer@3.9.0"
-                }
-            ]
-        },
-        {
-            "name": "sqlite3",
-            "SPDXID": "SPDXRef-Dependency-sqlite3-3.54.1-1-109",
-            "versionInfo": "3.54.1-1",
-            "packageFileName": "sqlite3-3.54.1-1-vs18-x64.zip",
-            "downloadLocation": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/sqlite3-3.54.1-1-vs18-x64.zip",
-            "filesAnalyzed": false,
-            "licenseConcluded": "blessing",
-            "licenseDeclared": "blessing",
-            "copyrightText": "NONE",
-            "supplier": "Organization: Winlibs",
-            "originator": "Organization: sqlite",
-            "primaryPackagePurpose": "LIBRARY",
-            "externalRefs": [
-                {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceType": "purl",
-                    "referenceLocator": "pkg:generic/sqlite@3.54.1"
-                },
-                {
-                    "referenceCategory": "SECURITY",
-                    "referenceType": "cpe23Type",
-                    "referenceLocator": "cpe:2.3:a:sqlite:sqlite:3.54.1:*:*:*:*:*:*:*"
-                },
-                {
-                    "referenceCategory": "OTHER",
-                    "referenceType": "website",
-                    "referenceLocator": "https://github.com/sqlite/sqlite"
-                },
-                {
-                    "referenceCategory": "OTHER",
-                    "referenceType": "website",
-                    "referenceLocator": "https://github.com/sqlite/sqlite/tree/version-3.54.1"
-                },
-                {
-                    "referenceCategory": "OTHER",
-                    "referenceType": "website",
-                    "referenceLocator": "git+https://github.com/winlibs/sqlite3.git@9652784a43e2719e1ab71f3276b87e5be8a66696"
-                }
-            ],
-            "annotations": [
-                {
-                    "annotationType": "OTHER",
-                    "annotator": "Tool: winlib-builder-sbom-1.0.0",
-                    "annotationDate": "2026-11-06T12:13:00Z",
-                    "comment": "source-origin=winlibs-fork; upstream=sqlite/sqlite@version-3.54.1; source=winlibs/sqlite3@sqlite3-3.54.1-1; source-commit=9652784a43e2719e1ab71f3276b87e5be8a66696; not-affected-cves=CVE-2026-119586"
                 }
             ]
         },
@@ -3522,7 +3492,7 @@
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Source-libarchive-tar-format-octal-snapshot-36661614212e-6"
+            "relatedSpdxElement": "SPDXRef-Source-libarchive-tar-format-octal-snapshot-812c19cbae6f-6"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
@@ -3552,7 +3522,7 @@
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Source-libzip-zip-dirent-snapshot-c5cf6e81a88c-12"
+            "relatedSpdxElement": "SPDXRef-Source-libzip-zip-dirent-snapshot-0af2a74b7d97-12"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
@@ -3617,467 +3587,467 @@
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-apache-2.4.71-25"
+            "relatedSpdxElement": "SPDXRef-Dependency-apache-2.4.71-1-25"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-apache-2.4.71-25",
+            "spdxElementId": "SPDXRef-Dependency-apache-2.4.71-1-25",
             "relationshipType": "DEPENDS_ON",
             "relatedSpdxElement": "SPDXRef-Dependency-apr-iconv-1.2.2-26"
         },
         {
             "spdxElementId": "SPDXRef-Dependency-zlib-1.4-27",
             "relationshipType": "GENERATES",
-            "relatedSpdxElement": "SPDXRef-Dependency-zlib-x64-windows-static-md-01c77d9b06f3f43d6ab4cb6136af76195553e79ce55cd0700fb91991a7e9b099-28"
+            "relatedSpdxElement": "SPDXRef-Dependency-zlib-x64-windows-static-md-dfca6fb38e5b9f0815bf96216d69a145d8f135308ade13097f7f6e38c0929dc6-28"
         },
         {
             "spdxElementId": "SPDXRef-Dependency-apr-util-1.6.3-30",
             "relationshipType": "GENERATES",
-            "relatedSpdxElement": "SPDXRef-Dependency-apr-util-x64-windows-27bd300ada13908a6e8614ef395aaf4630919092c7a23c7d27b6cf48f78be019-31"
+            "relatedSpdxElement": "SPDXRef-Dependency-apr-util-x64-windows-c5ce4f87e65f4854f799d76218788f31bfbc1e568dd546c10c353fcf7b53cc4b-31"
         },
         {
             "spdxElementId": "SPDXRef-Dependency-apr-1.7.6-1-33",
             "relationshipType": "GENERATES",
-            "relatedSpdxElement": "SPDXRef-Dependency-apr-x64-windows-c302e0187d625221cc8a5992de88668950033fbeea55ca2fcfbe3ce805169b8f-34"
+            "relatedSpdxElement": "SPDXRef-Dependency-apr-x64-windows-46f592d411e0aa5cd83ba8d950149d27ec75b1d45c2971630e4522ab4fa939e6-34"
         },
         {
             "spdxElementId": "SPDXRef-Dependency-brotli-1.2.1-36",
             "relationshipType": "GENERATES",
-            "relatedSpdxElement": "SPDXRef-Dependency-brotli-x64-windows-d343860b75fc6f2859127c8727ecdf12427642fc76331f5c3d5bfedca1a5c720-37"
+            "relatedSpdxElement": "SPDXRef-Dependency-brotli-x64-windows-759af68f84e73a693c473442b900708efad10be127c4412679740b1c6e5be12e-37"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-curl-8.22.0-1-39",
+            "spdxElementId": "SPDXRef-Dependency-curl-8.23.0-39",
             "relationshipType": "GENERATES",
-            "relatedSpdxElement": "SPDXRef-Dependency-curl-x64-windows-48e8c970086175398852619d8dbefb959d27c60f839ca390208c903c4f4df6da-40"
+            "relatedSpdxElement": "SPDXRef-Dependency-curl-x64-windows-451a68bcad9f7a4c63d4b0a584fd6b86fa61699d20763ccbb14f457c7936a315-40"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-expat-2.8.5-42",
+            "spdxElementId": "SPDXRef-Dependency-expat-2.10.0-42",
             "relationshipType": "GENERATES",
-            "relatedSpdxElement": "SPDXRef-Dependency-expat-x64-windows-8be17fe04ec5e9cd8ab111637a0ffd0b4b63c9ee689510908896b6e158fe0d72-43"
+            "relatedSpdxElement": "SPDXRef-Dependency-expat-x64-windows-8de95fb6fc6cdb9c17f70434942a68b7b7350c26309c2c499f228f1aaca7d3f6-43"
         },
         {
             "spdxElementId": "SPDXRef-Dependency-jansson-2.15.1-45",
             "relationshipType": "GENERATES",
-            "relatedSpdxElement": "SPDXRef-Dependency-jansson-x64-windows-feeb432bcd35d8f8b868522ba47610e82f409914ad91d45772e2f5cfe7940a8e-46"
+            "relatedSpdxElement": "SPDXRef-Dependency-jansson-x64-windows-f1560256f5d23a59ac71528a32d4b20d280e4acaa7010ec629916c989c7a02b1-46"
         },
         {
             "spdxElementId": "SPDXRef-Dependency-lua-5.5.1-48",
             "relationshipType": "GENERATES",
-            "relatedSpdxElement": "SPDXRef-Dependency-lua-x64-windows-201820b9aa999ca304e0faf7a62715bdce11410a13c8a6c90a5f9ef5258d8b71-49"
+            "relatedSpdxElement": "SPDXRef-Dependency-lua-x64-windows-8404b323c6f2d600be034e985ad5ea600b942fbd5775b802de82a178731c1b39-49"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-nghttp2-1.70.0-51",
+            "spdxElementId": "SPDXRef-Dependency-nghttp2-1.71.0-51",
             "relationshipType": "GENERATES",
-            "relatedSpdxElement": "SPDXRef-Dependency-nghttp2-x64-windows-a8b11b45715da773fbc25cfdd71d60b67424a2e43bc8757c3471adc8bf526779-52"
+            "relatedSpdxElement": "SPDXRef-Dependency-nghttp2-x64-windows-c0f282714c619b125722a0ddb997fbbac1babab4466349e449003fd0dafc2b80-52"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-openssl-3.6.4-1-54",
+            "spdxElementId": "SPDXRef-Dependency-openssl-3.6.5-2-54",
             "relationshipType": "GENERATES",
-            "relatedSpdxElement": "SPDXRef-Dependency-openssl-x64-windows-1e74d8e64e0a3e32f31c5ab4737c1201888967c860b718a3f6655278961437b3-55"
+            "relatedSpdxElement": "SPDXRef-Dependency-openssl-x64-windows-fd42e453c275814e53bbde182a6ef16a98a2f0833aec9ffa3df24f0371e0c552-55"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-pcre2-10.47-1-57",
+            "spdxElementId": "SPDXRef-Dependency-pcre2-10.49-2-57",
             "relationshipType": "GENERATES",
-            "relatedSpdxElement": "SPDXRef-Dependency-pcre2-x64-windows-c85aef5ab7ab7d469ceb08dfcba24eed854172bd1bb2dd3c2eea6f9612b588b2-58"
+            "relatedSpdxElement": "SPDXRef-Dependency-pcre2-x64-windows-eb955e3d2f0a45d2b47d1cd4fedd249419f0a059cf952f084c4052601e663447-58"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-zlib-1.4-61",
+            "spdxElementId": "SPDXRef-Dependency-zlib-1.4-62",
             "relationshipType": "GENERATES",
-            "relatedSpdxElement": "SPDXRef-Dependency-zlib-x64-windows-59bb28228a0cd62e622c4980d1b1777da34d736effb1d675d456ae02bcc5f5b1-62"
+            "relatedSpdxElement": "SPDXRef-Dependency-zlib-x64-windows-2883cd7a55eef3ebca5fbf0149b86cd08556ece92a837c079d56cfc22fb691ee-63"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-brotli-1.2.1-63"
+            "relatedSpdxElement": "SPDXRef-Dependency-brotli-1.2.1-64"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-fbclient-4.0.7-64"
+            "relatedSpdxElement": "SPDXRef-Dependency-fbclient-4.0.7-65"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-freetype-2.15.0-65"
+            "relatedSpdxElement": "SPDXRef-Dependency-freetype-2.15.0-66"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-glib-2.90.1-66"
+            "relatedSpdxElement": "SPDXRef-Dependency-glib-2.90.2-1-67"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-glib-2.90.1-66",
+            "spdxElementId": "SPDXRef-Dependency-glib-2.90.2-1-67",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libffi-3.8.0-1-67"
+            "relatedSpdxElement": "SPDXRef-Dependency-libffi-3.8.3-68"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-glib-2.90.1-66",
+            "spdxElementId": "SPDXRef-Dependency-glib-2.90.2-1-67",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libintl-1.0-68"
+            "relatedSpdxElement": "SPDXRef-Dependency-libintl-1.0-69"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-glib-2.90.1-66",
+            "spdxElementId": "SPDXRef-Dependency-glib-2.90.2-1-67",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-zlib-1.4-69"
-        },
-        {
-            "spdxElementId": "SPDXRef-PHP",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libargon2-20190702-70"
+            "relatedSpdxElement": "SPDXRef-Dependency-zlib-1.4-70"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libavif-1.4.2-71"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libavif-1.4.2-71",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-aom-3.14.1-72"
+            "relatedSpdxElement": "SPDXRef-Dependency-libargon2-20190702-71"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libbzip2-1.0.8-1-73"
+            "relatedSpdxElement": "SPDXRef-Dependency-libavif-1.4.2-72"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libavif-1.4.2-72",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-aom-3.14.1-73"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libcurl-8.23.0-2-74"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libcurl-8.23.0-2-74",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-brotli-1.2.1-63"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libcurl-8.23.0-2-74",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libssh2-1.11.1-11-75"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libssh2-1.11.1-11-75",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-openssl-4.0.3-76"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libssh2-1.11.1-11-75",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-zlib-1.4-69"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libcurl-8.23.0-2-74",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libzstd-1.5.7-77"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libcurl-8.23.0-2-74",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-nghttp2-1.70.0-78"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libcurl-8.23.0-2-74",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-openssl-4.0.3-76"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libcurl-8.23.0-2-74",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-zlib-1.4-69"
+            "relatedSpdxElement": "SPDXRef-Dependency-libbzip2-1.0.8-1-74"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libenchant2-2.8.21-1-79"
+            "relatedSpdxElement": "SPDXRef-Dependency-libcurl-8.24.0-2-75"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-libenchant2-2.8.21-1-79",
+            "spdxElementId": "SPDXRef-Dependency-libcurl-8.24.0-2-75",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-glib-2.90.1-66"
+            "relatedSpdxElement": "SPDXRef-Dependency-brotli-1.2.1-64"
         },
         {
-            "spdxElementId": "SPDXRef-PHP",
+            "spdxElementId": "SPDXRef-Dependency-libcurl-8.24.0-2-75",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libffi-3.8.0-1-67"
+            "relatedSpdxElement": "SPDXRef-Dependency-libssh2-1.11.1-14-76"
         },
         {
-            "spdxElementId": "SPDXRef-PHP",
+            "spdxElementId": "SPDXRef-Dependency-libssh2-1.11.1-14-76",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libheif-1.23.7-80"
+            "relatedSpdxElement": "SPDXRef-Dependency-openssl-4.0.4-77"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-libheif-1.23.7-80",
+            "spdxElementId": "SPDXRef-Dependency-libssh2-1.11.1-14-76",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-aom-3.15.2-81"
+            "relatedSpdxElement": "SPDXRef-Dependency-zlib-1.4-70"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-libheif-1.23.7-80",
+            "spdxElementId": "SPDXRef-Dependency-libcurl-8.24.0-2-75",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-dav1d-1.5.4-82"
+            "relatedSpdxElement": "SPDXRef-Dependency-libzstd-1.6.0-78"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-libheif-1.23.7-80",
+            "spdxElementId": "SPDXRef-Dependency-libcurl-8.24.0-2-75",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libjpeg-turbo-3.2.1-83"
+            "relatedSpdxElement": "SPDXRef-Dependency-nghttp2-1.71.0-79"
         },
         {
-            "spdxElementId": "SPDXRef-PHP",
+            "spdxElementId": "SPDXRef-Dependency-libcurl-8.24.0-2-75",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libiconv-1.19-1-84"
+            "relatedSpdxElement": "SPDXRef-Dependency-openssl-4.0.4-77"
         },
         {
-            "spdxElementId": "SPDXRef-PHP",
+            "spdxElementId": "SPDXRef-Dependency-libcurl-8.24.0-2-75",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libintl-1.0-68"
-        },
-        {
-            "spdxElementId": "SPDXRef-PHP",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libjpeg-turbo-3.2.1-85"
+            "relatedSpdxElement": "SPDXRef-Dependency-zlib-1.4-70"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libjxl-0.13.0-86"
+            "relatedSpdxElement": "SPDXRef-Dependency-libenchant2-2.8.21-3-80"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-libjxl-0.13.0-86",
+            "spdxElementId": "SPDXRef-Dependency-libenchant2-2.8.21-3-80",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-highway-457c891775a7397bdb0376bb1031e6e027af1c48-87"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libjxl-0.13.0-86",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-brotli-1.2.1-63"
+            "relatedSpdxElement": "SPDXRef-Dependency-glib-2.90.2-1-67"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-liblmdb-0.9.35-88"
+            "relatedSpdxElement": "SPDXRef-Dependency-libffi-3.8.3-68"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-liblzma-5.8.4-89"
+            "relatedSpdxElement": "SPDXRef-Dependency-libheif-1.23.7-81"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libheif-1.23.7-81",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-aom-3.15.2-82"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libheif-1.23.7-81",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-dav1d-1.5.4-83"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libheif-1.23.7-81",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-libjpeg-turbo-3.2.1-84"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libonig-6.9.10-90"
+            "relatedSpdxElement": "SPDXRef-Dependency-libiconv-1.19.1-85"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libpng-1.6.59-91"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libpng-1.6.59-91",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-zlib-1.4-69"
+            "relatedSpdxElement": "SPDXRef-Dependency-libintl-1.0-69"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libpq-16.15-4-92"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libpq-16.15-4-92",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-openssl-4.0.3-76"
+            "relatedSpdxElement": "SPDXRef-Dependency-libjpeg-turbo-3.2.1-86"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libqdbm-1.8.78-93"
+            "relatedSpdxElement": "SPDXRef-Dependency-libjxl-0.13.0-87"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libjxl-0.13.0-87",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-highway-457c891775a7397bdb0376bb1031e6e027af1c48-88"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libjxl-0.13.0-87",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-brotli-1.2.1-64"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libsasl-2.1.28-5-94"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libsasl-2.1.28-5-94",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-liblmdb-0.9.35-88"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libsasl-2.1.28-5-94",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-openssl-4.0.3-76"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libsasl-2.1.28-5-94",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-sqlite3-3.54.1-95"
+            "relatedSpdxElement": "SPDXRef-Dependency-liblmdb-0.9.35-89"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libsodium-1.0.22-96"
+            "relatedSpdxElement": "SPDXRef-Dependency-liblzma-5.8.5-90"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libssh2-1.11.1-11-75"
+            "relatedSpdxElement": "SPDXRef-Dependency-libonig-6.9.10-91"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libtidy-5.8.0-97"
+            "relatedSpdxElement": "SPDXRef-Dependency-libpng-1.6.59-92"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libpng-1.6.59-92",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-zlib-1.4-70"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libtiff-4.7.2-98"
+            "relatedSpdxElement": "SPDXRef-Dependency-libpq-16.16-1-93"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-libtiff-4.7.2-98",
+            "spdxElementId": "SPDXRef-Dependency-libpq-16.16-1-93",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libjpeg-turbo-3.2.1-85"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libtiff-4.7.2-98",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-liblzma-5.8.4-89"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libtiff-4.7.2-98",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libwebp-1.6.0-99"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libtiff-4.7.2-98",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libzstd-1.5.7-77"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libtiff-4.7.2-98",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-zlib-1.4-69"
+            "relatedSpdxElement": "SPDXRef-Dependency-openssl-4.0.4-77"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libultrahdr-1.5.1-100"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libultrahdr-1.5.1-100",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libjpeg-turbo-3.2.1-85"
+            "relatedSpdxElement": "SPDXRef-Dependency-libqdbm-1.8.78-94"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libwebp-1.6.0-99"
+            "relatedSpdxElement": "SPDXRef-Dependency-libsasl-2.1.28-7-95"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libsasl-2.1.28-7-95",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-liblmdb-0.9.35-89"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libsasl-2.1.28-7-95",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-openssl-4.0.4-77"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libsasl-2.1.28-7-95",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-sqlite3-3.54.1-1-96"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libxml2-2.15.4-101"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libxml2-2.15.4-101",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libiconv-1.19-1-84"
+            "relatedSpdxElement": "SPDXRef-Dependency-libsodium-1.0.22-97"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libxpm-3.5.19-1-102"
+            "relatedSpdxElement": "SPDXRef-Dependency-libssh2-1.11.1-14-76"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libxslt-1.1.45-103"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libxslt-1.1.45-103",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libiconv-1.19-1-84"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-libxslt-1.1.45-103",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libxml2-2.15.4-101"
+            "relatedSpdxElement": "SPDXRef-Dependency-libtidy-5.8.0-98"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libzip-1.12.1-104"
+            "relatedSpdxElement": "SPDXRef-Dependency-libtiff-4.7.2-2-99"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-libzip-1.12.1-104",
+            "spdxElementId": "SPDXRef-Dependency-libtiff-4.7.2-2-99",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libbzip2-1.0.8-1-73"
+            "relatedSpdxElement": "SPDXRef-Dependency-libjpeg-turbo-3.2.1-86"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-libzip-1.12.1-104",
+            "spdxElementId": "SPDXRef-Dependency-libtiff-4.7.2-2-99",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-liblzma-5.8.4-89"
+            "relatedSpdxElement": "SPDXRef-Dependency-liblzma-5.8.5-90"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-libzip-1.12.1-104",
+            "spdxElementId": "SPDXRef-Dependency-libtiff-4.7.2-2-99",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libzstd-1.5.7-77"
+            "relatedSpdxElement": "SPDXRef-Dependency-libwebp-1.6.0-100"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-libzip-1.12.1-104",
+            "spdxElementId": "SPDXRef-Dependency-libtiff-4.7.2-2-99",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-zlib-1.4-69"
+            "relatedSpdxElement": "SPDXRef-Dependency-libzstd-1.6.0-78"
         },
         {
-            "spdxElementId": "SPDXRef-PHP",
+            "spdxElementId": "SPDXRef-Dependency-libtiff-4.7.2-2-99",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libzstd-1.5.7-77"
-        },
-        {
-            "spdxElementId": "SPDXRef-PHP",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-mpir-3.0.0-3-105"
+            "relatedSpdxElement": "SPDXRef-Dependency-zlib-1.4-70"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-net-snmp-5.9.5.2-2-106"
+            "relatedSpdxElement": "SPDXRef-Dependency-libultrahdr-1.5.1-101"
         },
         {
-            "spdxElementId": "SPDXRef-Dependency-net-snmp-5.9.5.2-2-106",
+            "spdxElementId": "SPDXRef-Dependency-libultrahdr-1.5.1-101",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-openssl-4.0.3-76"
-        },
-        {
-            "spdxElementId": "SPDXRef-PHP",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-nghttp2-1.70.0-78"
+            "relatedSpdxElement": "SPDXRef-Dependency-libjpeg-turbo-3.2.1-86"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-openldap-2.7.2-1-107"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-openldap-2.7.2-1-107",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-rxspencer-3.9.0-108"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-openldap-2.7.2-1-107",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-libsasl-2.1.28-5-94"
-        },
-        {
-            "spdxElementId": "SPDXRef-Dependency-openldap-2.7.2-1-107",
-            "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-openssl-4.0.3-76"
+            "relatedSpdxElement": "SPDXRef-Dependency-libwebp-1.6.0-100"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-openssl-4.0.3-76"
+            "relatedSpdxElement": "SPDXRef-Dependency-libxml2-2.15.4-1-102"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libxml2-2.15.4-1-102",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-libiconv-1.19.1-85"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-sqlite3-3.54.1-1-109"
+            "relatedSpdxElement": "SPDXRef-Dependency-libxpm-3.5.20-103"
+        },
+        {
+            "spdxElementId": "SPDXRef-PHP",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-libxslt-1.1.45-1-104"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libxslt-1.1.45-1-104",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-libiconv-1.19.1-85"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libxslt-1.1.45-1-104",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-libxml2-2.15.4-1-102"
+        },
+        {
+            "spdxElementId": "SPDXRef-PHP",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-libzip-1.12.1-2-105"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libzip-1.12.1-2-105",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-libbzip2-1.0.8-1-74"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libzip-1.12.1-2-105",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-liblzma-5.8.5-90"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libzip-1.12.1-2-105",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-libzstd-1.6.0-78"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-libzip-1.12.1-2-105",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-zlib-1.4-70"
+        },
+        {
+            "spdxElementId": "SPDXRef-PHP",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-libzstd-1.6.0-78"
+        },
+        {
+            "spdxElementId": "SPDXRef-PHP",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-mpir-3.0.0-3-106"
+        },
+        {
+            "spdxElementId": "SPDXRef-PHP",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-net-snmp-5.9.5.2-3-107"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-net-snmp-5.9.5.2-3-107",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-openssl-4.0.4-77"
+        },
+        {
+            "spdxElementId": "SPDXRef-PHP",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-nghttp2-1.71.0-79"
+        },
+        {
+            "spdxElementId": "SPDXRef-PHP",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-openldap-2.7.2-3-108"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-openldap-2.7.2-3-108",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-rxspencer-3.9.0-109"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-openldap-2.7.2-3-108",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-libsasl-2.1.28-7-95"
+        },
+        {
+            "spdxElementId": "SPDXRef-Dependency-openldap-2.7.2-3-108",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-openssl-4.0.4-77"
+        },
+        {
+            "spdxElementId": "SPDXRef-PHP",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-openssl-4.0.4-77"
+        },
+        {
+            "spdxElementId": "SPDXRef-PHP",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Dependency-sqlite3-3.54.1-1-96"
         },
         {
             "spdxElementId": "SPDXRef-PHP",
@@ -4087,7 +4057,7 @@
         {
             "spdxElementId": "SPDXRef-PHP",
             "relationshipType": "DEPENDS_ON",
-            "relatedSpdxElement": "SPDXRef-Dependency-zlib-1.4-69"
+            "relatedSpdxElement": "SPDXRef-Dependency-zlib-1.4-70"
         }
     ],
     "hasExtractedLicensingInfos": [

@@ -1,7 +1,7 @@
 This snapshot was automatically generated on
-Wed, 18 Nov 2026 01:10:16 +0000
+Tue, 15 Dec 2026 22:54:38 +0000
 
-Version: 8.5.13
+Version: 8.5.14
 Branch: HEAD
 Build: D:\a\php-windows-builder-security\obj\Release_TS
 

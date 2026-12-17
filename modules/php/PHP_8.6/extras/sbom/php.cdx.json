@@ -1,26 +1,26 @@
 {
     "bomFormat": "CycloneDX",
     "specVersion": "1.6",
-    "serialNumber": "urn:uuid:8e7e05cd-10eb-48ad-a5ec-374e9144b9bf",
+    "serialNumber": "urn:uuid:ffdfc203-fc2f-45ae-868b-252367e49bdb",
     "version": 1,
     "metadata": {
-        "timestamp": "2026-11-18T01:07:30Z",
+        "timestamp": "2026-12-15T21:39:55Z",
         "tools": {
             "components": [
                 {
                     "type": "application",
                     "name": "php",
-                    "version": "8.6.0"
+                    "version": "8.6.1"
                 }
             ]
         },
         "component": {
             "type": "application",
-            "bom-ref": "pkg:generic/php@8.6.0",
+            "bom-ref": "pkg:generic/php@8.6.1",
             "name": "php",
-            "version": "8.6.0",
-            "purl": "pkg:generic/php@8.6.0",
-            "cpe": "cpe:2.3:a:php:php:8.6.0:*:*:*:*:*:*:*",
+            "version": "8.6.1",
+            "purl": "pkg:generic/php@8.6.1",
+            "cpe": "cpe:2.3:a:php:php:8.6.1:*:*:*:*:*:*:*",
             "supplier": {
                 "name": "PHP Group"
             },
@@ -71,7 +71,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -121,7 +121,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -171,7 +171,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -221,7 +221,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -271,7 +271,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -295,7 +295,7 @@
             "type": "library",
             "bom-ref": "pkg:generic/libarchive-format-octal",
             "name": "libarchive tar format_octal",
-            "version": "snapshot-36661614212e",
+            "version": "snapshot-812c19cbae6f",
             "copyright": "See accompanying license and notice files.",
             "supplier": {
                 "name": "PHP Group"
@@ -311,7 +311,7 @@
             "hashes": [
                 {
                     "alg": "SHA-256",
-                    "content": "36661614212eb53ff9ea1aa91d41f724d5ca89bef9774803240fd666e505662a"
+                    "content": "812c19cbae6ff982431c2d0f6bb7c360fd9a49795f8d1672d7bf7a686253350d"
                 }
             ],
             "properties": [
@@ -321,7 +321,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -333,7 +333,7 @@
                 },
                 {
                     "name": "php:source-digest",
-                    "value": "36661614212eb53ff9ea1aa91d41f724d5ca89bef9774803240fd666e505662a"
+                    "value": "812c19cbae6ff982431c2d0f6bb7c360fd9a49795f8d1672d7bf7a686253350d"
                 },
                 {
                     "name": "php:source-digest-format",
@@ -371,7 +371,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -421,7 +421,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -471,7 +471,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -521,7 +521,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -561,7 +561,7 @@
             "hashes": [
                 {
                     "alg": "SHA-256",
-                    "content": "1b43ac9bc3ccf40b57789b71052dc27e8c3ff5c2ef240824b310f7e3c3b7d5ef"
+                    "content": "8c38e6919adde3fa67ca4187759b87a0bbd1420aed3aa9546acfe0331b4211af"
                 }
             ],
             "properties": [
@@ -571,7 +571,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -583,7 +583,7 @@
                 },
                 {
                     "name": "php:source-digest",
-                    "value": "1b43ac9bc3ccf40b57789b71052dc27e8c3ff5c2ef240824b310f7e3c3b7d5ef"
+                    "value": "8c38e6919adde3fa67ca4187759b87a0bbd1420aed3aa9546acfe0331b4211af"
                 },
                 {
                     "name": "php:source-digest-format",
@@ -595,7 +595,7 @@
             "type": "library",
             "bom-ref": "pkg:generic/libzip-zip-dirent",
             "name": "libzip zip_dirent",
-            "version": "snapshot-c5cf6e81a88c",
+            "version": "snapshot-0af2a74b7d97",
             "copyright": "See accompanying license and notice files.",
             "supplier": {
                 "name": "PHP Group"
@@ -611,7 +611,7 @@
             "hashes": [
                 {
                     "alg": "SHA-256",
-                    "content": "c5cf6e81a88c446df1c5ce6a917d0c8d6112d35b65ed43208e718ce6b4cb9ee6"
+                    "content": "0af2a74b7d97dc7a25011e12e2731fce3aae36301a6bdfdf5d9b544c2239a363"
                 }
             ],
             "properties": [
@@ -621,7 +621,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -633,7 +633,7 @@
                 },
                 {
                     "name": "php:source-digest",
-                    "value": "c5cf6e81a88c446df1c5ce6a917d0c8d6112d35b65ed43208e718ce6b4cb9ee6"
+                    "value": "0af2a74b7d97dc7a25011e12e2731fce3aae36301a6bdfdf5d9b544c2239a363"
                 },
                 {
                     "name": "php:source-digest-format",
@@ -671,7 +671,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -719,7 +719,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -767,7 +767,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -815,7 +815,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -865,7 +865,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -915,7 +915,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -965,7 +965,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -1015,7 +1015,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -1065,7 +1065,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -1113,7 +1113,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -1163,7 +1163,7 @@
                 },
                 {
                     "name": "php:source-artifact",
-                    "value": "php-8.6.0 source tree"
+                    "value": "php-8.6.1 source tree"
                 },
                 {
                     "name": "php:source-path",
@@ -1307,9 +1307,9 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/apache@2.4.71",
+            "bom-ref": "pkg:php-windows-deps/apache@2.4.71-1",
             "name": "apache",
-            "version": "2.4.71",
+            "version": "2.4.71-1",
             "purl": "pkg:generic/apache-httpd@2.4.71",
             "licenses": [
                 {
@@ -1325,7 +1325,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/apache-2.4.71-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/apache-2.4.71-1-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -1351,7 +1351,7 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "2.4.71"
+                    "value": "2.4.71-1"
                 },
                 {
                     "name": "php:upstream-version",
@@ -1391,7 +1391,7 @@
                 },
                 {
                     "name": "php:input-version",
-                    "value": "2.4.71"
+                    "value": "2.4.71-1"
                 },
                 {
                     "name": "php:vs",
@@ -1407,24 +1407,39 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "apache-2.4.71-vs18-x64.zip"
+                    "value": "apache-2.4.71-1-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/apache-2.4.71-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/apache-2.4.71-1-vs18-x64.zip"
                 }
             ],
             "cpe": "cpe:2.3:a:apache:http_server:2.4.71:*:*:*:*:*:*:*"
         },
         {
             "type": "library",
-            "bom-ref": "pkg:vcpkg/openssl@3.6.4?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fopenssl",
-            "name": "openssl",
-            "version": "3.6.4#1",
-            "purl": "pkg:vcpkg/openssl@3.6.4?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fopenssl",
+            "bom-ref": "pkg:generic/openssl-x64-windows@fd42e453c275814e53bbde182a6ef16a98a2f0833aec9ffa3df24f0371e0c552",
+            "name": "openssl:x64-windows",
+            "version": "fd42e453c275814e53bbde182a6ef16a98a2f0833aec9ffa3df24f0371e0c552",
             "licenses": [
                 {
                     "expression": "Apache-2.0"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Winlibs"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:vcpkg/pcre2@10.49?port_version=2&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fpcre2",
+            "name": "pcre2",
+            "version": "10.49#2",
+            "purl": "pkg:vcpkg/pcre2@10.49?port_version=2&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fpcre2",
+            "licenses": [
+                {
+                    "expression": "BSD-2-Clause AND BSD-3-Clause WITH PCRE2-exception"
                 }
             ],
             "copyright": "See accompanying license and notice files.",
@@ -1434,40 +1449,10 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:generic/apr-1.7.6.tar.bz2@1.7.6",
-            "name": "apr-1.7.6.tar.bz2",
-            "version": "1.7.6",
-            "licenses": [
-                {
-                    "expression": "Apache-2.0"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Apache Software Foundation"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:generic/winlibs-zlib@cf7eb981cf4fce56a88608c68fd3f255a2c452c9",
-            "name": "winlibs/zlib",
-            "version": "cf7eb981cf4fce56a88608c68fd3f255a2c452c9",
-            "licenses": [
-                {
-                    "expression": "Zlib"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "winlibs"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:vcpkg/zlib@1.4?triplet=x64-windows",
+            "bom-ref": "pkg:vcpkg/zlib@1.4?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fzlib",
             "name": "zlib",
             "version": "1.4",
-            "purl": "pkg:vcpkg/zlib@1.4?triplet=x64-windows",
+            "purl": "pkg:vcpkg/zlib@1.4?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fzlib",
             "licenses": [
                 {
                     "expression": "Zlib"
@@ -1480,9 +1465,86 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:generic/nghttp2-x64-windows@a8b11b45715da773fbc25cfdd71d60b67424a2e43bc8757c3471adc8bf526779",
-            "name": "nghttp2:x64-windows",
-            "version": "a8b11b45715da773fbc25cfdd71d60b67424a2e43bc8757c3471adc8bf526779",
+            "bom-ref": "pkg:generic/openssl-openssl@3.6.5",
+            "name": "openssl/openssl",
+            "version": "3.6.5",
+            "licenses": [
+                {
+                    "expression": "Apache-2.0"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "openssl"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:generic/apr-util-x64-windows@c5ce4f87e65f4854f799d76218788f31bfbc1e568dd546c10c353fcf7b53cc4b",
+            "name": "apr-util:x64-windows",
+            "version": "c5ce4f87e65f4854f799d76218788f31bfbc1e568dd546c10c353fcf7b53cc4b",
+            "licenses": [
+                {
+                    "expression": "Apache-2.0"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Winlibs"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:generic/expat-x64-windows@8de95fb6fc6cdb9c17f70434942a68b7b7350c26309c2c499f228f1aaca7d3f6",
+            "name": "expat:x64-windows",
+            "version": "8de95fb6fc6cdb9c17f70434942a68b7b7350c26309c2c499f228f1aaca7d3f6",
+            "licenses": [
+                {
+                    "expression": "CC0-1.0 AND MIT"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Winlibs"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:generic/curl-curl@curl-8_23_0",
+            "name": "curl/curl",
+            "version": "curl-8_23_0",
+            "licenses": [
+                {
+                    "expression": "BSD-3-Clause AND ISC AND curl"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "curl"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:vcpkg/openssl@3.6.5?port_version=2&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fopenssl",
+            "name": "openssl",
+            "version": "3.6.5#2",
+            "purl": "pkg:vcpkg/openssl@3.6.5?port_version=2&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fopenssl",
+            "licenses": [
+                {
+                    "expression": "Apache-2.0"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Microsoft"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:vcpkg/brotli@1.2.1?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fbrotli",
+            "name": "brotli",
+            "version": "1.2.1",
+            "purl": "pkg:vcpkg/brotli@1.2.1?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fbrotli",
             "licenses": [
                 {
                     "expression": "MIT"
@@ -1490,7 +1552,7 @@
             ],
             "copyright": "See accompanying license and notice files.",
             "supplier": {
-                "name": "Winlibs"
+                "name": "Microsoft"
             }
         },
         {
@@ -1510,41 +1572,9 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:vcpkg/curl@8.22.0?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fcurl",
-            "name": "curl",
-            "version": "8.22.0#1",
-            "purl": "pkg:vcpkg/curl@8.22.0?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fcurl",
-            "licenses": [
-                {
-                    "expression": "BSD-3-Clause AND ISC AND curl"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Microsoft"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:vcpkg/lua@5.5.1?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Flua",
-            "name": "lua",
-            "version": "5.5.1",
-            "purl": "pkg:vcpkg/lua@5.5.1?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Flua",
-            "licenses": [
-                {
-                    "expression": "MIT"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Microsoft"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:generic/openssl-openssl@3.6.4",
-            "name": "openssl/openssl",
-            "version": "3.6.4",
+            "bom-ref": "pkg:generic/apr-util-1.6.3.tar.bz2@1.6.3",
+            "name": "apr-util-1.6.3.tar.bz2",
+            "version": "1.6.3",
             "licenses": [
                 {
                     "expression": "Apache-2.0"
@@ -1552,30 +1582,14 @@
             ],
             "copyright": "See accompanying license and notice files.",
             "supplier": {
-                "name": "openssl"
+                "name": "Apache Software Foundation"
             }
         },
         {
             "type": "library",
-            "bom-ref": "pkg:generic/expat-x64-windows@8be17fe04ec5e9cd8ab111637a0ffd0b4b63c9ee689510908896b6e158fe0d72",
-            "name": "expat:x64-windows",
-            "version": "8be17fe04ec5e9cd8ab111637a0ffd0b4b63c9ee689510908896b6e158fe0d72",
-            "licenses": [
-                {
-                    "expression": "CC0-1.0 AND MIT"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Winlibs"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:vcpkg/nghttp2@1.70.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fnghttp2",
-            "name": "nghttp2",
-            "version": "1.70.0",
-            "purl": "pkg:vcpkg/nghttp2@1.70.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fnghttp2",
+            "bom-ref": "pkg:generic/nghttp2-nghttp2@1.71.0",
+            "name": "nghttp2/nghttp2",
+            "version": "1.71.0",
             "licenses": [
                 {
                     "expression": "MIT"
@@ -1583,54 +1597,7 @@
             ],
             "copyright": "See accompanying license and notice files.",
             "supplier": {
-                "name": "Microsoft"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:generic/google-brotli@1.2.1",
-            "name": "google/brotli",
-            "version": "1.2.1",
-            "licenses": [
-                {
-                    "expression": "MIT"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "google"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:vcpkg/zlib@1.4?triplet=x64-windows-static-md",
-            "name": "zlib",
-            "version": "1.4",
-            "purl": "pkg:vcpkg/zlib@1.4?triplet=x64-windows-static-md",
-            "licenses": [
-                {
-                    "expression": "Zlib"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Microsoft"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:vcpkg/brotli@1.2.1?triplet=x64-windows",
-            "name": "brotli",
-            "version": "1.2.1",
-            "purl": "pkg:vcpkg/brotli@1.2.1?triplet=x64-windows",
-            "licenses": [
-                {
-                    "expression": "MIT"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Microsoft"
+                "name": "nghttp2"
             }
         },
         {
@@ -1647,202 +1614,6 @@
             "copyright": "See accompanying license and notice files.",
             "supplier": {
                 "name": "Microsoft"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:generic/curl-curl@curl-8_22_0",
-            "name": "curl/curl",
-            "version": "curl-8_22_0",
-            "licenses": [
-                {
-                    "expression": "BSD-3-Clause AND ISC AND curl"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "curl"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:generic/apr-util-1.6.3.tar.bz2@1.6.3",
-            "name": "apr-util-1.6.3.tar.bz2",
-            "version": "1.6.3",
-            "licenses": [
-                {
-                    "expression": "Apache-2.0"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Apache Software Foundation"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:generic/zlib-x64-windows-static-md@01c77d9b06f3f43d6ab4cb6136af76195553e79ce55cd0700fb91991a7e9b099",
-            "name": "zlib:x64-windows-static-md",
-            "version": "01c77d9b06f3f43d6ab4cb6136af76195553e79ce55cd0700fb91991a7e9b099",
-            "licenses": [
-                {
-                    "expression": "Zlib"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Winlibs"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:generic/apr-x64-windows@c302e0187d625221cc8a5992de88668950033fbeea55ca2fcfbe3ce805169b8f",
-            "name": "apr:x64-windows",
-            "version": "c302e0187d625221cc8a5992de88668950033fbeea55ca2fcfbe3ce805169b8f",
-            "licenses": [
-                {
-                    "expression": "Apache-2.0"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Winlibs"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:generic/openssl-x64-windows@1e74d8e64e0a3e32f31c5ab4737c1201888967c860b718a3f6655278961437b3",
-            "name": "openssl:x64-windows",
-            "version": "1e74d8e64e0a3e32f31c5ab4737c1201888967c860b718a3f6655278961437b3",
-            "licenses": [
-                {
-                    "expression": "Apache-2.0"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Winlibs"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:generic/apr-util-x64-windows@27bd300ada13908a6e8614ef395aaf4630919092c7a23c7d27b6cf48f78be019",
-            "name": "apr-util:x64-windows",
-            "version": "27bd300ada13908a6e8614ef395aaf4630919092c7a23c7d27b6cf48f78be019",
-            "licenses": [
-                {
-                    "expression": "Apache-2.0"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Winlibs"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:generic/pcre2-x64-windows@c85aef5ab7ab7d469ceb08dfcba24eed854172bd1bb2dd3c2eea6f9612b588b2",
-            "name": "pcre2:x64-windows",
-            "version": "c85aef5ab7ab7d469ceb08dfcba24eed854172bd1bb2dd3c2eea6f9612b588b2",
-            "licenses": [
-                {
-                    "expression": "BSD-3-Clause"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Winlibs"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:generic/lua-x64-windows@201820b9aa999ca304e0faf7a62715bdce11410a13c8a6c90a5f9ef5258d8b71",
-            "name": "lua:x64-windows",
-            "version": "201820b9aa999ca304e0faf7a62715bdce11410a13c8a6c90a5f9ef5258d8b71",
-            "licenses": [
-                {
-                    "expression": "MIT"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Winlibs"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:generic/libexpat-libexpat@R_2_8_5",
-            "name": "libexpat/libexpat",
-            "version": "R_2_8_5",
-            "licenses": [
-                {
-                    "expression": "CC0-1.0 AND MIT"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "libexpat"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:vcpkg/apr@1.7.6?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fapr",
-            "name": "apr",
-            "version": "1.7.6#1",
-            "purl": "pkg:vcpkg/apr@1.7.6?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fapr",
-            "licenses": [
-                {
-                    "expression": "Apache-2.0"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Microsoft"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:generic/curl-x64-windows@48e8c970086175398852619d8dbefb959d27c60f839ca390208c903c4f4df6da",
-            "name": "curl:x64-windows",
-            "version": "48e8c970086175398852619d8dbefb959d27c60f839ca390208c903c4f4df6da",
-            "licenses": [
-                {
-                    "expression": "BSD-3-Clause AND ISC AND curl"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Winlibs"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:generic/PCRE2Project-pcre2@10.47",
-            "name": "PCRE2Project/pcre2",
-            "version": "10.47",
-            "licenses": [
-                {
-                    "expression": "BSD-3-Clause"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "PCRE2Project"
-            }
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:generic/jansson-x64-windows@feeb432bcd35d8f8b868522ba47610e82f409914ad91d45772e2f5cfe7940a8e",
-            "name": "jansson:x64-windows",
-            "version": "feeb432bcd35d8f8b868522ba47610e82f409914ad91d45772e2f5cfe7940a8e",
-            "licenses": [
-                {
-                    "expression": "MIT AND dtoa"
-                }
-            ],
-            "copyright": "See accompanying license and notice files.",
-            "supplier": {
-                "name": "Winlibs"
             }
         },
         {
@@ -1897,12 +1668,12 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:generic/brotli-x64-windows@d343860b75fc6f2859127c8727ecdf12427642fc76331f5c3d5bfedca1a5c720",
-            "name": "brotli:x64-windows",
-            "version": "d343860b75fc6f2859127c8727ecdf12427642fc76331f5c3d5bfedca1a5c720",
+            "bom-ref": "pkg:generic/pcre2-x64-windows@eb955e3d2f0a45d2b47d1cd4fedd249419f0a059cf952f084c4052601e663447",
+            "name": "pcre2:x64-windows",
+            "version": "eb955e3d2f0a45d2b47d1cd4fedd249419f0a059cf952f084c4052601e663447",
             "licenses": [
                 {
-                    "expression": "MIT"
+                    "expression": "BSD-2-Clause AND BSD-3-Clause WITH PCRE2-exception"
                 }
             ],
             "copyright": "See accompanying license and notice files.",
@@ -1912,13 +1683,58 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:vcpkg/pcre2@10.47?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fpcre2",
-            "name": "pcre2",
-            "version": "10.47#1",
-            "purl": "pkg:vcpkg/pcre2@10.47?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fpcre2",
+            "bom-ref": "pkg:generic/pcre2-pcre2-10.49-sljit-gitlink.json@10.49",
+            "name": "pcre2-pcre2-10.49-sljit-gitlink.json",
+            "version": "10.49",
             "licenses": [
                 {
-                    "expression": "BSD-3-Clause"
+                    "expression": "BSD-2-Clause AND BSD-3-Clause WITH PCRE2-exception"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "api.github.com"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:generic/zherczeg-sljit@de0259c7aaf36aa40cba8014f3fad3edde9307f9",
+            "name": "zherczeg/sljit",
+            "version": "de0259c7aaf36aa40cba8014f3fad3edde9307f9",
+            "licenses": [
+                {
+                    "expression": "BSD-2-Clause"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Zoltan Herczeg"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:generic/libexpat-libexpat@R_2_10_0",
+            "name": "libexpat/libexpat",
+            "version": "R_2_10_0",
+            "licenses": [
+                {
+                    "expression": "CC0-1.0 AND MIT"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "libexpat"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:vcpkg/curl@8.23.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fcurl",
+            "name": "curl",
+            "version": "8.23.0",
+            "purl": "pkg:vcpkg/curl@8.23.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fcurl",
+            "licenses": [
+                {
+                    "expression": "BSD-3-Clause AND ISC AND curl"
                 }
             ],
             "copyright": "See accompanying license and notice files.",
@@ -1943,17 +1759,141 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:generic/zherczeg-sljit@45f910b78c6605ebf5b53d3ec7cb00f2312fe417",
-            "name": "zherczeg/sljit",
-            "version": "45f910b78c6605ebf5b53d3ec7cb00f2312fe417",
+            "bom-ref": "pkg:vcpkg/apr@1.7.6?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fapr",
+            "name": "apr",
+            "version": "1.7.6#1",
+            "purl": "pkg:vcpkg/apr@1.7.6?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fapr",
             "licenses": [
                 {
-                    "expression": "BSD-2-Clause"
+                    "expression": "Apache-2.0"
                 }
             ],
             "copyright": "See accompanying license and notice files.",
             "supplier": {
-                "name": "Zoltan Herczeg"
+                "name": "Microsoft"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:vcpkg/zlib@1.4?triplet=x64-windows-static-md&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fzlib",
+            "name": "zlib",
+            "version": "1.4",
+            "purl": "pkg:vcpkg/zlib@1.4?triplet=x64-windows-static-md&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fzlib",
+            "licenses": [
+                {
+                    "expression": "Zlib"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Microsoft"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:generic/lua-x64-windows@8404b323c6f2d600be034e985ad5ea600b942fbd5775b802de82a178731c1b39",
+            "name": "lua:x64-windows",
+            "version": "8404b323c6f2d600be034e985ad5ea600b942fbd5775b802de82a178731c1b39",
+            "licenses": [
+                {
+                    "expression": "MIT"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Winlibs"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:generic/brotli-x64-windows@759af68f84e73a693c473442b900708efad10be127c4412679740b1c6e5be12e",
+            "name": "brotli:x64-windows",
+            "version": "759af68f84e73a693c473442b900708efad10be127c4412679740b1c6e5be12e",
+            "licenses": [
+                {
+                    "expression": "MIT"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Winlibs"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:vcpkg/nghttp2@1.71.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fnghttp2",
+            "name": "nghttp2",
+            "version": "1.71.0",
+            "purl": "pkg:vcpkg/nghttp2@1.71.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fnghttp2",
+            "licenses": [
+                {
+                    "expression": "MIT"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Microsoft"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:generic/jansson-x64-windows@f1560256f5d23a59ac71528a32d4b20d280e4acaa7010ec629916c989c7a02b1",
+            "name": "jansson:x64-windows",
+            "version": "f1560256f5d23a59ac71528a32d4b20d280e4acaa7010ec629916c989c7a02b1",
+            "licenses": [
+                {
+                    "expression": "MIT AND dtoa"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Winlibs"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:generic/zlib-x64-windows-static-md@dfca6fb38e5b9f0815bf96216d69a145d8f135308ade13097f7f6e38c0929dc6",
+            "name": "zlib:x64-windows-static-md",
+            "version": "dfca6fb38e5b9f0815bf96216d69a145d8f135308ade13097f7f6e38c0929dc6",
+            "licenses": [
+                {
+                    "expression": "Zlib"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Winlibs"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:generic/apr-x64-windows@46f592d411e0aa5cd83ba8d950149d27ec75b1d45c2971630e4522ab4fa939e6",
+            "name": "apr:x64-windows",
+            "version": "46f592d411e0aa5cd83ba8d950149d27ec75b1d45c2971630e4522ab4fa939e6",
+            "licenses": [
+                {
+                    "expression": "Apache-2.0"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Winlibs"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:vcpkg/lua@5.5.1?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Flua",
+            "name": "lua",
+            "version": "5.5.1",
+            "purl": "pkg:vcpkg/lua@5.5.1?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Flua",
+            "licenses": [
+                {
+                    "expression": "MIT"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Microsoft"
             }
         },
         {
@@ -1974,9 +1914,9 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:generic/nghttp2-nghttp2@1.70.0",
-            "name": "nghttp2/nghttp2",
-            "version": "1.70.0",
+            "bom-ref": "pkg:generic/nghttp2-x64-windows@c0f282714c619b125722a0ddb997fbbac1babab4466349e449003fd0dafc2b80",
+            "name": "nghttp2:x64-windows",
+            "version": "c0f282714c619b125722a0ddb997fbbac1babab4466349e449003fd0dafc2b80",
             "licenses": [
                 {
                     "expression": "MIT"
@@ -1984,30 +1924,74 @@
             ],
             "copyright": "See accompanying license and notice files.",
             "supplier": {
-                "name": "nghttp2"
+                "name": "Winlibs"
             }
         },
         {
             "type": "library",
-            "bom-ref": "pkg:vcpkg/expat@2.8.5?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fexpat",
-            "name": "expat",
-            "version": "2.8.5",
-            "purl": "pkg:vcpkg/expat@2.8.5?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fexpat",
+            "bom-ref": "pkg:generic/PCRE2Project-pcre2@10.49",
+            "name": "PCRE2Project/pcre2",
+            "version": "10.49",
             "licenses": [
                 {
-                    "expression": "CC0-1.0 AND MIT"
+                    "expression": "BSD-2-Clause AND BSD-3-Clause WITH PCRE2-exception"
                 }
             ],
             "copyright": "See accompanying license and notice files.",
             "supplier": {
-                "name": "Microsoft"
+                "name": "PCRE2Project"
             }
         },
         {
             "type": "library",
-            "bom-ref": "pkg:generic/zlib-x64-windows@59bb28228a0cd62e622c4980d1b1777da34d736effb1d675d456ae02bcc5f5b1",
+            "bom-ref": "pkg:generic/google-brotli@1.2.1",
+            "name": "google/brotli",
+            "version": "1.2.1",
+            "licenses": [
+                {
+                    "expression": "MIT"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "google"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:generic/madler-zlib@1.4",
+            "name": "madler/zlib",
+            "version": "1.4",
+            "licenses": [
+                {
+                    "expression": "Zlib"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "madler"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:generic/apr-1.7.6.tar.bz2@1.7.6",
+            "name": "apr-1.7.6.tar.bz2",
+            "version": "1.7.6",
+            "licenses": [
+                {
+                    "expression": "Apache-2.0"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Apache Software Foundation"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:generic/zlib-x64-windows@2883cd7a55eef3ebca5fbf0149b86cd08556ece92a837c079d56cfc22fb691ee",
             "name": "zlib:x64-windows",
-            "version": "59bb28228a0cd62e622c4980d1b1777da34d736effb1d675d456ae02bcc5f5b1",
+            "version": "2883cd7a55eef3ebca5fbf0149b86cd08556ece92a837c079d56cfc22fb691ee",
             "licenses": [
                 {
                     "expression": "Zlib"
@@ -2016,6 +2000,37 @@
             "copyright": "See accompanying license and notice files.",
             "supplier": {
                 "name": "Winlibs"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:generic/curl-x64-windows@451a68bcad9f7a4c63d4b0a584fd6b86fa61699d20763ccbb14f457c7936a315",
+            "name": "curl:x64-windows",
+            "version": "451a68bcad9f7a4c63d4b0a584fd6b86fa61699d20763ccbb14f457c7936a315",
+            "licenses": [
+                {
+                    "expression": "BSD-3-Clause AND ISC AND curl"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Winlibs"
+            }
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:vcpkg/expat@2.10.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fexpat",
+            "name": "expat",
+            "version": "2.10.0",
+            "purl": "pkg:vcpkg/expat@2.10.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fexpat",
+            "licenses": [
+                {
+                    "expression": "CC0-1.0 AND MIT"
+                }
+            ],
+            "copyright": "See accompanying license and notice files.",
+            "supplier": {
+                "name": "Microsoft"
             }
         },
         {
@@ -2366,10 +2381,10 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/glib@2.90.1",
+            "bom-ref": "pkg:php-windows-deps/glib@2.90.2-1",
             "name": "glib",
-            "version": "2.90.1",
-            "purl": "pkg:generic/glib@2.90.1",
+            "version": "2.90.2-1",
+            "purl": "pkg:generic/glib@2.90.2",
             "licenses": [
                 {
                     "license": {
@@ -2384,7 +2399,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/glib-2.90.1-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/glib-2.90.2-1-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -2392,11 +2407,11 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/GNOME/glib/tree/2.90.1"
+                    "url": "https://github.com/GNOME/glib/tree/2.90.2"
                 },
                 {
                     "type": "vcs",
-                    "url": "git+https://github.com/winlibs/glib.git@3d33aa2203f1686cb7ff8ff63c707855c019b5b1"
+                    "url": "git+https://github.com/winlibs/glib.git@a7fcdb195694b7dd881430059945f790fdce7dc8"
                 }
             ],
             "properties": [
@@ -2410,11 +2425,11 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "2.90.1"
+                    "value": "2.90.2-1"
                 },
                 {
                     "name": "php:upstream-version",
-                    "value": "2.90.1"
+                    "value": "2.90.2"
                 },
                 {
                     "name": "php:source-origin",
@@ -2430,7 +2445,7 @@
                 },
                 {
                     "name": "php:upstream-tag",
-                    "value": "2.90.1"
+                    "value": "2.90.2"
                 },
                 {
                     "name": "php:source-repository",
@@ -2442,15 +2457,15 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "glib-2.90.1"
+                    "value": "glib-2.90.2-1"
                 },
                 {
                     "name": "php:source-commit",
-                    "value": "3d33aa2203f1686cb7ff8ff63c707855c019b5b1"
+                    "value": "a7fcdb195694b7dd881430059945f790fdce7dc8"
                 },
                 {
                     "name": "php:input-version",
-                    "value": "glib-2.90.1"
+                    "value": "glib-2.90.2-1"
                 },
                 {
                     "name": "php:vs",
@@ -2466,33 +2481,33 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "glib-2.90.1-vs18-x64.zip"
+                    "value": "glib-2.90.2-1-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/glib-2.90.1-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/glib-2.90.2-1-vs18-x64.zip"
                 }
             ],
-            "cpe": "cpe:2.3:a:gnome:glib:2.90.1:*:*:*:*:*:*:*",
+            "cpe": "cpe:2.3:a:gnome:glib:2.90.2:*:*:*:*:*:*:*",
             "pedigree": {
                 "ancestors": [
                     {
                         "type": "library",
-                        "bom-ref": "urn:php:upstream:glib:2.90.1",
+                        "bom-ref": "urn:php:upstream:glib:2.90.2",
                         "name": "glib",
-                        "version": "2.90.1",
-                        "purl": "pkg:generic/glib@2.90.1"
+                        "version": "2.90.2",
+                        "purl": "pkg:generic/glib@2.90.2"
                     }
                 ],
-                "notes": "Built from winlibs/glib ref glib-2.90.1 at commit 3d33aa2203f1686cb7ff8ff63c707855c019b5b1 with upstream identity GNOME/glib tag 2.90.1."
+                "notes": "Built from winlibs/glib ref glib-2.90.2-1 at commit a7fcdb195694b7dd881430059945f790fdce7dc8 with upstream identity GNOME/glib tag 2.90.2."
             }
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/libffi@3.8.0-1",
+            "bom-ref": "pkg:php-windows-deps/libffi@3.8.3",
             "name": "libffi",
-            "version": "3.8.0-1",
-            "purl": "pkg:generic/libffi@3.8.0",
+            "version": "3.8.3",
+            "purl": "pkg:generic/libffi@3.8.3",
             "licenses": [
                 {
                     "license": {
@@ -2507,7 +2522,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libffi-3.8.0-1-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libffi-3.8.3-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -2515,11 +2530,11 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/libffi/libffi/tree/v3.8.0"
+                    "url": "https://github.com/libffi/libffi/tree/v3.8.3"
                 },
                 {
                     "type": "vcs",
-                    "url": "git+https://github.com/winlibs/libffi.git@7361cc377275eb1c2d2e7ae0112d05fdb5ce6918"
+                    "url": "git+https://github.com/winlibs/libffi.git@34f0a85978a8c7b2da404b8e7201d442f944ce23"
                 }
             ],
             "properties": [
@@ -2533,11 +2548,11 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "3.8.0-1"
+                    "value": "3.8.3"
                 },
                 {
                     "name": "php:upstream-version",
-                    "value": "3.8.0"
+                    "value": "3.8.3"
                 },
                 {
                     "name": "php:source-origin",
@@ -2553,7 +2568,7 @@
                 },
                 {
                     "name": "php:upstream-tag",
-                    "value": "v3.8.0"
+                    "value": "v3.8.3"
                 },
                 {
                     "name": "php:source-repository",
@@ -2565,15 +2580,15 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "libffi-3.8.0-1"
+                    "value": "libffi-3.8.3"
                 },
                 {
                     "name": "php:source-commit",
-                    "value": "7361cc377275eb1c2d2e7ae0112d05fdb5ce6918"
+                    "value": "34f0a85978a8c7b2da404b8e7201d442f944ce23"
                 },
                 {
                     "name": "php:input-version",
-                    "value": "libffi-3.8.0-1"
+                    "value": "libffi-3.8.3"
                 },
                 {
                     "name": "php:vs",
@@ -2589,24 +2604,24 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "libffi-3.8.0-1-vs18-x64.zip"
+                    "value": "libffi-3.8.3-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libffi-3.8.0-1-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libffi-3.8.3-vs18-x64.zip"
                 }
             ],
             "pedigree": {
                 "ancestors": [
                     {
                         "type": "library",
-                        "bom-ref": "urn:php:upstream:libffi:3.8.0",
+                        "bom-ref": "urn:php:upstream:libffi:3.8.3",
                         "name": "libffi",
-                        "version": "3.8.0",
-                        "purl": "pkg:generic/libffi@3.8.0"
+                        "version": "3.8.3",
+                        "purl": "pkg:generic/libffi@3.8.3"
                     }
                 ],
-                "notes": "Built from winlibs/libffi ref libffi-3.8.0-1 at commit 7361cc377275eb1c2d2e7ae0112d05fdb5ce6918 with upstream identity libffi/libffi tag v3.8.0."
+                "notes": "Built from winlibs/libffi ref libffi-3.8.3 at commit 34f0a85978a8c7b2da404b8e7201d442f944ce23 with upstream identity libffi/libffi tag v3.8.3."
             }
         },
         {
@@ -3280,10 +3295,10 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/libcurl@8.23.0-2",
+            "bom-ref": "pkg:php-windows-deps/libcurl@8.24.0-2",
             "name": "libcurl",
-            "version": "8.23.0-2",
-            "purl": "pkg:generic/curl@8.23.0",
+            "version": "8.24.0-2",
+            "purl": "pkg:generic/curl@8.24.0",
             "licenses": [
                 {
                     "license": {
@@ -3298,7 +3313,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libcurl-8.23.0-2-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libcurl-8.24.0-2-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -3306,11 +3321,11 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/curl/curl/tree/curl-8_23_0"
+                    "url": "https://github.com/curl/curl/tree/curl-8_24_0"
                 },
                 {
                     "type": "vcs",
-                    "url": "git+https://github.com/winlibs/curl.git@43598272579250d20c3587d018bda5a2d5222f92"
+                    "url": "git+https://github.com/winlibs/curl.git@71b613fb0d19ae8f71c4bb1915cf48aadb2ad470"
                 }
             ],
             "properties": [
@@ -3324,11 +3339,11 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "8.23.0-2"
+                    "value": "8.24.0-2"
                 },
                 {
                     "name": "php:upstream-version",
-                    "value": "8.23.0"
+                    "value": "8.24.0"
                 },
                 {
                     "name": "php:source-origin",
@@ -3344,7 +3359,7 @@
                 },
                 {
                     "name": "php:upstream-tag",
-                    "value": "curl-8_23_0"
+                    "value": "curl-8_24_0"
                 },
                 {
                     "name": "php:source-repository",
@@ -3356,15 +3371,15 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "libcurl-8.23.0-2"
+                    "value": "libcurl-8.24.0-2"
                 },
                 {
                     "name": "php:source-commit",
-                    "value": "43598272579250d20c3587d018bda5a2d5222f92"
+                    "value": "71b613fb0d19ae8f71c4bb1915cf48aadb2ad470"
                 },
                 {
                     "name": "php:input-version",
-                    "value": "libcurl-8.23.0-2"
+                    "value": "libcurl-8.24.0-2"
                 },
                 {
                     "name": "php:vs",
@@ -3380,36 +3395,36 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "libcurl-8.23.0-2-vs18-x64.zip"
+                    "value": "libcurl-8.24.0-2-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libcurl-8.23.0-2-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libcurl-8.24.0-2-vs18-x64.zip"
                 }
             ],
-            "cpe": "cpe:2.3:a:haxx:curl:8.23.0:*:*:*:*:*:*:*",
+            "cpe": "cpe:2.3:a:haxx:curl:8.24.0:*:*:*:*:*:*:*",
             "pedigree": {
                 "ancestors": [
                     {
                         "type": "library",
-                        "bom-ref": "urn:php:upstream:libcurl:8.23.0",
+                        "bom-ref": "urn:php:upstream:libcurl:8.24.0",
                         "name": "libcurl",
-                        "version": "8.23.0",
-                        "purl": "pkg:generic/curl@8.23.0"
+                        "version": "8.24.0",
+                        "purl": "pkg:generic/curl@8.24.0"
                     }
                 ],
-                "notes": "Built from winlibs/curl ref libcurl-8.23.0-2 at commit 43598272579250d20c3587d018bda5a2d5222f92 with upstream identity curl/curl tag curl-8_23_0. Restores the previous SMB1/NTLMv1 and SMBS implementation, including authentication hash-error checks. SMB2/3 are not added; upstream 8.23.0 security fixes remain in place. Backports upstream curl commit 18a926eca1a885f623eea33fd042a68e781dee40 in the Winlibs source to make TLS session peer-key fields unambiguous.",
+                "notes": "Built from winlibs/curl ref libcurl-8.24.0-2 at commit 71b613fb0d19ae8f71c4bb1915cf48aadb2ad470 with upstream identity curl/curl tag curl-8_24_0. Reverses upstream SMB removal 7bbaf2fffd947a1b7d1b96993caf00b9452200bd with 8.24.0 connection API adjustments and the shared NTLM cryptographic primitives required by SMB1/SMBS. Reverses upstream NTLM removal d2f86ea6327d3d2363a46b5c3afe16aa5b01aaa7 on top of SMB support, adapts authentication and HMAC/MD5 interfaces to 8.24.0, and retains upstream TLS hostname verification.",
                 "patches": [
                     {
                         "type": "backport",
                         "diff": {
-                            "url": "https://github.com/winlibs/curl/commit/7e4f763c52f86dcad2452a60b959532374d784e2.patch"
+                            "url": "https://github.com/winlibs/curl/commit/a377e5d518955d46c232cb9b88fc570ec2e6b667.patch"
                         }
                     },
                     {
                         "type": "backport",
                         "diff": {
-                            "url": "https://github.com/winlibs/curl/commit/43598272579250d20c3587d018bda5a2d5222f92.patch"
+                            "url": "https://github.com/winlibs/curl/commit/71b613fb0d19ae8f71c4bb1915cf48aadb2ad470.patch"
                         }
                     }
                 ]
@@ -3417,9 +3432,9 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/libssh2@1.11.1-11",
+            "bom-ref": "pkg:php-windows-deps/libssh2@1.11.1-14",
             "name": "libssh2",
-            "version": "1.11.1-11",
+            "version": "1.11.1-14",
             "purl": "pkg:generic/libssh2@1.11.1",
             "licenses": [
                 {
@@ -3435,7 +3450,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libssh2-1.11.1-11-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libssh2-1.11.1-14-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -3461,7 +3476,7 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "1.11.1-11"
+                    "value": "1.11.1-14"
                 },
                 {
                     "name": "php:upstream-version",
@@ -3493,7 +3508,7 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "libssh2-1.11.1-11"
+                    "value": "libssh2-1.11.1-14"
                 },
                 {
                     "name": "php:source-commit",
@@ -3501,7 +3516,7 @@
                 },
                 {
                     "name": "php:input-version",
-                    "value": "libssh2-1.11.1-11"
+                    "value": "libssh2-1.11.1-14"
                 },
                 {
                     "name": "php:vs",
@@ -3517,11 +3532,11 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "libssh2-1.11.1-11-vs18-x64.zip"
+                    "value": "libssh2-1.11.1-14-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libssh2-1.11.1-11-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libssh2-1.11.1-14-vs18-x64.zip"
                 }
             ],
             "cpe": "cpe:2.3:a:libssh2:libssh2:1.11.1:*:*:*:*:*:*:*",
@@ -3535,7 +3550,7 @@
                         "purl": "pkg:generic/libssh2@1.11.1"
                     }
                 ],
-                "notes": "Built from winlibs/libssh2 ref libssh2-1.11.1-11 at commit 7817741ff29d52165b0e8c157acbe4c0ec582117 with upstream identity libssh2/libssh2 tag libssh2-1.11.1.",
+                "notes": "Built from winlibs/libssh2 ref libssh2-1.11.1-14 at commit 7817741ff29d52165b0e8c157acbe4c0ec582117 with upstream identity libssh2/libssh2 tag libssh2-1.11.1.",
                 "patches": [
                     {
                         "type": "backport",
@@ -3678,10 +3693,10 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/libzstd@1.5.7",
+            "bom-ref": "pkg:php-windows-deps/libzstd@1.6.0",
             "name": "libzstd",
-            "version": "1.5.7",
-            "purl": "pkg:generic/zstd@1.5.7",
+            "version": "1.6.0",
+            "purl": "pkg:generic/zstd@1.6.0",
             "licenses": [
                 {
                     "expression": "BSD-3-Clause OR GPL-2.0-only"
@@ -3694,7 +3709,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libzstd-1.5.7-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libzstd-1.6.0-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -3702,11 +3717,11 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/facebook/zstd/tree/v1.5.7"
+                    "url": "https://github.com/facebook/zstd/tree/v1.6.0"
                 },
                 {
                     "type": "vcs",
-                    "url": "git+https://github.com/facebook/zstd.git@f8745da6ff1ad1e7bab384bd1f9d742439278e99"
+                    "url": "git+https://github.com/facebook/zstd.git@916e8e70b33317d469a41ee837e47317807815c8"
                 }
             ],
             "properties": [
@@ -3720,11 +3735,11 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "1.5.7"
+                    "value": "1.6.0"
                 },
                 {
                     "name": "php:upstream-version",
-                    "value": "1.5.7"
+                    "value": "1.6.0"
                 },
                 {
                     "name": "php:source-origin",
@@ -3740,7 +3755,7 @@
                 },
                 {
                     "name": "php:upstream-tag",
-                    "value": "v1.5.7"
+                    "value": "v1.6.0"
                 },
                 {
                     "name": "php:source-repository",
@@ -3752,15 +3767,15 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "v1.5.7"
+                    "value": "v1.6.0"
                 },
                 {
                     "name": "php:source-commit",
-                    "value": "f8745da6ff1ad1e7bab384bd1f9d742439278e99"
+                    "value": "916e8e70b33317d469a41ee837e47317807815c8"
                 },
                 {
                     "name": "php:input-version",
-                    "value": "v1.5.7"
+                    "value": "v1.6.0"
                 },
                 {
                     "name": "php:vs",
@@ -3776,20 +3791,20 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "libzstd-1.5.7-vs18-x64.zip"
+                    "value": "libzstd-1.6.0-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libzstd-1.5.7-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libzstd-1.6.0-vs18-x64.zip"
                 }
             ]
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/nghttp2@1.70.0",
+            "bom-ref": "pkg:php-windows-deps/nghttp2@1.71.0",
             "name": "nghttp2",
-            "version": "1.70.0",
-            "purl": "pkg:generic/nghttp2@1.70.0",
+            "version": "1.71.0",
+            "purl": "pkg:generic/nghttp2@1.71.0",
             "licenses": [
                 {
                     "license": {
@@ -3804,7 +3819,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/nghttp2-1.70.0-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/nghttp2-1.71.0-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -3812,11 +3827,11 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/nghttp2/nghttp2/tree/v1.70.0"
+                    "url": "https://github.com/nghttp2/nghttp2/tree/v1.71.0"
                 },
                 {
                     "type": "vcs",
-                    "url": "git+https://github.com/winlibs/nghttp2.git@50895b5f3cebeb2553a4e40a62561707a1a129e0"
+                    "url": "git+https://github.com/winlibs/nghttp2.git@eb764d2477037b11e7cc48806bcaabc0f0933be5"
                 }
             ],
             "properties": [
@@ -3830,11 +3845,11 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "1.70.0"
+                    "value": "1.71.0"
                 },
                 {
                     "name": "php:upstream-version",
-                    "value": "1.70.0"
+                    "value": "1.71.0"
                 },
                 {
                     "name": "php:source-origin",
@@ -3850,7 +3865,7 @@
                 },
                 {
                     "name": "php:upstream-tag",
-                    "value": "v1.70.0"
+                    "value": "v1.71.0"
                 },
                 {
                     "name": "php:source-repository",
@@ -3862,15 +3877,15 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "nghttp2-1.70.0"
+                    "value": "nghttp2-1.71.0"
                 },
                 {
                     "name": "php:source-commit",
-                    "value": "50895b5f3cebeb2553a4e40a62561707a1a129e0"
+                    "value": "eb764d2477037b11e7cc48806bcaabc0f0933be5"
                 },
                 {
                     "name": "php:input-version",
-                    "value": "nghttp2-1.70.0"
+                    "value": "nghttp2-1.71.0"
                 },
                 {
                     "name": "php:vs",
@@ -3886,33 +3901,33 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "nghttp2-1.70.0-vs18-x64.zip"
+                    "value": "nghttp2-1.71.0-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/nghttp2-1.70.0-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/nghttp2-1.71.0-vs18-x64.zip"
                 }
             ],
-            "cpe": "cpe:2.3:a:nghttp2:nghttp2:1.70.0:*:*:*:*:*:*:*",
+            "cpe": "cpe:2.3:a:nghttp2:nghttp2:1.71.0:*:*:*:*:*:*:*",
             "pedigree": {
                 "ancestors": [
                     {
                         "type": "library",
-                        "bom-ref": "urn:php:upstream:nghttp2:1.70.0",
+                        "bom-ref": "urn:php:upstream:nghttp2:1.71.0",
                         "name": "nghttp2",
-                        "version": "1.70.0",
-                        "purl": "pkg:generic/nghttp2@1.70.0"
+                        "version": "1.71.0",
+                        "purl": "pkg:generic/nghttp2@1.71.0"
                     }
                 ],
-                "notes": "Built from winlibs/nghttp2 ref nghttp2-1.70.0 at commit 50895b5f3cebeb2553a4e40a62561707a1a129e0 with upstream identity nghttp2/nghttp2 tag v1.70.0."
+                "notes": "Built from winlibs/nghttp2 ref nghttp2-1.71.0 at commit eb764d2477037b11e7cc48806bcaabc0f0933be5 with upstream identity nghttp2/nghttp2 tag v1.71.0."
             }
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/openssl@4.0.3",
+            "bom-ref": "pkg:php-windows-deps/openssl@4.0.4",
             "name": "openssl",
-            "version": "4.0.3",
-            "purl": "pkg:generic/openssl@4.0.3",
+            "version": "4.0.4",
+            "purl": "pkg:generic/openssl@4.0.4",
             "licenses": [
                 {
                     "license": {
@@ -3927,7 +3942,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/openssl-4.0.3-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/openssl-4.0.4-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -3935,11 +3950,11 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/openssl/openssl/tree/openssl-4.0.3"
+                    "url": "https://github.com/openssl/openssl/tree/openssl-4.0.4"
                 },
                 {
                     "type": "vcs",
-                    "url": "git+https://github.com/winlibs/openssl.git@2eff43ade5de21986e9f5f343bcd0367f2bf3120"
+                    "url": "git+https://github.com/winlibs/openssl.git@aff942f18186e3a230a399cf6f9db0aedc06d734"
                 }
             ],
             "properties": [
@@ -3953,11 +3968,11 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "4.0.3"
+                    "value": "4.0.4"
                 },
                 {
                     "name": "php:upstream-version",
-                    "value": "4.0.3"
+                    "value": "4.0.4"
                 },
                 {
                     "name": "php:source-origin",
@@ -3973,7 +3988,7 @@
                 },
                 {
                     "name": "php:upstream-tag",
-                    "value": "openssl-4.0.3"
+                    "value": "openssl-4.0.4"
                 },
                 {
                     "name": "php:source-repository",
@@ -3985,15 +4000,15 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "openssl-4.0.3"
+                    "value": "openssl-4.0.4"
                 },
                 {
                     "name": "php:source-commit",
-                    "value": "2eff43ade5de21986e9f5f343bcd0367f2bf3120"
+                    "value": "aff942f18186e3a230a399cf6f9db0aedc06d734"
                 },
                 {
                     "name": "php:input-version",
-                    "value": "openssl-4.0.3"
+                    "value": "openssl-4.0.4"
                 },
                 {
                     "name": "php:vs",
@@ -4009,32 +4024,32 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "openssl-4.0.3-vs18-x64.zip"
+                    "value": "openssl-4.0.4-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/openssl-4.0.3-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/openssl-4.0.4-vs18-x64.zip"
                 }
             ],
-            "cpe": "cpe:2.3:a:openssl:openssl:4.0.3:*:*:*:*:*:*:*",
+            "cpe": "cpe:2.3:a:openssl:openssl:4.0.4:*:*:*:*:*:*:*",
             "pedigree": {
                 "ancestors": [
                     {
                         "type": "library",
-                        "bom-ref": "urn:php:upstream:openssl:4.0.3",
+                        "bom-ref": "urn:php:upstream:openssl:4.0.4",
                         "name": "openssl",
-                        "version": "4.0.3",
-                        "purl": "pkg:generic/openssl@4.0.3"
+                        "version": "4.0.4",
+                        "purl": "pkg:generic/openssl@4.0.4"
                     }
                 ],
-                "notes": "Built from winlibs/openssl ref openssl-4.0.3 at commit 2eff43ade5de21986e9f5f343bcd0367f2bf3120 with upstream identity openssl/openssl tag openssl-4.0.3."
+                "notes": "Built from winlibs/openssl ref openssl-4.0.4 at commit aff942f18186e3a230a399cf6f9db0aedc06d734 with upstream identity openssl/openssl tag openssl-4.0.4."
             }
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/libenchant2@2.8.21-1",
+            "bom-ref": "pkg:php-windows-deps/libenchant2@2.8.21-3",
             "name": "libenchant2",
-            "version": "2.8.21-1",
+            "version": "2.8.21-3",
             "purl": "pkg:generic/enchant@2.8.21",
             "licenses": [
                 {
@@ -4050,7 +4065,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libenchant2-2.8.21-1-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libenchant2-2.8.21-3-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -4076,7 +4091,7 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "2.8.21-1"
+                    "value": "2.8.21-3"
                 },
                 {
                     "name": "php:upstream-version",
@@ -4108,7 +4123,7 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "libenchant2-2.8.21-1"
+                    "value": "libenchant2-2.8.21-3"
                 },
                 {
                     "name": "php:source-commit",
@@ -4116,7 +4131,7 @@
                 },
                 {
                     "name": "php:input-version",
-                    "value": "libenchant2-2.8.21-1"
+                    "value": "libenchant2-2.8.21-3"
                 },
                 {
                     "name": "php:vs",
@@ -4132,11 +4147,11 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "libenchant2-2.8.21-1-vs18-x64.zip"
+                    "value": "libenchant2-2.8.21-3-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libenchant2-2.8.21-1-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libenchant2-2.8.21-3-vs18-x64.zip"
                 }
             ],
             "pedigree": {
@@ -4149,7 +4164,7 @@
                         "purl": "pkg:generic/enchant@2.8.21"
                     }
                 ],
-                "notes": "Built from winlibs/enchant ref libenchant2-2.8.21-1 at commit 247f2c2ce53cdd5f7f6bf9b31552f3890229ac4b with upstream identity AbiWord/enchant tag v2.8.21."
+                "notes": "Built from winlibs/enchant ref libenchant2-2.8.21-3 at commit 247f2c2ce53cdd5f7f6bf9b31552f3890229ac4b with upstream identity AbiWord/enchant tag v2.8.21."
             }
         },
         {
@@ -4469,10 +4484,10 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/libiconv@1.19-1",
+            "bom-ref": "pkg:php-windows-deps/libiconv@1.19.1",
             "name": "libiconv",
-            "version": "1.19-1",
-            "purl": "pkg:generic/libiconv@1.19",
+            "version": "1.19.1",
+            "purl": "pkg:generic/libiconv@1.19.1",
             "licenses": [
                 {
                     "license": {
@@ -4487,7 +4502,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libiconv-1.19-1-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libiconv-1.19.1-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -4499,7 +4514,7 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "git+https://github.com/winlibs/libiconv.git@accac417318a3eef7402685a268cab8037e62ba1"
+                    "url": "git+https://github.com/winlibs/libiconv.git@b2633f4be429132608522c2d958eb47fef7b60ad"
                 }
             ],
             "properties": [
@@ -4513,11 +4528,11 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "1.19-1"
+                    "value": "1.19.1"
                 },
                 {
                     "name": "php:upstream-version",
-                    "value": "1.19"
+                    "value": "1.19.1"
                 },
                 {
                     "name": "php:source-origin",
@@ -4529,7 +4544,7 @@
                 },
                 {
                     "name": "php:upstream-tag",
-                    "value": "v1.19"
+                    "value": "v1.19.1"
                 },
                 {
                     "name": "php:source-repository",
@@ -4541,15 +4556,15 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "libiconv-1.19-1"
+                    "value": "libiconv-1.19.1"
                 },
                 {
                     "name": "php:source-commit",
-                    "value": "accac417318a3eef7402685a268cab8037e62ba1"
+                    "value": "b2633f4be429132608522c2d958eb47fef7b60ad"
                 },
                 {
                     "name": "php:input-version",
-                    "value": "libiconv-1.19-1"
+                    "value": "libiconv-1.19.1"
                 },
                 {
                     "name": "php:vs",
@@ -4565,24 +4580,24 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "libiconv-1.19-1-vs18-x64.zip"
+                    "value": "libiconv-1.19.1-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libiconv-1.19-1-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libiconv-1.19.1-vs18-x64.zip"
                 }
             ],
             "pedigree": {
                 "ancestors": [
                     {
                         "type": "library",
-                        "bom-ref": "urn:php:upstream:libiconv:1.19",
+                        "bom-ref": "urn:php:upstream:libiconv:1.19.1",
                         "name": "libiconv",
-                        "version": "1.19",
-                        "purl": "pkg:generic/libiconv@1.19"
+                        "version": "1.19.1",
+                        "purl": "pkg:generic/libiconv@1.19.1"
                     }
                 ],
-                "notes": "Built from winlibs/libiconv ref libiconv-1.19-1 at commit accac417318a3eef7402685a268cab8037e62ba1 with upstream identity https://git.savannah.gnu.org/git/libiconv.git tag v1.19."
+                "notes": "Built from winlibs/libiconv ref libiconv-1.19.1 at commit b2633f4be429132608522c2d958eb47fef7b60ad with upstream identity https://git.savannah.gnu.org/git/libiconv.git tag v1.19.1."
             }
         },
         {
@@ -4895,10 +4910,10 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/liblzma@5.8.4",
+            "bom-ref": "pkg:php-windows-deps/liblzma@5.8.5",
             "name": "liblzma",
-            "version": "5.8.4",
-            "purl": "pkg:generic/xz@5.8.4",
+            "version": "5.8.5",
+            "purl": "pkg:generic/xz@5.8.5",
             "licenses": [
                 {
                     "license": {
@@ -4913,7 +4928,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/liblzma-5.8.4-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/liblzma-5.8.5-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -4921,11 +4936,11 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/tukaani-project/xz/tree/v5.8.4"
+                    "url": "https://github.com/tukaani-project/xz/tree/v5.8.5"
                 },
                 {
                     "type": "vcs",
-                    "url": "git+https://github.com/winlibs/liblzma.git@4b9d0346008efc136ea6c407d9c23da47727fe3b"
+                    "url": "git+https://github.com/winlibs/liblzma.git@b4ef0fdc6470582a1d1b063d536d80a4189fcc90"
                 }
             ],
             "properties": [
@@ -4939,11 +4954,11 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "5.8.4"
+                    "value": "5.8.5"
                 },
                 {
                     "name": "php:upstream-version",
-                    "value": "5.8.4"
+                    "value": "5.8.5"
                 },
                 {
                     "name": "php:source-origin",
@@ -4959,7 +4974,7 @@
                 },
                 {
                     "name": "php:upstream-tag",
-                    "value": "v5.8.4"
+                    "value": "v5.8.5"
                 },
                 {
                     "name": "php:source-repository",
@@ -4971,15 +4986,15 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "liblzma-5.8.4"
+                    "value": "liblzma-5.8.5"
                 },
                 {
                     "name": "php:source-commit",
-                    "value": "4b9d0346008efc136ea6c407d9c23da47727fe3b"
+                    "value": "b4ef0fdc6470582a1d1b063d536d80a4189fcc90"
                 },
                 {
                     "name": "php:input-version",
-                    "value": "liblzma-5.8.4"
+                    "value": "liblzma-5.8.5"
                 },
                 {
                     "name": "php:vs",
@@ -4995,24 +5010,24 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "liblzma-5.8.4-vs18-x64.zip"
+                    "value": "liblzma-5.8.5-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/liblzma-5.8.4-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/liblzma-5.8.5-vs18-x64.zip"
                 }
             ],
             "pedigree": {
                 "ancestors": [
                     {
                         "type": "library",
-                        "bom-ref": "urn:php:upstream:liblzma:5.8.4",
+                        "bom-ref": "urn:php:upstream:liblzma:5.8.5",
                         "name": "liblzma",
-                        "version": "5.8.4",
-                        "purl": "pkg:generic/xz@5.8.4"
+                        "version": "5.8.5",
+                        "purl": "pkg:generic/xz@5.8.5"
                     }
                 ],
-                "notes": "Built from winlibs/liblzma ref liblzma-5.8.4 at commit 4b9d0346008efc136ea6c407d9c23da47727fe3b with upstream identity tukaani-project/xz tag v5.8.4."
+                "notes": "Built from winlibs/liblzma ref liblzma-5.8.5 at commit b4ef0fdc6470582a1d1b063d536d80a4189fcc90 with upstream identity tukaani-project/xz tag v5.8.5."
             }
         },
         {
@@ -5262,10 +5277,10 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/libpq@16.15-4",
+            "bom-ref": "pkg:php-windows-deps/libpq@16.16-1",
             "name": "libpq",
-            "version": "16.15-4",
-            "purl": "pkg:generic/postgresql@16.15",
+            "version": "16.16-1",
+            "purl": "pkg:generic/postgresql@16.16",
             "licenses": [
                 {
                     "license": {
@@ -5280,7 +5295,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libpq-16.15-4-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libpq-16.16-1-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -5288,11 +5303,11 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://github.com/postgres/postgres/tree/REL_16_15"
+                    "url": "https://github.com/postgres/postgres/tree/REL_16_16"
                 },
                 {
                     "type": "vcs",
-                    "url": "git+https://github.com/winlibs/postgresql.git@391bd98ac39a3f4dbd7d8a3621ebaf82cd94280a"
+                    "url": "git+https://github.com/winlibs/postgresql.git@2789e51fad9d974b6eca23d62e1bdd2c01dbe3e5"
                 }
             ],
             "properties": [
@@ -5306,11 +5321,11 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "16.15-4"
+                    "value": "16.16-1"
                 },
                 {
                     "name": "php:upstream-version",
-                    "value": "16.15"
+                    "value": "16.16"
                 },
                 {
                     "name": "php:source-origin",
@@ -5326,7 +5341,7 @@
                 },
                 {
                     "name": "php:upstream-tag",
-                    "value": "REL_16_15"
+                    "value": "REL_16_16"
                 },
                 {
                     "name": "php:source-repository",
@@ -5338,15 +5353,15 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "libpq-16.15-4"
+                    "value": "libpq-16.16-1"
                 },
                 {
                     "name": "php:source-commit",
-                    "value": "391bd98ac39a3f4dbd7d8a3621ebaf82cd94280a"
+                    "value": "2789e51fad9d974b6eca23d62e1bdd2c01dbe3e5"
                 },
                 {
                     "name": "php:input-version",
-                    "value": "libpq-16.15-4"
+                    "value": "libpq-16.16-1"
                 },
                 {
                     "name": "php:vs",
@@ -5362,25 +5377,25 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "libpq-16.15-4-vs18-x64.zip"
+                    "value": "libpq-16.16-1-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libpq-16.15-4-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libpq-16.16-1-vs18-x64.zip"
                 }
             ],
-            "cpe": "cpe:2.3:a:postgresql:postgresql:16.15:*:*:*:*:*:*:*",
+            "cpe": "cpe:2.3:a:postgresql:postgresql:16.16:*:*:*:*:*:*:*",
             "pedigree": {
                 "ancestors": [
                     {
                         "type": "library",
-                        "bom-ref": "urn:php:upstream:libpq:16.15",
+                        "bom-ref": "urn:php:upstream:libpq:16.16",
                         "name": "libpq",
-                        "version": "16.15",
-                        "purl": "pkg:generic/postgresql@16.15"
+                        "version": "16.16",
+                        "purl": "pkg:generic/postgresql@16.16"
                     }
                 ],
-                "notes": "Built from winlibs/postgresql ref libpq-16.15-4 at commit 391bd98ac39a3f4dbd7d8a3621ebaf82cd94280a with upstream identity postgres/postgres tag REL_16_15."
+                "notes": "Built from winlibs/postgresql ref libpq-16.16-1 at commit 2789e51fad9d974b6eca23d62e1bdd2c01dbe3e5 with upstream identity postgres/postgres tag REL_16_16."
             }
         },
         {
@@ -5503,9 +5518,9 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/libsasl@2.1.28-5",
+            "bom-ref": "pkg:php-windows-deps/libsasl@2.1.28-7",
             "name": "libsasl",
-            "version": "2.1.28-5",
+            "version": "2.1.28-7",
             "purl": "pkg:generic/cyrus-sasl@2.1.28",
             "licenses": [
                 {
@@ -5521,7 +5536,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libsasl-2.1.28-5-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libsasl-2.1.28-7-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -5547,7 +5562,7 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "2.1.28-5"
+                    "value": "2.1.28-7"
                 },
                 {
                     "name": "php:upstream-version",
@@ -5579,7 +5594,7 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "libsasl-2.1.28-5"
+                    "value": "libsasl-2.1.28-7"
                 },
                 {
                     "name": "php:source-commit",
@@ -5587,7 +5602,7 @@
                 },
                 {
                     "name": "php:input-version",
-                    "value": "libsasl-2.1.28-5"
+                    "value": "libsasl-2.1.28-7"
                 },
                 {
                     "name": "php:vs",
@@ -5603,11 +5618,11 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "libsasl-2.1.28-5-vs18-x64.zip"
+                    "value": "libsasl-2.1.28-7-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libsasl-2.1.28-5-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libsasl-2.1.28-7-vs18-x64.zip"
                 }
             ],
             "pedigree": {
@@ -5620,14 +5635,14 @@
                         "purl": "pkg:generic/cyrus-sasl@2.1.28"
                     }
                 ],
-                "notes": "Built from winlibs/cyrus-sasl ref libsasl-2.1.28-5 at commit ac2695a6049f7079983a92ec7e21a81c35997d14 with upstream identity cyrusimap/cyrus-sasl tag cyrus-sasl-2.1.28."
+                "notes": "Built from winlibs/cyrus-sasl ref libsasl-2.1.28-7 at commit ac2695a6049f7079983a92ec7e21a81c35997d14 with upstream identity cyrusimap/cyrus-sasl tag cyrus-sasl-2.1.28."
             }
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/sqlite3@3.54.1",
+            "bom-ref": "pkg:php-windows-deps/sqlite3@3.54.1-1",
             "name": "sqlite3",
-            "version": "3.54.1",
+            "version": "3.54.1-1",
             "purl": "pkg:generic/sqlite@3.54.1",
             "licenses": [
                 {
@@ -5643,7 +5658,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/sqlite3-3.54.1-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/sqlite3-3.54.1-1-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -5669,7 +5684,7 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "3.54.1"
+                    "value": "3.54.1-1"
                 },
                 {
                     "name": "php:upstream-version",
@@ -5701,7 +5716,7 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "sqlite3-3.54.1"
+                    "value": "sqlite3-3.54.1-1"
                 },
                 {
                     "name": "php:source-commit",
@@ -5709,7 +5724,7 @@
                 },
                 {
                     "name": "php:input-version",
-                    "value": "sqlite3-3.54.1"
+                    "value": "sqlite3-3.54.1-1"
                 },
                 {
                     "name": "php:vs",
@@ -5725,11 +5740,11 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "sqlite3-3.54.1-vs18-x64.zip"
+                    "value": "sqlite3-3.54.1-1-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/sqlite3-3.54.1-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/sqlite3-3.54.1-1-vs18-x64.zip"
                 }
             ],
             "cpe": "cpe:2.3:a:sqlite:sqlite:3.54.1:*:*:*:*:*:*:*",
@@ -5743,7 +5758,7 @@
                         "purl": "pkg:generic/sqlite@3.54.1"
                     }
                 ],
-                "notes": "Built from winlibs/sqlite3 ref sqlite3-3.54.1 at commit 9652784a43e2719e1ab71f3276b87e5be8a66696 with upstream identity sqlite/sqlite tag version-3.54.1."
+                "notes": "Built from winlibs/sqlite3 ref sqlite3-3.54.1-1 at commit 9652784a43e2719e1ab71f3276b87e5be8a66696 with upstream identity sqlite/sqlite tag version-3.54.1."
             }
         },
         {
@@ -5992,9 +6007,9 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/libtiff@4.7.2",
+            "bom-ref": "pkg:php-windows-deps/libtiff@4.7.2-2",
             "name": "libtiff",
-            "version": "4.7.2",
+            "version": "4.7.2-2",
             "purl": "pkg:generic/libtiff@4.7.2",
             "licenses": [
                 {
@@ -6010,7 +6025,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libtiff-4.7.2-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libtiff-4.7.2-2-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -6036,7 +6051,7 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "4.7.2"
+                    "value": "4.7.2-2"
                 },
                 {
                     "name": "php:upstream-version",
@@ -6064,7 +6079,7 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "libtiff-4.7.2"
+                    "value": "libtiff-4.7.2-2"
                 },
                 {
                     "name": "php:source-commit",
@@ -6072,7 +6087,7 @@
                 },
                 {
                     "name": "php:input-version",
-                    "value": "libtiff-4.7.2"
+                    "value": "libtiff-4.7.2-2"
                 },
                 {
                     "name": "php:vs",
@@ -6088,11 +6103,11 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "libtiff-4.7.2-vs18-x64.zip"
+                    "value": "libtiff-4.7.2-2-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libtiff-4.7.2-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libtiff-4.7.2-2-vs18-x64.zip"
                 }
             ],
             "cpe": "cpe:2.3:a:libtiff:libtiff:4.7.2:*:*:*:*:*:*:*",
@@ -6106,7 +6121,7 @@
                         "purl": "pkg:generic/libtiff@4.7.2"
                     }
                 ],
-                "notes": "Built from winlibs/libtiff ref libtiff-4.7.2 at commit d01a94be176f5f6a87f7ee1c0b32e65416aa2b4d with upstream identity https://gitlab.com/libtiff/libtiff tag v4.7.2."
+                "notes": "Built from winlibs/libtiff ref libtiff-4.7.2-2 at commit d01a94be176f5f6a87f7ee1c0b32e65416aa2b4d with upstream identity https://gitlab.com/libtiff/libtiff tag v4.7.2."
             }
         },
         {
@@ -6353,9 +6368,9 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/libxml2@2.15.4",
+            "bom-ref": "pkg:php-windows-deps/libxml2@2.15.4-1",
             "name": "libxml2",
-            "version": "2.15.4",
+            "version": "2.15.4-1",
             "purl": "pkg:generic/libxml2@2.15.4",
             "licenses": [
                 {
@@ -6371,7 +6386,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxml2-2.15.4-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxml2-2.15.4-1-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -6397,7 +6412,7 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "2.15.4"
+                    "value": "2.15.4-1"
                 },
                 {
                     "name": "php:upstream-version",
@@ -6429,7 +6444,7 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "libxml2-2.15.4"
+                    "value": "libxml2-2.15.4-1"
                 },
                 {
                     "name": "php:source-commit",
@@ -6437,7 +6452,7 @@
                 },
                 {
                     "name": "php:input-version",
-                    "value": "libxml2-2.15.4"
+                    "value": "libxml2-2.15.4-1"
                 },
                 {
                     "name": "php:vs",
@@ -6453,11 +6468,11 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "libxml2-2.15.4-vs18-x64.zip"
+                    "value": "libxml2-2.15.4-1-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxml2-2.15.4-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxml2-2.15.4-1-vs18-x64.zip"
                 }
             ],
             "cpe": "cpe:2.3:a:xmlsoft:libxml2:2.15.4:*:*:*:*:*:*:*",
@@ -6471,15 +6486,15 @@
                         "purl": "pkg:generic/libxml2@2.15.4"
                     }
                 ],
-                "notes": "Built from winlibs/libxml2 ref libxml2-2.15.4 at commit 2d78b376e52f3f14418f1df53b7fc3e3240e46e8 with upstream identity GNOME/libxml2 tag v2.15.4."
+                "notes": "Built from winlibs/libxml2 ref libxml2-2.15.4-1 at commit 2d78b376e52f3f14418f1df53b7fc3e3240e46e8 with upstream identity GNOME/libxml2 tag v2.15.4."
             }
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/libxpm@3.5.19-1",
+            "bom-ref": "pkg:php-windows-deps/libxpm@3.5.20",
             "name": "libxpm",
-            "version": "3.5.19-1",
-            "purl": "pkg:generic/libxpm@3.5.19",
+            "version": "3.5.20",
+            "purl": "pkg:generic/libxpm@3.5.20",
             "licenses": [
                 {
                     "license": {
@@ -6494,7 +6509,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxpm-3.5.19-1-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxpm-3.5.20-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -6502,11 +6517,11 @@
                 },
                 {
                     "type": "vcs",
-                    "url": "https://gitlab.freedesktop.org/xorg/lib/libxpm/-/tree/libXpm-3.5.19"
+                    "url": "https://gitlab.freedesktop.org/xorg/lib/libxpm/-/tree/libXpm-3.5.20"
                 },
                 {
                     "type": "vcs",
-                    "url": "git+https://github.com/winlibs/libxpm.git@51d6d2b642bfa4ff6e6e169eb488e4da542790b7"
+                    "url": "git+https://github.com/winlibs/libxpm.git@b761c5ab0d7fd55460845ba13d4240272d4b5c29"
                 }
             ],
             "properties": [
@@ -6520,11 +6535,11 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "3.5.19-1"
+                    "value": "3.5.20"
                 },
                 {
                     "name": "php:upstream-version",
-                    "value": "3.5.19"
+                    "value": "3.5.20"
                 },
                 {
                     "name": "php:source-origin",
@@ -6536,7 +6551,7 @@
                 },
                 {
                     "name": "php:upstream-tag",
-                    "value": "libXpm-3.5.19"
+                    "value": "libXpm-3.5.20"
                 },
                 {
                     "name": "php:source-repository",
@@ -6548,15 +6563,15 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "libxpm-3.5.19-1"
+                    "value": "libxpm-3.5.20"
                 },
                 {
                     "name": "php:source-commit",
-                    "value": "51d6d2b642bfa4ff6e6e169eb488e4da542790b7"
+                    "value": "b761c5ab0d7fd55460845ba13d4240272d4b5c29"
                 },
                 {
                     "name": "php:input-version",
-                    "value": "libxpm-3.5.19-1"
+                    "value": "libxpm-3.5.20"
                 },
                 {
                     "name": "php:vs",
@@ -6572,31 +6587,31 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "libxpm-3.5.19-1-vs18-x64.zip"
+                    "value": "libxpm-3.5.20-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxpm-3.5.19-1-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxpm-3.5.20-vs18-x64.zip"
                 }
             ],
             "pedigree": {
                 "ancestors": [
                     {
                         "type": "library",
-                        "bom-ref": "urn:php:upstream:libxpm:3.5.19",
+                        "bom-ref": "urn:php:upstream:libxpm:3.5.20",
                         "name": "libxpm",
-                        "version": "3.5.19",
-                        "purl": "pkg:generic/libxpm@3.5.19"
+                        "version": "3.5.20",
+                        "purl": "pkg:generic/libxpm@3.5.20"
                     }
                 ],
-                "notes": "Built from winlibs/libxpm ref libxpm-3.5.19-1 at commit 51d6d2b642bfa4ff6e6e169eb488e4da542790b7 with upstream identity https://gitlab.freedesktop.org/xorg/lib/libxpm tag libXpm-3.5.19."
+                "notes": "Built from winlibs/libxpm ref libxpm-3.5.20 at commit b761c5ab0d7fd55460845ba13d4240272d4b5c29 with upstream identity https://gitlab.freedesktop.org/xorg/lib/libxpm tag libXpm-3.5.20."
             }
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/libxslt@1.1.45",
+            "bom-ref": "pkg:php-windows-deps/libxslt@1.1.45-1",
             "name": "libxslt",
-            "version": "1.1.45",
+            "version": "1.1.45-1",
             "purl": "pkg:generic/libxslt@1.1.45",
             "licenses": [
                 {
@@ -6612,7 +6627,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxslt-1.1.45-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxslt-1.1.45-1-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -6638,7 +6653,7 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "1.1.45"
+                    "value": "1.1.45-1"
                 },
                 {
                     "name": "php:upstream-version",
@@ -6670,7 +6685,7 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "libxslt-1.1.45"
+                    "value": "libxslt-1.1.45-1"
                 },
                 {
                     "name": "php:source-commit",
@@ -6678,7 +6693,7 @@
                 },
                 {
                     "name": "php:input-version",
-                    "value": "libxslt-1.1.45"
+                    "value": "libxslt-1.1.45-1"
                 },
                 {
                     "name": "php:vs",
@@ -6694,11 +6709,11 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "libxslt-1.1.45-vs18-x64.zip"
+                    "value": "libxslt-1.1.45-1-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxslt-1.1.45-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libxslt-1.1.45-1-vs18-x64.zip"
                 }
             ],
             "cpe": "cpe:2.3:a:xmlsoft:libxslt:1.1.45:*:*:*:*:*:*:*",
@@ -6712,14 +6727,14 @@
                         "purl": "pkg:generic/libxslt@1.1.45"
                     }
                 ],
-                "notes": "Built from winlibs/libxslt ref libxslt-1.1.45 at commit c0076eaa6e0d1f99e01107e8db225a308eb1e543 with upstream identity GNOME/libxslt tag v1.1.45."
+                "notes": "Built from winlibs/libxslt ref libxslt-1.1.45-1 at commit c0076eaa6e0d1f99e01107e8db225a308eb1e543 with upstream identity GNOME/libxslt tag v1.1.45."
             }
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/libzip@1.12.1",
+            "bom-ref": "pkg:php-windows-deps/libzip@1.12.1-2",
             "name": "libzip",
-            "version": "1.12.1",
+            "version": "1.12.1-2",
             "purl": "pkg:generic/libzip@1.12.1",
             "licenses": [
                 {
@@ -6735,7 +6750,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libzip-1.12.1-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libzip-1.12.1-2-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -6761,7 +6776,7 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "1.12.1"
+                    "value": "1.12.1-2"
                 },
                 {
                     "name": "php:upstream-version",
@@ -6793,7 +6808,7 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "libzip-1.12.1"
+                    "value": "libzip-1.12.1-2"
                 },
                 {
                     "name": "php:source-commit",
@@ -6801,7 +6816,7 @@
                 },
                 {
                     "name": "php:input-version",
-                    "value": "libzip-1.12.1"
+                    "value": "libzip-1.12.1-2"
                 },
                 {
                     "name": "php:vs",
@@ -6817,11 +6832,11 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "libzip-1.12.1-vs18-x64.zip"
+                    "value": "libzip-1.12.1-2-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libzip-1.12.1-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/libzip-1.12.1-2-vs18-x64.zip"
                 }
             ],
             "pedigree": {
@@ -6834,7 +6849,7 @@
                         "purl": "pkg:generic/libzip@1.12.1"
                     }
                 ],
-                "notes": "Built from winlibs/libzip ref libzip-1.12.1 at commit 5cccb1bd6a8dc1349e2bddceab771acc4ae635dd with upstream identity nih-at/libzip tag v1.12.1."
+                "notes": "Built from winlibs/libzip ref libzip-1.12.1-2 at commit 5cccb1bd6a8dc1349e2bddceab771acc4ae635dd with upstream identity nih-at/libzip tag v1.12.1."
             }
         },
         {
@@ -6961,9 +6976,9 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/net-snmp@5.9.5.2-2",
+            "bom-ref": "pkg:php-windows-deps/net-snmp@5.9.5.2-3",
             "name": "net-snmp",
-            "version": "5.9.5.2-2",
+            "version": "5.9.5.2-3",
             "purl": "pkg:generic/net-snmp@5.9.5.2",
             "licenses": [
                 {
@@ -6979,7 +6994,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/net-snmp-5.9.5.2-2-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/net-snmp-5.9.5.2-3-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -7005,7 +7020,7 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "5.9.5.2-2"
+                    "value": "5.9.5.2-3"
                 },
                 {
                     "name": "php:upstream-version",
@@ -7037,7 +7052,7 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "net-snmp-5.9.5.2-2"
+                    "value": "net-snmp-5.9.5.2-3"
                 },
                 {
                     "name": "php:source-commit",
@@ -7045,7 +7060,7 @@
                 },
                 {
                     "name": "php:input-version",
-                    "value": "net-snmp-5.9.5.2-2"
+                    "value": "net-snmp-5.9.5.2-3"
                 },
                 {
                     "name": "php:vs",
@@ -7061,11 +7076,11 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "net-snmp-5.9.5.2-2-vs18-x64.zip"
+                    "value": "net-snmp-5.9.5.2-3-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/net-snmp-5.9.5.2-2-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/net-snmp-5.9.5.2-3-vs18-x64.zip"
                 }
             ],
             "cpe": "cpe:2.3:a:net-snmp:net-snmp:5.9.5.2:*:*:*:*:*:*:*",
@@ -7079,7 +7094,7 @@
                         "purl": "pkg:generic/net-snmp@5.9.5.2"
                     }
                 ],
-                "notes": "Built from winlibs/net-snmp ref net-snmp-5.9.5.2-2 at commit b11c4fc82d71bff9f03466c5a5a622b408ea6b04 with upstream identity net-snmp/net-snmp tag v5.9.5.2. libsnmp: Call .f_setup_session() later. libsnmp: Fix OpenSSL 4 build.",
+                "notes": "Built from winlibs/net-snmp ref net-snmp-5.9.5.2-3 at commit b11c4fc82d71bff9f03466c5a5a622b408ea6b04 with upstream identity net-snmp/net-snmp tag v5.9.5.2. libsnmp: Call .f_setup_session() later. libsnmp: Fix OpenSSL 4 build.",
                 "patches": [
                     {
                         "type": "backport",
@@ -7098,9 +7113,9 @@
         },
         {
             "type": "library",
-            "bom-ref": "pkg:php-windows-deps/openldap@2.7.2-1",
+            "bom-ref": "pkg:php-windows-deps/openldap@2.7.2-3",
             "name": "openldap",
-            "version": "2.7.2-1",
+            "version": "2.7.2-3",
             "purl": "pkg:generic/openldap@2.7.2",
             "licenses": [
                 {
@@ -7116,7 +7131,7 @@
             "externalReferences": [
                 {
                     "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/openldap-2.7.2-1-vs18-x64.zip"
+                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/openldap-2.7.2-3-vs18-x64.zip"
                 },
                 {
                     "type": "website",
@@ -7142,7 +7157,7 @@
                 },
                 {
                     "name": "php:version",
-                    "value": "2.7.2-1"
+                    "value": "2.7.2-3"
                 },
                 {
                     "name": "php:upstream-version",
@@ -7174,7 +7189,7 @@
                 },
                 {
                     "name": "php:source-ref",
-                    "value": "openldap-2.7.2-1"
+                    "value": "openldap-2.7.2-3"
                 },
                 {
                     "name": "php:source-commit",
@@ -7182,7 +7197,7 @@
                 },
                 {
                     "name": "php:input-version",
-                    "value": "openldap-2.7.2-1"
+                    "value": "openldap-2.7.2-3"
                 },
                 {
                     "name": "php:vs",
@@ -7198,11 +7213,11 @@
                 },
                 {
                     "name": "php:package-file-name",
-                    "value": "openldap-2.7.2-1-vs18-x64.zip"
+                    "value": "openldap-2.7.2-3-vs18-x64.zip"
                 },
                 {
                     "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/openldap-2.7.2-1-vs18-x64.zip"
+                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/openldap-2.7.2-3-vs18-x64.zip"
                 }
             ],
             "cpe": "cpe:2.3:a:openldap:openldap:2.7.2:*:*:*:*:*:*:*",
@@ -7216,7 +7231,7 @@
                         "purl": "pkg:generic/openldap@2.7.2"
                     }
                 ],
-                "notes": "Built from winlibs/openldap ref openldap-2.7.2-1 at commit 8aedbc7d067fa0096395d540f396ac75cc032846 with upstream identity openldap/openldap tag OPENLDAP_REL_ENG_2_7_2."
+                "notes": "Built from winlibs/openldap ref openldap-2.7.2-3 at commit 8aedbc7d067fa0096395d540f396ac75cc032846 with upstream identity openldap/openldap tag OPENLDAP_REL_ENG_2_7_2."
             }
         },
         {
@@ -7288,129 +7303,6 @@
                     "value": "9f835b523f1af617ca54e06863a1924c23f6e56a"
                 }
             ]
-        },
-        {
-            "type": "library",
-            "bom-ref": "pkg:php-windows-deps/sqlite3@3.54.1-1",
-            "name": "sqlite3",
-            "version": "3.54.1-1",
-            "purl": "pkg:generic/sqlite@3.54.1",
-            "licenses": [
-                {
-                    "license": {
-                        "id": "blessing"
-                    }
-                }
-            ],
-            "copyright": "NONE",
-            "supplier": {
-                "name": "Winlibs"
-            },
-            "externalReferences": [
-                {
-                    "type": "distribution",
-                    "url": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/sqlite3-3.54.1-1-vs18-x64.zip"
-                },
-                {
-                    "type": "website",
-                    "url": "https://github.com/sqlite/sqlite"
-                },
-                {
-                    "type": "vcs",
-                    "url": "https://github.com/sqlite/sqlite/tree/version-3.54.1"
-                },
-                {
-                    "type": "vcs",
-                    "url": "git+https://github.com/winlibs/sqlite3.git@9652784a43e2719e1ab71f3276b87e5be8a66696"
-                }
-            ],
-            "properties": [
-                {
-                    "name": "php:library",
-                    "value": "sqlite3"
-                },
-                {
-                    "name": "php:component",
-                    "value": "sqlite3"
-                },
-                {
-                    "name": "php:version",
-                    "value": "3.54.1-1"
-                },
-                {
-                    "name": "php:upstream-version",
-                    "value": "3.54.1"
-                },
-                {
-                    "name": "php:source-origin",
-                    "value": "winlibs-fork"
-                },
-                {
-                    "name": "php:upstream-repository",
-                    "value": "sqlite/sqlite"
-                },
-                {
-                    "name": "php:upstream-url",
-                    "value": "https://github.com/sqlite/sqlite"
-                },
-                {
-                    "name": "php:upstream-tag",
-                    "value": "version-3.54.1"
-                },
-                {
-                    "name": "php:source-repository",
-                    "value": "winlibs/sqlite3"
-                },
-                {
-                    "name": "php:source-url",
-                    "value": "https://github.com/winlibs/sqlite3"
-                },
-                {
-                    "name": "php:source-ref",
-                    "value": "sqlite3-3.54.1-1"
-                },
-                {
-                    "name": "php:source-commit",
-                    "value": "9652784a43e2719e1ab71f3276b87e5be8a66696"
-                },
-                {
-                    "name": "php:input-version",
-                    "value": "sqlite3-3.54.1-1"
-                },
-                {
-                    "name": "php:vs",
-                    "value": "vs18"
-                },
-                {
-                    "name": "php:arch",
-                    "value": "x64"
-                },
-                {
-                    "name": "php:php-version",
-                    "value": "8.6"
-                },
-                {
-                    "name": "php:package-file-name",
-                    "value": "sqlite3-3.54.1-1-vs18-x64.zip"
-                },
-                {
-                    "name": "php:download-location",
-                    "value": "https://downloads.php.net/~windows/php-sdk/deps/vs18/x64/sqlite3-3.54.1-1-vs18-x64.zip"
-                }
-            ],
-            "cpe": "cpe:2.3:a:sqlite:sqlite:3.54.1:*:*:*:*:*:*:*",
-            "pedigree": {
-                "ancestors": [
-                    {
-                        "type": "library",
-                        "bom-ref": "urn:php:upstream:sqlite3:3.54.1",
-                        "name": "sqlite3",
-                        "version": "3.54.1",
-                        "purl": "pkg:generic/sqlite@3.54.1"
-                    }
-                ],
-                "notes": "Built from winlibs/sqlite3 ref sqlite3-3.54.1-1 at commit 9652784a43e2719e1ab71f3276b87e5be8a66696 with upstream identity sqlite/sqlite tag version-3.54.1."
-            }
         },
         {
             "type": "library",
@@ -7553,27 +7445,27 @@
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/apr-util-x64-windows@27bd300ada13908a6e8614ef395aaf4630919092c7a23c7d27b6cf48f78be019",
+            "ref": "pkg:generic/apr-util-x64-windows@c5ce4f87e65f4854f799d76218788f31bfbc1e568dd546c10c353fcf7b53cc4b",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/apr-x64-windows@c302e0187d625221cc8a5992de88668950033fbeea55ca2fcfbe3ce805169b8f",
+            "ref": "pkg:generic/apr-x64-windows@46f592d411e0aa5cd83ba8d950149d27ec75b1d45c2971630e4522ab4fa939e6",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/brotli-x64-windows@d343860b75fc6f2859127c8727ecdf12427642fc76331f5c3d5bfedca1a5c720",
+            "ref": "pkg:generic/brotli-x64-windows@759af68f84e73a693c473442b900708efad10be127c4412679740b1c6e5be12e",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/curl-curl@curl-8_22_0",
+            "ref": "pkg:generic/curl-curl@curl-8_23_0",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/curl-x64-windows@48e8c970086175398852619d8dbefb959d27c60f839ca390208c903c4f4df6da",
+            "ref": "pkg:generic/curl-x64-windows@451a68bcad9f7a4c63d4b0a584fd6b86fa61699d20763ccbb14f457c7936a315",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/expat-x64-windows@8be17fe04ec5e9cd8ab111637a0ffd0b4b63c9ee689510908896b6e158fe0d72",
+            "ref": "pkg:generic/expat-x64-windows@8de95fb6fc6cdb9c17f70434942a68b7b7350c26309c2c499f228f1aaca7d3f6",
             "dependsOn": []
         },
         {
@@ -7581,11 +7473,11 @@
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/jansson-x64-windows@feeb432bcd35d8f8b868522ba47610e82f409914ad91d45772e2f5cfe7940a8e",
+            "ref": "pkg:generic/jansson-x64-windows@f1560256f5d23a59ac71528a32d4b20d280e4acaa7010ec629916c989c7a02b1",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/libexpat-libexpat@R_2_8_5",
+            "ref": "pkg:generic/libexpat-libexpat@R_2_10_0",
             "dependsOn": []
         },
         {
@@ -7593,51 +7485,55 @@
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/lua-x64-windows@201820b9aa999ca304e0faf7a62715bdce11410a13c8a6c90a5f9ef5258d8b71",
+            "ref": "pkg:generic/lua-x64-windows@8404b323c6f2d600be034e985ad5ea600b942fbd5775b802de82a178731c1b39",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/nghttp2-nghttp2@1.70.0",
+            "ref": "pkg:generic/madler-zlib@1.4",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/nghttp2-x64-windows@a8b11b45715da773fbc25cfdd71d60b67424a2e43bc8757c3471adc8bf526779",
+            "ref": "pkg:generic/nghttp2-nghttp2@1.71.0",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/openssl-openssl@3.6.4",
+            "ref": "pkg:generic/nghttp2-x64-windows@c0f282714c619b125722a0ddb997fbbac1babab4466349e449003fd0dafc2b80",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/openssl-x64-windows@1e74d8e64e0a3e32f31c5ab4737c1201888967c860b718a3f6655278961437b3",
+            "ref": "pkg:generic/openssl-openssl@3.6.5",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/pcre2-x64-windows@c85aef5ab7ab7d469ceb08dfcba24eed854172bd1bb2dd3c2eea6f9612b588b2",
+            "ref": "pkg:generic/openssl-x64-windows@fd42e453c275814e53bbde182a6ef16a98a2f0833aec9ffa3df24f0371e0c552",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/PCRE2Project-pcre2@10.47",
+            "ref": "pkg:generic/pcre2-pcre2-10.49-sljit-gitlink.json@10.49",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/winlibs-zlib@cf7eb981cf4fce56a88608c68fd3f255a2c452c9",
+            "ref": "pkg:generic/pcre2-x64-windows@eb955e3d2f0a45d2b47d1cd4fedd249419f0a059cf952f084c4052601e663447",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/zherczeg-sljit@45f910b78c6605ebf5b53d3ec7cb00f2312fe417",
+            "ref": "pkg:generic/PCRE2Project-pcre2@10.49",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/zlib-x64-windows-static-md@01c77d9b06f3f43d6ab4cb6136af76195553e79ce55cd0700fb91991a7e9b099",
+            "ref": "pkg:generic/zherczeg-sljit@de0259c7aaf36aa40cba8014f3fad3edde9307f9",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/zlib-x64-windows@59bb28228a0cd62e622c4980d1b1777da34d736effb1d675d456ae02bcc5f5b1",
+            "ref": "pkg:generic/zlib-x64-windows-static-md@dfca6fb38e5b9f0815bf96216d69a145d8f135308ade13097f7f6e38c0929dc6",
             "dependsOn": []
         },
         {
-            "ref": "pkg:php-windows-deps/apache@2.4.71",
+            "ref": "pkg:generic/zlib-x64-windows@2883cd7a55eef3ebca5fbf0149b86cd08556ece92a837c079d56cfc22fb691ee",
+            "dependsOn": []
+        },
+        {
+            "ref": "pkg:php-windows-deps/apache@2.4.71-1",
             "dependsOn": [
                 "pkg:php-windows-deps/apr-iconv@1.2.2"
             ]
@@ -7655,15 +7551,15 @@
             "dependsOn": []
         },
         {
-            "ref": "pkg:vcpkg/brotli@1.2.1?triplet=x64-windows",
+            "ref": "pkg:vcpkg/brotli@1.2.1?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fbrotli",
             "dependsOn": []
         },
         {
-            "ref": "pkg:vcpkg/curl@8.22.0?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fcurl",
+            "ref": "pkg:vcpkg/curl@8.23.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fcurl",
             "dependsOn": []
         },
         {
-            "ref": "pkg:vcpkg/expat@2.8.5?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fexpat",
+            "ref": "pkg:vcpkg/expat@2.10.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fexpat",
             "dependsOn": []
         },
         {
@@ -7675,23 +7571,23 @@
             "dependsOn": []
         },
         {
-            "ref": "pkg:vcpkg/nghttp2@1.70.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fnghttp2",
+            "ref": "pkg:vcpkg/nghttp2@1.71.0?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fnghttp2",
             "dependsOn": []
         },
         {
-            "ref": "pkg:vcpkg/openssl@3.6.4?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fopenssl",
+            "ref": "pkg:vcpkg/openssl@3.6.5?port_version=2&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fopenssl",
             "dependsOn": []
         },
         {
-            "ref": "pkg:vcpkg/pcre2@10.47?port_version=1&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fpcre2",
+            "ref": "pkg:vcpkg/pcre2@10.49?port_version=2&triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fpcre2",
             "dependsOn": []
         },
         {
-            "ref": "pkg:vcpkg/zlib@1.4?triplet=x64-windows",
+            "ref": "pkg:vcpkg/zlib@1.4?triplet=x64-windows-static-md&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fzlib",
             "dependsOn": []
         },
         {
-            "ref": "pkg:vcpkg/zlib@1.4?triplet=x64-windows-static-md",
+            "ref": "pkg:vcpkg/zlib@1.4?triplet=x64-windows&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fzlib",
             "dependsOn": []
         },
         {
@@ -7707,15 +7603,15 @@
             "dependsOn": []
         },
         {
-            "ref": "pkg:php-windows-deps/glib@2.90.1",
+            "ref": "pkg:php-windows-deps/glib@2.90.2-1",
             "dependsOn": [
-                "pkg:php-windows-deps/libffi@3.8.0-1",
+                "pkg:php-windows-deps/libffi@3.8.3",
                 "pkg:php-windows-deps/libintl@1.0",
                 "pkg:php-windows-deps/zlib@1.4"
             ]
         },
         {
-            "ref": "pkg:php-windows-deps/libffi@3.8.0-1",
+            "ref": "pkg:php-windows-deps/libffi@3.8.3",
             "dependsOn": []
         },
         {
@@ -7745,39 +7641,39 @@
             "dependsOn": []
         },
         {
-            "ref": "pkg:php-windows-deps/libcurl@8.23.0-2",
+            "ref": "pkg:php-windows-deps/libcurl@8.24.0-2",
             "dependsOn": [
                 "pkg:php-windows-deps/brotli@1.2.1",
-                "pkg:php-windows-deps/libssh2@1.11.1-11",
-                "pkg:php-windows-deps/libzstd@1.5.7",
-                "pkg:php-windows-deps/nghttp2@1.70.0",
-                "pkg:php-windows-deps/openssl@4.0.3",
+                "pkg:php-windows-deps/libssh2@1.11.1-14",
+                "pkg:php-windows-deps/libzstd@1.6.0",
+                "pkg:php-windows-deps/nghttp2@1.71.0",
+                "pkg:php-windows-deps/openssl@4.0.4",
                 "pkg:php-windows-deps/zlib@1.4"
             ]
         },
         {
-            "ref": "pkg:php-windows-deps/libssh2@1.11.1-11",
+            "ref": "pkg:php-windows-deps/libssh2@1.11.1-14",
             "dependsOn": [
-                "pkg:php-windows-deps/openssl@4.0.3",
+                "pkg:php-windows-deps/openssl@4.0.4",
                 "pkg:php-windows-deps/zlib@1.4"
             ]
         },
         {
-            "ref": "pkg:php-windows-deps/libzstd@1.5.7",
+            "ref": "pkg:php-windows-deps/libzstd@1.6.0",
             "dependsOn": []
         },
         {
-            "ref": "pkg:php-windows-deps/nghttp2@1.70.0",
+            "ref": "pkg:php-windows-deps/nghttp2@1.71.0",
             "dependsOn": []
         },
         {
-            "ref": "pkg:php-windows-deps/openssl@4.0.3",
+            "ref": "pkg:php-windows-deps/openssl@4.0.4",
             "dependsOn": []
         },
         {
-            "ref": "pkg:php-windows-deps/libenchant2@2.8.21-1",
+            "ref": "pkg:php-windows-deps/libenchant2@2.8.21-3",
             "dependsOn": [
-                "pkg:php-windows-deps/glib@2.90.1"
+                "pkg:php-windows-deps/glib@2.90.2-1"
             ]
         },
         {
@@ -7801,7 +7697,7 @@
             "dependsOn": []
         },
         {
-            "ref": "pkg:php-windows-deps/libiconv@1.19-1",
+            "ref": "pkg:php-windows-deps/libiconv@1.19.1",
             "dependsOn": []
         },
         {
@@ -7820,7 +7716,7 @@
             "dependsOn": []
         },
         {
-            "ref": "pkg:php-windows-deps/liblzma@5.8.4",
+            "ref": "pkg:php-windows-deps/liblzma@5.8.5",
             "dependsOn": []
         },
         {
@@ -7834,9 +7730,9 @@
             ]
         },
         {
-            "ref": "pkg:php-windows-deps/libpq@16.15-4",
+            "ref": "pkg:php-windows-deps/libpq@16.16-1",
             "dependsOn": [
-                "pkg:php-windows-deps/openssl@4.0.3"
+                "pkg:php-windows-deps/openssl@4.0.4"
             ]
         },
         {
@@ -7844,15 +7740,15 @@
             "dependsOn": []
         },
         {
-            "ref": "pkg:php-windows-deps/libsasl@2.1.28-5",
+            "ref": "pkg:php-windows-deps/libsasl@2.1.28-7",
             "dependsOn": [
                 "pkg:php-windows-deps/liblmdb@0.9.35",
-                "pkg:php-windows-deps/openssl@4.0.3",
-                "pkg:php-windows-deps/sqlite3@3.54.1"
+                "pkg:php-windows-deps/openssl@4.0.4",
+                "pkg:php-windows-deps/sqlite3@3.54.1-1"
             ]
         },
         {
-            "ref": "pkg:php-windows-deps/sqlite3@3.54.1",
+            "ref": "pkg:php-windows-deps/sqlite3@3.54.1-1",
             "dependsOn": []
         },
         {
@@ -7864,12 +7760,12 @@
             "dependsOn": []
         },
         {
-            "ref": "pkg:php-windows-deps/libtiff@4.7.2",
+            "ref": "pkg:php-windows-deps/libtiff@4.7.2-2",
             "dependsOn": [
                 "pkg:php-windows-deps/libjpeg-turbo@3.2.1",
-                "pkg:php-windows-deps/liblzma@5.8.4",
+                "pkg:php-windows-deps/liblzma@5.8.5",
                 "pkg:php-windows-deps/libwebp@1.6.0",
-                "pkg:php-windows-deps/libzstd@1.5.7",
+                "pkg:php-windows-deps/libzstd@1.6.0",
                 "pkg:php-windows-deps/zlib@1.4"
             ]
         },
@@ -7884,28 +7780,28 @@
             ]
         },
         {
-            "ref": "pkg:php-windows-deps/libxml2@2.15.4",
+            "ref": "pkg:php-windows-deps/libxml2@2.15.4-1",
             "dependsOn": [
-                "pkg:php-windows-deps/libiconv@1.19-1"
+                "pkg:php-windows-deps/libiconv@1.19.1"
             ]
         },
         {
-            "ref": "pkg:php-windows-deps/libxpm@3.5.19-1",
+            "ref": "pkg:php-windows-deps/libxpm@3.5.20",
             "dependsOn": []
         },
         {
-            "ref": "pkg:php-windows-deps/libxslt@1.1.45",
+            "ref": "pkg:php-windows-deps/libxslt@1.1.45-1",
             "dependsOn": [
-                "pkg:php-windows-deps/libiconv@1.19-1",
-                "pkg:php-windows-deps/libxml2@2.15.4"
+                "pkg:php-windows-deps/libiconv@1.19.1",
+                "pkg:php-windows-deps/libxml2@2.15.4-1"
             ]
         },
         {
-            "ref": "pkg:php-windows-deps/libzip@1.12.1",
+            "ref": "pkg:php-windows-deps/libzip@1.12.1-2",
             "dependsOn": [
                 "pkg:php-windows-deps/libbzip2@1.0.8-1",
-                "pkg:php-windows-deps/liblzma@5.8.4",
-                "pkg:php-windows-deps/libzstd@1.5.7",
+                "pkg:php-windows-deps/liblzma@5.8.5",
+                "pkg:php-windows-deps/libzstd@1.6.0",
                 "pkg:php-windows-deps/zlib@1.4"
             ]
         },
@@ -7914,16 +7810,16 @@
             "dependsOn": []
         },
         {
-            "ref": "pkg:php-windows-deps/net-snmp@5.9.5.2-2",
+            "ref": "pkg:php-windows-deps/net-snmp@5.9.5.2-3",
             "dependsOn": [
-                "pkg:php-windows-deps/openssl@4.0.3"
+                "pkg:php-windows-deps/openssl@4.0.4"
             ]
         },
         {
-            "ref": "pkg:php-windows-deps/openldap@2.7.2-1",
+            "ref": "pkg:php-windows-deps/openldap@2.7.2-3",
             "dependsOn": [
-                "pkg:php-windows-deps/libsasl@2.1.28-5",
-                "pkg:php-windows-deps/openssl@4.0.3",
+                "pkg:php-windows-deps/libsasl@2.1.28-7",
+                "pkg:php-windows-deps/openssl@4.0.4",
                 "pkg:php-windows-deps/rxspencer@3.9.0"
             ]
         },
@@ -7932,15 +7828,11 @@
             "dependsOn": []
         },
         {
-            "ref": "pkg:php-windows-deps/sqlite3@3.54.1-1",
-            "dependsOn": []
-        },
-        {
             "ref": "pkg:php-windows-deps/wineditline@2.208",
             "dependsOn": []
         },
         {
-            "ref": "pkg:generic/php@8.6.0",
+            "ref": "pkg:generic/php@8.6.1",
             "dependsOn": [
                 "pkg:generic/berkeley-uuencode",
                 "pkg:generic/boost-context-assembly",
@@ -7966,45 +7858,45 @@
                 "pkg:generic/xkcp-sha3",
                 "pkg:generic/xxhash@0.8.2",
                 "pkg:php-windows-deps/ICU@77.1-1",
-                "pkg:php-windows-deps/apache@2.4.71",
+                "pkg:php-windows-deps/apache@2.4.71-1",
                 "pkg:php-windows-deps/brotli@1.2.1",
                 "pkg:php-windows-deps/fbclient@4.0.7",
                 "pkg:php-windows-deps/freetype@2.15.0",
-                "pkg:php-windows-deps/glib@2.90.1",
+                "pkg:php-windows-deps/glib@2.90.2-1",
                 "pkg:php-windows-deps/libargon2@20190702",
                 "pkg:php-windows-deps/libavif@1.4.2",
                 "pkg:php-windows-deps/libbzip2@1.0.8-1",
-                "pkg:php-windows-deps/libcurl@8.23.0-2",
-                "pkg:php-windows-deps/libenchant2@2.8.21-1",
-                "pkg:php-windows-deps/libffi@3.8.0-1",
+                "pkg:php-windows-deps/libcurl@8.24.0-2",
+                "pkg:php-windows-deps/libenchant2@2.8.21-3",
+                "pkg:php-windows-deps/libffi@3.8.3",
                 "pkg:php-windows-deps/libheif@1.23.7",
-                "pkg:php-windows-deps/libiconv@1.19-1",
+                "pkg:php-windows-deps/libiconv@1.19.1",
                 "pkg:php-windows-deps/libintl@1.0",
                 "pkg:php-windows-deps/libjpeg-turbo@3.2.1",
                 "pkg:php-windows-deps/libjxl@0.13.0",
                 "pkg:php-windows-deps/liblmdb@0.9.35",
-                "pkg:php-windows-deps/liblzma@5.8.4",
+                "pkg:php-windows-deps/liblzma@5.8.5",
                 "pkg:php-windows-deps/libonig@6.9.10",
                 "pkg:php-windows-deps/libpng@1.6.59",
-                "pkg:php-windows-deps/libpq@16.15-4",
+                "pkg:php-windows-deps/libpq@16.16-1",
                 "pkg:php-windows-deps/libqdbm@1.8.78",
-                "pkg:php-windows-deps/libsasl@2.1.28-5",
+                "pkg:php-windows-deps/libsasl@2.1.28-7",
                 "pkg:php-windows-deps/libsodium@1.0.22",
-                "pkg:php-windows-deps/libssh2@1.11.1-11",
+                "pkg:php-windows-deps/libssh2@1.11.1-14",
                 "pkg:php-windows-deps/libtidy@5.8.0",
-                "pkg:php-windows-deps/libtiff@4.7.2",
+                "pkg:php-windows-deps/libtiff@4.7.2-2",
                 "pkg:php-windows-deps/libultrahdr@1.5.1",
                 "pkg:php-windows-deps/libwebp@1.6.0",
-                "pkg:php-windows-deps/libxml2@2.15.4",
-                "pkg:php-windows-deps/libxpm@3.5.19-1",
-                "pkg:php-windows-deps/libxslt@1.1.45",
-                "pkg:php-windows-deps/libzip@1.12.1",
-                "pkg:php-windows-deps/libzstd@1.5.7",
+                "pkg:php-windows-deps/libxml2@2.15.4-1",
+                "pkg:php-windows-deps/libxpm@3.5.20",
+                "pkg:php-windows-deps/libxslt@1.1.45-1",
+                "pkg:php-windows-deps/libzip@1.12.1-2",
+                "pkg:php-windows-deps/libzstd@1.6.0",
                 "pkg:php-windows-deps/mpir@3.0.0-3",
-                "pkg:php-windows-deps/net-snmp@5.9.5.2-2",
-                "pkg:php-windows-deps/nghttp2@1.70.0",
-                "pkg:php-windows-deps/openldap@2.7.2-1",
-                "pkg:php-windows-deps/openssl@4.0.3",
+                "pkg:php-windows-deps/net-snmp@5.9.5.2-3",
+                "pkg:php-windows-deps/nghttp2@1.71.0",
+                "pkg:php-windows-deps/openldap@2.7.2-3",
+                "pkg:php-windows-deps/openssl@4.0.4",
                 "pkg:php-windows-deps/sqlite3@3.54.1-1",
                 "pkg:php-windows-deps/wineditline@2.208",
                 "pkg:php-windows-deps/zlib@1.4"
@@ -8020,7 +7912,7 @@
             },
             "affects": [
                 {
-                    "ref": "pkg:php-windows-deps/apache@2.4.71"
+                    "ref": "pkg:php-windows-deps/apache@2.4.71-1"
                 }
             ],
             "analysis": {
@@ -8037,7 +7929,7 @@
             },
             "affects": [
                 {
-                    "ref": "pkg:php-windows-deps/apache@2.4.71"
+                    "ref": "pkg:php-windows-deps/apache@2.4.71-1"
                 }
             ],
             "analysis": {
@@ -8054,7 +7946,7 @@
             },
             "affects": [
                 {
-                    "ref": "pkg:php-windows-deps/apache@2.4.71"
+                    "ref": "pkg:php-windows-deps/apache@2.4.71-1"
                 }
             ],
             "analysis": {
@@ -8071,7 +7963,7 @@
             },
             "affects": [
                 {
-                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-11"
+                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-14"
                 }
             ],
             "analysis": {
@@ -8090,7 +7982,7 @@
             },
             "affects": [
                 {
-                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-11"
+                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-14"
                 }
             ],
             "analysis": {
@@ -8109,7 +8001,7 @@
             },
             "affects": [
                 {
-                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-11"
+                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-14"
                 }
             ],
             "analysis": {
@@ -8128,7 +8020,7 @@
             },
             "affects": [
                 {
-                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-11"
+                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-14"
                 }
             ],
             "analysis": {
@@ -8147,7 +8039,7 @@
             },
             "affects": [
                 {
-                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-11"
+                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-14"
                 }
             ],
             "analysis": {
@@ -8166,7 +8058,7 @@
             },
             "affects": [
                 {
-                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-11"
+                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-14"
                 }
             ],
             "analysis": {
@@ -8185,7 +8077,7 @@
             },
             "affects": [
                 {
-                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-11"
+                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-14"
                 }
             ],
             "analysis": {
@@ -8204,7 +8096,7 @@
             },
             "affects": [
                 {
-                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-11"
+                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-14"
                 }
             ],
             "analysis": {
@@ -8223,7 +8115,7 @@
             },
             "affects": [
                 {
-                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-11"
+                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-14"
                 }
             ],
             "analysis": {
@@ -8242,7 +8134,7 @@
             },
             "affects": [
                 {
-                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-11"
+                    "ref": "pkg:php-windows-deps/libssh2@1.11.1-14"
                 }
             ],
             "analysis": {
@@ -8261,166 +8153,13 @@
             },
             "affects": [
                 {
-                    "ref": "pkg:php-windows-deps/libpq@16.15-4"
+                    "ref": "pkg:php-windows-deps/libpq@16.16-1"
                 }
             ],
             "analysis": {
                 "state": "not_affected",
                 "justification": "code_not_present",
                 "detail": "This CVE affects Debian and Ubuntu postgresql-common cluster scripts, which are not included in the Windows libpq artifact."
-            }
-        },
-        {
-            "id": "CVE-2023-52356",
-            "source": {
-                "name": "NVD",
-                "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-52356"
-            },
-            "affects": [
-                {
-                    "ref": "pkg:php-windows-deps/libtiff@4.7.2"
-                }
-            ],
-            "analysis": {
-                "state": "not_affected",
-                "justification": "code_not_present",
-                "detail": "The upstream TIFFReadRGBATileExt validation fix is included in libtiff 4.7.2; Grype matches this CVE without a version constraint."
-            }
-        },
-        {
-            "id": "CVE-2023-6228",
-            "source": {
-                "name": "NVD",
-                "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-6228"
-            },
-            "affects": [
-                {
-                    "ref": "pkg:php-windows-deps/libtiff@4.7.2"
-                }
-            ],
-            "analysis": {
-                "state": "not_affected",
-                "justification": "code_not_present",
-                "detail": "This CVE affects the tiffcp command-line utility, which is not included in the Winlibs libtiff dependency artifact."
-            }
-        },
-        {
-            "id": "CVE-2023-6277",
-            "source": {
-                "name": "NVD",
-                "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-6277"
-            },
-            "affects": [
-                {
-                    "ref": "pkg:php-windows-deps/libtiff@4.7.2"
-                }
-            ],
-            "analysis": {
-                "state": "not_affected",
-                "justification": "code_not_present",
-                "detail": "The upstream memory-allocation validation fix is included in libtiff 4.7.2; Grype matches this CVE without a version constraint."
-            }
-        },
-        {
-            "id": "CVE-2026-4775",
-            "source": {
-                "name": "NVD",
-                "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4775"
-            },
-            "affects": [
-                {
-                    "ref": "pkg:php-windows-deps/libtiff@4.7.2"
-                }
-            ],
-            "analysis": {
-                "state": "not_affected",
-                "justification": "code_not_present",
-                "detail": "The upstream integer-overflow fix is included in libtiff 4.7.2; Grype matches this CVE without a version constraint."
-            }
-        },
-        {
-            "id": "CVE-2014-2285",
-            "source": {
-                "name": "NVD",
-                "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-2285"
-            },
-            "affects": [
-                {
-                    "ref": "pkg:php-windows-deps/net-snmp@5.9.5.2-2"
-                }
-            ],
-            "analysis": {
-                "state": "not_affected",
-                "justification": "code_not_present",
-                "detail": "CVE-2014-2285 affects the Perl TrapReceiver handler used by snmptrapd in Net-SNMP 5.7.3.pre3 and earlier. The Winlibs package is based on the final 5.7.3 release and its workflow does not build or ship Perl modules or snmptrapd."
-            }
-        },
-        {
-            "id": "CVE-2015-8100",
-            "source": {
-                "name": "NVD",
-                "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-8100"
-            },
-            "affects": [
-                {
-                    "ref": "pkg:php-windows-deps/net-snmp@5.9.5.2-2"
-                }
-            ],
-            "analysis": {
-                "state": "not_affected",
-                "justification": "code_not_present",
-                "detail": "CVE-2015-8100 concerns OpenBSD package permissions for snmpd.conf. Winlibs builds Windows binaries and does not install an OpenBSD configuration file or apply OpenBSD file modes."
-            }
-        },
-        {
-            "id": "CVE-2019-20892",
-            "source": {
-                "name": "NVD",
-                "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-20892"
-            },
-            "affects": [
-                {
-                    "ref": "pkg:php-windows-deps/net-snmp@5.9.5.2-2"
-                }
-            ],
-            "analysis": {
-                "state": "not_affected",
-                "justification": "code_not_present",
-                "detail": "CVE-2019-20892 was introduced by upstream development commit adc9b71 and affected distro packages that incorporated that unreleased change. Winlibs 5.7.3 predates and does not contain that commit, including its explicit securityStateRef cleanup in free_agent_snmp_session and changed USM ownership rules."
-            }
-        },
-        {
-            "id": "CVE-2022-44793",
-            "source": {
-                "name": "NVD",
-                "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-44793"
-            },
-            "affects": [
-                {
-                    "ref": "pkg:php-windows-deps/net-snmp@5.9.5.2-2"
-                }
-            ],
-            "analysis": {
-                "state": "not_affected",
-                "justification": "code_not_present",
-                "detail": "CVE-2022-44793 affects handle_ipv6IpForwarding in agent/mibgroup/ip-mib/ip_scalars.c. The Winlibs Windows netsnmpmibs build does not compile ip_scalars.c, so the vulnerable handler is absent from snmpd.exe and netsnmp.lib."
-            }
-        },
-        {
-            "id": "CVE-2025-68615",
-            "source": {
-                "name": "NVD",
-                "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-68615"
-            },
-            "affects": [
-                {
-                    "ref": "pkg:php-windows-deps/net-snmp@5.9.5.2-2"
-                }
-            ],
-            "analysis": {
-                "state": "not_affected",
-                "justification": "code_not_present",
-                "detail": "CVE-2025-68615 affects snmptrapd trap handling in apps/snmptrapd_handlers.c. The Winlibs Windows package builds and ships snmpd.exe and netsnmp.lib; it does not build or ship snmptrapd, and the vulnerable snmp_input handler is absent from the library used by PHP."
             }
         },
         {
@@ -8438,6 +8177,159 @@
                 "state": "not_affected",
                 "justification": "code_not_present",
                 "detail": "The Winlibs build does not define SQLITE_ENABLE_DBPAGE_VTAB, so shell.c sets SQLITE_SHELL_HAVE_RECOVER to 0 and excludes the recovery implementation and .recover command from sqlite3.exe. The SQLite DLL and static library also exclude the shell. Published x86, x64 and ARM64 executables were verified to reject .recover and omit ENABLE_DBPAGE_VTAB from PRAGMA compile_options."
+            }
+        },
+        {
+            "id": "CVE-2023-52356",
+            "source": {
+                "name": "NVD",
+                "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-52356"
+            },
+            "affects": [
+                {
+                    "ref": "pkg:php-windows-deps/libtiff@4.7.2-2"
+                }
+            ],
+            "analysis": {
+                "state": "not_affected",
+                "justification": "code_not_present",
+                "detail": "The upstream TIFFReadRGBATileExt validation fix is included in libtiff 4.7.2; Grype matches this CVE without a version constraint."
+            }
+        },
+        {
+            "id": "CVE-2023-6228",
+            "source": {
+                "name": "NVD",
+                "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-6228"
+            },
+            "affects": [
+                {
+                    "ref": "pkg:php-windows-deps/libtiff@4.7.2-2"
+                }
+            ],
+            "analysis": {
+                "state": "not_affected",
+                "justification": "code_not_present",
+                "detail": "This CVE affects the tiffcp command-line utility, which is not included in the Winlibs libtiff dependency artifact."
+            }
+        },
+        {
+            "id": "CVE-2023-6277",
+            "source": {
+                "name": "NVD",
+                "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-6277"
+            },
+            "affects": [
+                {
+                    "ref": "pkg:php-windows-deps/libtiff@4.7.2-2"
+                }
+            ],
+            "analysis": {
+                "state": "not_affected",
+                "justification": "code_not_present",
+                "detail": "The upstream memory-allocation validation fix is included in libtiff 4.7.2; Grype matches this CVE without a version constraint."
+            }
+        },
+        {
+            "id": "CVE-2026-4775",
+            "source": {
+                "name": "NVD",
+                "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4775"
+            },
+            "affects": [
+                {
+                    "ref": "pkg:php-windows-deps/libtiff@4.7.2-2"
+                }
+            ],
+            "analysis": {
+                "state": "not_affected",
+                "justification": "code_not_present",
+                "detail": "The upstream integer-overflow fix is included in libtiff 4.7.2; Grype matches this CVE without a version constraint."
+            }
+        },
+        {
+            "id": "CVE-2014-2285",
+            "source": {
+                "name": "NVD",
+                "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-2285"
+            },
+            "affects": [
+                {
+                    "ref": "pkg:php-windows-deps/net-snmp@5.9.5.2-3"
+                }
+            ],
+            "analysis": {
+                "state": "not_affected",
+                "justification": "code_not_present",
+                "detail": "CVE-2014-2285 affects the Perl TrapReceiver handler used by snmptrapd in Net-SNMP 5.7.3.pre3 and earlier. The Winlibs package is based on the final 5.7.3 release and its workflow does not build or ship Perl modules or snmptrapd."
+            }
+        },
+        {
+            "id": "CVE-2015-8100",
+            "source": {
+                "name": "NVD",
+                "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-8100"
+            },
+            "affects": [
+                {
+                    "ref": "pkg:php-windows-deps/net-snmp@5.9.5.2-3"
+                }
+            ],
+            "analysis": {
+                "state": "not_affected",
+                "justification": "code_not_present",
+                "detail": "CVE-2015-8100 concerns OpenBSD package permissions for snmpd.conf. Winlibs builds Windows binaries and does not install an OpenBSD configuration file or apply OpenBSD file modes."
+            }
+        },
+        {
+            "id": "CVE-2019-20892",
+            "source": {
+                "name": "NVD",
+                "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-20892"
+            },
+            "affects": [
+                {
+                    "ref": "pkg:php-windows-deps/net-snmp@5.9.5.2-3"
+                }
+            ],
+            "analysis": {
+                "state": "not_affected",
+                "justification": "code_not_present",
+                "detail": "CVE-2019-20892 was introduced by upstream development commit adc9b71 and affected distro packages that incorporated that unreleased change. Winlibs 5.7.3 predates and does not contain that commit, including its explicit securityStateRef cleanup in free_agent_snmp_session and changed USM ownership rules."
+            }
+        },
+        {
+            "id": "CVE-2022-44793",
+            "source": {
+                "name": "NVD",
+                "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-44793"
+            },
+            "affects": [
+                {
+                    "ref": "pkg:php-windows-deps/net-snmp@5.9.5.2-3"
+                }
+            ],
+            "analysis": {
+                "state": "not_affected",
+                "justification": "code_not_present",
+                "detail": "CVE-2022-44793 affects handle_ipv6IpForwarding in agent/mibgroup/ip-mib/ip_scalars.c. The Winlibs Windows netsnmpmibs build does not compile ip_scalars.c, so the vulnerable handler is absent from snmpd.exe and netsnmp.lib."
+            }
+        },
+        {
+            "id": "CVE-2025-68615",
+            "source": {
+                "name": "NVD",
+                "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-68615"
+            },
+            "affects": [
+                {
+                    "ref": "pkg:php-windows-deps/net-snmp@5.9.5.2-3"
+                }
+            ],
+            "analysis": {
+                "state": "not_affected",
+                "justification": "code_not_present",
+                "detail": "CVE-2025-68615 affects snmptrapd trap handling in apps/snmptrapd_handlers.c. The Winlibs Windows package builds and ships snmpd.exe and netsnmp.lib; it does not build or ship snmptrapd, and the vulnerable snmp_input handler is absent from the library used by PHP."
             }
         }
     ]
